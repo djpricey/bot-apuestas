@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28T21:51-05:00",
- "revisados": 36,
+ "actualizado": "2026-11-29T00:56-05:00",
+ "revisados": 35,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -112,33 +112,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Paradas del Portero - ADO Den Haag (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.08,
-   "esperado": 4.76,
-   "prob": 0.674,
-   "cuota_minima": 1.54,
-   "ventaja": 0.403,
-   "kelly": 0.373,
-   "clave": "atajadas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "atajadas": 4.0,
-     "atajadas_contra": null,
-     "n": 6
-    },
-    "visita_fuera": {
-     "atajadas": 3.9,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 08:30",
    "liga": "Eredivisie",
    "partido": "Fortuna Sittard - SC Heerenveen",
@@ -161,6 +134,33 @@
     "visita_fuera": {
      "tarjetas": 1.0,
      "tarjetas_contra": 1.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Paradas del Portero - ADO Den Haag (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.05,
+   "esperado": 4.76,
+   "prob": 0.674,
+   "cuota_minima": 1.54,
+   "ventaja": 0.382,
+   "kelly": 0.364,
+   "clave": "atajadas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "atajadas": 4.0,
+     "atajadas_contra": null,
+     "n": 6
+    },
+    "visita_fuera": {
+     "atajadas": 3.9,
+     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -220,33 +220,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de tiros a puerta por parte de FC Utrecht (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.73,
-   "esperado": 6.97,
-   "prob": 0.787,
-   "cuota_minima": 1.32,
-   "ventaja": 0.361,
-   "kelly": 0.495,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.33,
-     "tiros_puerta_contra": 6.17,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 6.5,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 09:05",
    "liga": "Premier League",
    "partido": "Sunderland - Tottenham",
@@ -296,6 +269,33 @@
     "visita_fuera": {
      "tiros": 16.5,
      "tiros_contra": 11.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de tiros a puerta por parte de FC Utrecht (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.7,
+   "esperado": 6.97,
+   "prob": 0.787,
+   "cuota_minima": 1.32,
+   "ventaja": 0.338,
+   "kelly": 0.482,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.33,
+     "tiros_puerta_contra": 6.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 6.5,
      "n": 10
     }
    }
@@ -382,17 +382,44 @@
    }
   },
   {
+   "inicio": "2026-11-29 14:45",
+   "liga": "Serie A",
+   "partido": "Como - Juventus",
+   "mercado": "Número total de tiros por parte de Juventus (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 13.5",
+   "cuota": 1.46,
+   "esperado": 8.53,
+   "prob": 0.891,
+   "cuota_minima": 1.17,
+   "ventaja": 0.301,
+   "kelly": 0.655,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.0,
+     "tiros_contra": 6.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 15.3,
+     "tiros_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 06:15",
    "liga": "Eredivisie",
    "partido": "ADO Den Haag - FC Utrecht",
    "mercado": "Total de tiros a puerta por parte de ADO Den Haag (Resuelta usando Opta Data)",
    "seleccion": "Más de 3.5",
-   "cuota": 1.54,
+   "cuota": 1.52,
    "esperado": 6.49,
    "prob": 0.854,
    "cuota_minima": 1.22,
-   "ventaja": 0.315,
-   "kelly": 0.583,
+   "ventaja": 0.298,
+   "kelly": 0.572,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
@@ -404,33 +431,6 @@
     "visita_fuera": {
      "tiros_puerta": 5.3,
      "tiros_puerta_contra": 6.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.57,
-   "esperado": 8.52,
-   "prob": 0.827,
-   "cuota_minima": 1.26,
-   "ventaja": 0.299,
-   "kelly": 0.525,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 4.0,
-     "atajadas_contra": null,
-     "n": 6
-    },
-    "visita_fuera": {
-     "atajadas": 3.9,
-     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -598,28 +598,28 @@
    }
   },
   {
-   "inicio": "2026-11-29 14:45",
-   "liga": "Serie A",
-   "partido": "Como - Juventus",
-   "mercado": "Número total de tiros por parte de Juventus (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.43,
-   "esperado": 8.53,
-   "prob": 0.891,
-   "cuota_minima": 1.17,
-   "ventaja": 0.275,
-   "kelly": 0.639,
-   "clave": "tiros",
-   "lado": "v",
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.54,
+   "esperado": 8.52,
+   "prob": 0.827,
+   "cuota_minima": 1.26,
+   "ventaja": 0.274,
+   "kelly": 0.508,
+   "clave": "atajadas",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros": 19.0,
-     "tiros_contra": 6.8,
-     "n": 10
+     "atajadas": 4.0,
+     "atajadas_contra": null,
+     "n": 6
     },
     "visita_fuera": {
-     "tiros": 15.3,
-     "tiros_contra": 12.7,
+     "atajadas": 3.9,
+     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -706,28 +706,28 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Número total de tiros por parte de ADO Den Haag (Resuelta usando Opta Data)",
-   "seleccion": "Más de 13.5",
-   "cuota": 1.8,
-   "esperado": 16.58,
-   "prob": 0.695,
-   "cuota_minima": 1.5,
-   "ventaja": 0.251,
-   "kelly": 0.314,
-   "clave": "tiros",
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Total de tiros a puerta por parte de Everton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.62,
+   "esperado": 5.58,
+   "prob": 0.769,
+   "cuota_minima": 1.35,
+   "ventaja": 0.246,
+   "kelly": 0.396,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 15.17,
-     "tiros_contra": 13.17,
-     "n": 6
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.1,
+     "n": 10
     },
     "visita_fuera": {
-     "tiros": 12.4,
-     "tiros_contra": 17.1,
+     "tiros_puerta": 5.8,
+     "tiros_puerta_contra": 4.9,
      "n": 10
     }
    }
@@ -841,33 +841,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.32,
-   "esperado": 13.46,
-   "prob": 0.935,
-   "cuota_minima": 1.11,
-   "ventaja": 0.235,
-   "kelly": 0.734,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.33,
-     "tiros_puerta_contra": 6.17,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 6.5,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 11:15",
    "liga": "Ligue 1",
    "partido": "Toulouse - Rennes",
@@ -890,6 +863,33 @@
     "visita_fuera": {
      "tiros_puerta": 6.1,
      "tiros_puerta_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Número total de tiros por parte de ADO Den Haag (Resuelta usando Opta Data)",
+   "seleccion": "Más de 13.5",
+   "cuota": 1.77,
+   "esperado": 16.58,
+   "prob": 0.695,
+   "cuota_minima": 1.5,
+   "ventaja": 0.23,
+   "kelly": 0.299,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.17,
+     "tiros_contra": 13.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros": 12.4,
+     "tiros_contra": 17.1,
      "n": 10
     }
    }
@@ -1057,6 +1057,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 7.5",
+   "cuota": 1.3,
+   "esperado": 13.46,
+   "prob": 0.935,
+   "cuota_minima": 1.11,
+   "ventaja": 0.216,
+   "kelly": 0.72,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.33,
+     "tiros_puerta_contra": 6.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 6.5,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 11:15",
    "liga": "Ligue 1",
    "partido": "Toulouse - Rennes",
@@ -1160,6 +1187,33 @@
     "visita_fuera": {
      "tarjetas": 1.8,
      "tarjetas_contra": 0.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 08:30",
+   "liga": "Eredivisie",
+   "partido": "Fortuna Sittard - SC Heerenveen",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 10.5",
+   "cuota": 1.9,
+   "esperado": 12.23,
+   "prob": 0.632,
+   "cuota_minima": 1.65,
+   "ventaja": 0.201,
+   "kelly": 0.223,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.5,
+     "corners_contra": 7.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 6.1,
      "n": 10
     }
    }
@@ -1408,33 +1462,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Paradas del Portero - FC Utrecht (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.7,
-   "esperado": 3.77,
-   "prob": 0.699,
-   "cuota_minima": 1.49,
-   "ventaja": 0.188,
-   "kelly": 0.269,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 4.0,
-     "atajadas_contra": null,
-     "n": 6
-    },
-    "visita_fuera": {
-     "atajadas": 3.9,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 14:45",
    "liga": "Serie A",
    "partido": "Como - Juventus",
@@ -1485,6 +1512,33 @@
      "tiros_puerta": 5.12,
      "tiros_puerta_contra": 6.12,
      "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.26,
+   "esperado": 7.02,
+   "prob": 0.941,
+   "cuota_minima": 1.11,
+   "ventaja": 0.185,
+   "kelly": 0.713,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.83,
+     "corners_contra": 3.0,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 4.8,
+     "n": 10
     }
    }
   },
@@ -1705,6 +1759,60 @@
    }
   },
   {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.48,
+   "esperado": 11.77,
+   "prob": 0.794,
+   "cuota_minima": 1.31,
+   "ventaja": 0.175,
+   "kelly": 0.364,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.8,
+     "tiros_puerta_contra": 4.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Paradas del Portero - FC Utrecht (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.68,
+   "esperado": 3.77,
+   "prob": 0.699,
+   "cuota_minima": 1.49,
+   "ventaja": 0.174,
+   "kelly": 0.256,
+   "clave": "atajadas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "atajadas": 4.0,
+     "atajadas_contra": null,
+     "n": 6
+    },
+    "visita_fuera": {
+     "atajadas": 3.9,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 09:05",
    "liga": "Premier League",
    "partido": "Brighton - Newcastle United",
@@ -1813,33 +1921,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.24,
-   "esperado": 7.02,
-   "prob": 0.941,
-   "cuota_minima": 1.11,
-   "ventaja": 0.167,
-   "kelly": 0.694,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 4.83,
-     "corners_contra": 3.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 08:30",
    "liga": "Eredivisie",
    "partido": "Feyenoord - Ajax",
@@ -1895,6 +1976,33 @@
   },
   {
    "inicio": "2026-11-29 14:45",
+   "liga": "Serie A",
+   "partido": "Como - Juventus",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 30.5",
+   "cuota": 1.47,
+   "esperado": 25.21,
+   "prob": 0.792,
+   "cuota_minima": 1.31,
+   "ventaja": 0.164,
+   "kelly": 0.348,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.0,
+     "tiros_contra": 6.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 15.3,
+     "tiros_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 14:45",
    "liga": "Ligue 1",
    "partido": "Lyon - AS Mónaco",
    "mercado": "Total de Tiros (Resuelta usando Opta Data)",
@@ -1916,33 +2024,6 @@
     "visita_fuera": {
      "tiros": 12.4,
      "tiros_contra": 15.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 14:45",
-   "liga": "Serie A",
-   "partido": "Como - Juventus",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 29.5",
-   "cuota": 1.55,
-   "esperado": 25.21,
-   "prob": 0.75,
-   "cuota_minima": 1.39,
-   "ventaja": 0.163,
-   "kelly": 0.296,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 19.0,
-     "tiros_contra": 6.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.3,
-     "tiros_contra": 12.7,
      "n": 10
     }
    }
@@ -1997,6 +2078,33 @@
     "visita_fuera": {
      "tiros_puerta": 4.7,
      "tiros_puerta_contra": 4.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de Tiros de Esquina a favor de FC Utrecht",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.24,
+   "esperado": 2.97,
+   "prob": 0.935,
+   "cuota_minima": 1.11,
+   "ventaja": 0.16,
+   "kelly": 0.666,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.83,
+     "corners_contra": 3.0,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -2078,33 +2186,6 @@
     "visita_fuera": {
      "tiros_puerta": 4.2,
      "tiros_puerta_contra": 6.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de Tiros de Esquina a favor de FC Utrecht",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.23,
-   "esperado": 2.97,
-   "prob": 0.935,
-   "cuota_minima": 1.11,
-   "ventaja": 0.151,
-   "kelly": 0.654,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.83,
-     "corners_contra": 3.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -2299,60 +2380,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.32,
-   "esperado": 8.52,
-   "prob": 0.866,
-   "cuota_minima": 1.2,
-   "ventaja": 0.143,
-   "kelly": 0.446,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 3.7,
-     "corners_contra": 4.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.4,
-     "corners_contra": 3.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 08:30",
-   "liga": "Eredivisie",
-   "partido": "Fortuna Sittard - SC Heerenveen",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 8.5",
-   "cuota": 1.42,
-   "esperado": 12.23,
-   "prob": 0.804,
-   "cuota_minima": 1.29,
-   "ventaja": 0.142,
-   "kelly": 0.338,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 4.5,
-     "corners_contra": 7.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 6.1,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 12:30",
    "liga": "Bélgica",
    "partido": "Standard de Lieja - Club Brugge",
@@ -2461,6 +2488,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 14:45",
+   "liga": "Serie A",
+   "partido": "Como - Juventus",
+   "mercado": "Total de tiros a puerta por parte de Juventus (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.18,
+   "esperado": 2.09,
+   "prob": 0.962,
+   "cuota_minima": 1.08,
+   "ventaja": 0.136,
+   "kelly": 0.753,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.1,
+     "tiros_puerta_contra": 1.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 3.4,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 11:30",
    "liga": "Premier League",
    "partido": "Arsenal - Manchester City",
@@ -2537,33 +2591,6 @@
     "visita_fuera": {
      "corners": 6.0,
      "corners_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de tiros a puerta por parte de Everton (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.28,
-   "esperado": 5.58,
-   "prob": 0.886,
-   "cuota_minima": 1.17,
-   "ventaja": 0.134,
-   "kelly": 0.478,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 4.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.9,
      "n": 10
     }
    }
@@ -2650,6 +2677,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 15:00",
+   "liga": "LaLiga 2",
+   "partido": "Almeria - Sporting de Gijón",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.97,
+   "esperado": 9.14,
+   "prob": 0.574,
+   "cuota_minima": 1.81,
+   "ventaja": 0.131,
+   "kelly": 0.135,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.4,
+     "corners_contra": 4.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.5,
+     "corners_contra": 6.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 11:30",
    "liga": "Premier League",
    "partido": "Arsenal - Manchester City",
@@ -2672,33 +2726,6 @@
     "visita_fuera": {
      "tarjetas": 1.9,
      "tarjetas_contra": 2.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 14:45",
-   "liga": "Serie A",
-   "partido": "Como - Juventus",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.24,
-   "esperado": 6.43,
-   "prob": 0.911,
-   "cuota_minima": 1.14,
-   "ventaja": 0.13,
-   "kelly": 0.542,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.1,
-     "tiros_puerta_contra": 1.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 3.4,
      "n": 10
     }
    }
@@ -2812,28 +2839,28 @@
    }
   },
   {
-   "inicio": "2026-11-29 08:30",
-   "liga": "Eredivisie",
-   "partido": "Fortuna Sittard - SC Heerenveen",
-   "mercado": "Total de Tiros de Esquina a favor de SC Heerenveen",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.26,
-   "esperado": 7.43,
-   "prob": 0.895,
-   "cuota_minima": 1.16,
-   "ventaja": 0.127,
-   "kelly": 0.489,
-   "clave": "corners",
-   "lado": "v",
+   "inicio": "2026-11-29 14:45",
+   "liga": "Serie A",
+   "partido": "Como - Juventus",
+   "mercado": "Total de tiros a puerta por parte de Como (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.97,
+   "esperado": 4.34,
+   "prob": 0.572,
+   "cuota_minima": 1.82,
+   "ventaja": 0.128,
+   "kelly": 0.132,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.5,
-     "corners_contra": 7.5,
+     "tiros_puerta": 6.1,
+     "tiros_puerta_contra": 1.7,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 6.1,
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 3.4,
      "n": 10
     }
    }
@@ -2888,87 +2915,6 @@
     "visita_fuera": {
      "tiros": 20.2,
      "tiros_contra": 11.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 15:00",
-   "liga": "LaLiga 2",
-   "partido": "Almeria - Sporting de Gijón",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.96,
-   "esperado": 9.14,
-   "prob": 0.574,
-   "cuota_minima": 1.81,
-   "ventaja": 0.125,
-   "kelly": 0.131,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 4.4,
-     "corners_contra": 4.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.5,
-     "corners_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.29,
-   "esperado": 11.77,
-   "prob": 0.868,
-   "cuota_minima": 1.2,
-   "ventaja": 0.12,
-   "kelly": 0.412,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 4.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 30.5",
-   "cuota": 2.65,
-   "esperado": 29.5,
-   "prob": 0.422,
-   "cuota_minima": 2.46,
-   "ventaja": 0.12,
-   "kelly": 0.072,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.17,
-     "tiros_contra": 13.17,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros": 12.4,
-     "tiros_contra": 17.1,
      "n": 10
     }
    }
@@ -3244,33 +3190,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de tarjetas - Liverpool",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.44,
-   "esperado": 1.59,
-   "prob": 0.773,
-   "cuota_minima": 1.35,
-   "ventaja": 0.113,
-   "kelly": 0.257,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 2.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 06:30",
    "liga": "Serie A",
    "partido": "Udinese - Fiorentina",
@@ -3347,33 +3266,6 @@
     "visita_fuera": {
      "tarjetas": 1.9,
      "tarjetas_contra": 2.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Paradas del Portero - Liverpool (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.29,
-   "esperado": 3.71,
-   "prob": 0.861,
-   "cuota_minima": 1.21,
-   "ventaja": 0.111,
-   "kelly": 0.384,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.8,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 3.3,
-     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -3487,33 +3379,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 14:45",
-   "liga": "Serie A",
-   "partido": "Como - Juventus",
-   "mercado": "Total de tiros a puerta por parte de Juventus (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.15,
-   "esperado": 2.09,
-   "prob": 0.962,
-   "cuota_minima": 1.08,
-   "ventaja": 0.107,
-   "kelly": 0.712,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.1,
-     "tiros_puerta_contra": 1.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 3.4,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 12:30",
    "liga": "Bélgica",
    "partido": "Standard de Lieja - Club Brugge",
@@ -3544,52 +3409,79 @@
    "inicio": "2026-11-29 07:00",
    "liga": "Premier League",
    "partido": "Everton - Liverpool",
-   "mercado": "Total de tiros a puerta por parte de Liverpool (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.63,
-   "esperado": 6.19,
-   "prob": 0.42,
-   "cuota_minima": 2.48,
+   "mercado": "Total de tarjetas - Liverpool",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.43,
+   "esperado": 1.59,
+   "prob": 0.773,
+   "cuota_minima": 1.35,
    "ventaja": 0.105,
-   "kelly": 0.064,
-   "clave": "tiros_puerta",
+   "kelly": 0.245,
+   "clave": "tarjetas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 4.1,
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.5,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.9,
+     "tarjetas": 2.4,
+     "tarjetas_contra": 2.9,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.27,
-   "esperado": 7.85,
-   "prob": 0.869,
-   "cuota_minima": 1.2,
-   "ventaja": 0.104,
-   "kelly": 0.384,
-   "clave": "atajadas",
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.67,
+   "esperado": 2.94,
+   "prob": 0.662,
+   "cuota_minima": 1.57,
+   "ventaja": 0.105,
+   "kelly": 0.156,
+   "clave": "tarjetas",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "atajadas": 2.8,
-     "atajadas_contra": null,
+     "tarjetas": 1.5,
+     "tarjetas_contra": 2.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 0.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 15:00",
+   "liga": "LaLiga 2",
+   "partido": "Almeria - Sporting de Gijón",
+   "mercado": "Total de Tiros de Esquina a favor de Almeria",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.34,
+   "esperado": 5.06,
+   "prob": 0.823,
+   "cuota_minima": 1.26,
+   "ventaja": 0.102,
+   "kelly": 0.301,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.4,
+     "corners_contra": 4.9,
      "n": 10
     },
     "visita_fuera": {
-     "atajadas": 3.3,
-     "atajadas_contra": null,
+     "corners": 3.5,
+     "corners_contra": 6.0,
      "n": 10
     }
    }
@@ -3644,6 +3536,33 @@
     "visita_fuera": {
      "tiros_puerta": 6.3,
      "tiros_puerta_contra": 4.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 14:45",
+   "liga": "Serie A",
+   "partido": "Como - Juventus",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.16,
+   "esperado": 6.43,
+   "prob": 0.948,
+   "cuota_minima": 1.1,
+   "ventaja": 0.099,
+   "kelly": 0.621,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.1,
+     "tiros_puerta_contra": 1.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 3.4,
      "n": 10
     }
    }
@@ -3838,33 +3757,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 15:00",
-   "liga": "LaLiga 2",
-   "partido": "Almeria - Sporting de Gijón",
-   "mercado": "Total de Tiros de Esquina a favor de Almeria",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.33,
-   "esperado": 5.06,
-   "prob": 0.823,
-   "cuota_minima": 1.26,
-   "ventaja": 0.094,
-   "kelly": 0.285,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.4,
-     "corners_contra": 4.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.5,
-     "corners_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 10:45",
    "liga": "Eredivisie",
    "partido": "PEC Zwolle - AZ Alkmaar",
@@ -4000,6 +3892,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 08:30",
+   "liga": "Eredivisie",
+   "partido": "Fortuna Sittard - SC Heerenveen",
+   "mercado": "Total de Tiros de Esquina a favor de SC Heerenveen",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.22,
+   "esperado": 7.43,
+   "prob": 0.895,
+   "cuota_minima": 1.16,
+   "ventaja": 0.091,
+   "kelly": 0.416,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.5,
+     "corners_contra": 7.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 6.1,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 14:45",
    "liga": "Ligue 1",
    "partido": "Lyon - AS Mónaco",
@@ -4076,6 +3995,33 @@
     "visita_fuera": {
      "corners": 7.3,
      "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de Tiros de Esquina a favor de ADO Den Haag",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.2,
+   "esperado": 4.05,
+   "prob": 0.908,
+   "cuota_minima": 1.15,
+   "ventaja": 0.09,
+   "kelly": 0.449,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.83,
+     "corners_contra": 3.0,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -4273,16 +4219,16 @@
    "inicio": "2026-11-29 07:00",
    "liga": "Premier League",
    "partido": "Everton - Liverpool",
-   "mercado": "Paradas del Portero - Everton (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.89,
-   "esperado": 4.14,
-   "prob": 0.574,
-   "cuota_minima": 1.81,
+   "mercado": "Paradas del Portero - Liverpool (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.26,
+   "esperado": 3.71,
+   "prob": 0.861,
+   "cuota_minima": 1.21,
    "ventaja": 0.085,
-   "kelly": 0.095,
+   "kelly": 0.329,
    "clave": "atajadas",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
      "atajadas": 2.8,
@@ -4405,33 +4351,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de Tiros de Esquina a favor de ADO Den Haag",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.19,
-   "esperado": 4.05,
-   "prob": 0.908,
-   "cuota_minima": 1.15,
-   "ventaja": 0.081,
-   "kelly": 0.425,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.83,
-     "corners_contra": 3.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 09:00",
    "liga": "Ligue 1",
    "partido": "Auxerre - Marsella",
@@ -4513,6 +4432,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.24,
+   "esperado": 7.85,
+   "prob": 0.869,
+   "cuota_minima": 1.2,
+   "ventaja": 0.078,
+   "kelly": 0.323,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.8,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.3,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 07:30",
    "liga": "Bélgica",
    "partido": "Sint-Truiden - KRC Genk",
@@ -4535,6 +4481,33 @@
     "visita_fuera": {
      "corners": 4.3,
      "corners_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 30.5",
+   "cuota": 2.55,
+   "esperado": 29.5,
+   "prob": 0.422,
+   "cuota_minima": 2.46,
+   "ventaja": 0.077,
+   "kelly": 0.05,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.17,
+     "tiros_contra": 13.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros": 12.4,
+     "tiros_contra": 17.1,
      "n": 10
     }
    }
@@ -4756,6 +4729,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Total de tiros a puerta por parte de Liverpool (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.55,
+   "esperado": 6.19,
+   "prob": 0.42,
+   "cuota_minima": 2.48,
+   "ventaja": 0.071,
+   "kelly": 0.046,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.8,
+     "tiros_puerta_contra": 4.9,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 14:45",
    "liga": "Serie A",
    "partido": "Como - Juventus",
@@ -4864,6 +4864,60 @@
    }
   },
   {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Total de Tiros de Esquina a favor de Everton",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.08,
+   "esperado": 2.14,
+   "prob": 0.989,
+   "cuota_minima": 1.05,
+   "ventaja": 0.068,
+   "kelly": 0.851,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.7,
+     "corners_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.4,
+     "corners_contra": 3.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Paradas del Portero - Everton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.86,
+   "esperado": 4.14,
+   "prob": 0.574,
+   "cuota_minima": 1.81,
+   "ventaja": 0.068,
+   "kelly": 0.079,
+   "clave": "atajadas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.8,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.3,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 12:00",
    "liga": "Serie A",
    "partido": "Roma - Monza",
@@ -4913,33 +4967,6 @@
     "visita_fuera": {
      "tiros_puerta": 6.1,
      "tiros_puerta_contra": 3.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 29.5",
-   "cuota": 2.14,
-   "esperado": 29.9,
-   "prob": 0.498,
-   "cuota_minima": 2.09,
-   "ventaja": 0.067,
-   "kelly": 0.058,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.4,
-     "tiros_contra": 13.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 16.4,
-     "tiros_contra": 12.7,
      "n": 10
     }
    }
@@ -5080,33 +5107,6 @@
    }
   },
   {
-   "inicio": "2026-11-29 14:45",
-   "liga": "Serie A",
-   "partido": "Como - Juventus",
-   "mercado": "Total de tiros a puerta por parte de Como (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.86,
-   "esperado": 4.34,
-   "prob": 0.572,
-   "cuota_minima": 1.82,
-   "ventaja": 0.065,
-   "kelly": 0.075,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.1,
-     "tiros_puerta_contra": 1.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 3.4,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-11-29 11:30",
    "liga": "Premier League",
    "partido": "Arsenal - Manchester City",
@@ -5210,6 +5210,33 @@
     "visita_fuera": {
      "tarjetas": 2.2,
      "tarjetas_contra": 1.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-11-29 07:00",
+   "liga": "Premier League",
+   "partido": "Everton - Liverpool",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 14.5",
+   "cuota": 1.13,
+   "esperado": 8.52,
+   "prob": 0.94,
+   "cuota_minima": 1.11,
+   "ventaja": 0.063,
+   "kelly": 0.482,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 3.7,
+     "corners_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.4,
+     "corners_contra": 3.0,
      "n": 10
     }
    }
@@ -5323,6 +5350,33 @@
    }
   },
   {
+   "inicio": "2026-11-29 06:15",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - FC Utrecht",
+   "mercado": "Número total de tiros por parte de FC Utrecht (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 14.5",
+   "cuota": 1.61,
+   "esperado": 12.92,
+   "prob": 0.658,
+   "cuota_minima": 1.58,
+   "ventaja": 0.06,
+   "kelly": 0.098,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.17,
+     "tiros_contra": 13.17,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros": 12.4,
+     "tiros_contra": 17.1,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-11-29 09:05",
    "liga": "Premier League",
    "partido": "Fulham - AFC Bournemouth",
@@ -5426,60 +5480,6 @@
     "visita_fuera": {
      "tarjetas": 2.5,
      "tarjetas_contra": 2.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 07:00",
-   "liga": "Premier League",
-   "partido": "Everton - Liverpool",
-   "mercado": "Total de Tiros de Esquina a favor de Everton",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.07,
-   "esperado": 2.14,
-   "prob": 0.989,
-   "cuota_minima": 1.05,
-   "ventaja": 0.058,
-   "kelly": 0.832,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 3.7,
-     "corners_contra": 4.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.4,
-     "corners_contra": 3.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-11-29 06:15",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - FC Utrecht",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.32,
-   "esperado": 2.94,
-   "prob": 0.8,
-   "cuota_minima": 1.3,
-   "ventaja": 0.057,
-   "kelly": 0.177,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 2.17,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 0.7,
      "n": 10
     }
    }
