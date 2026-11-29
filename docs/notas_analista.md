@@ -58,6 +58,8 @@ Pedido del usuario: "seamos más cuidadosos con los siguientes 4 escalones". Hoy
 - 28-nov: antes de usar una media de córners de casa, mira si la infla un solo partido (Preston 5.6 con un 16 contra Lincoln → 4.1 sin él; Angers 6.0 con un 12). Usa mediana o quita el atípico.
 - 28-nov: MLS ronda 1 (al mejor de 3): el local del partido 2 perdió el 1 y está obligado; los "menos de 4.5 goles" a 1.25–1.32 no sirven para la escalera cuidadosa.
 - 28-nov: escalón 10 saltado otra vez (2.º día). Si mañana tampoco hay, dilo igual: la regla del modo cuidadoso permite saltar días.
-
-## PEDIDO DEL USUARIO PARA EL DOMINGO 29-NOV (hecho el sábado 4 a. m.)
-"Revisa todo lo que haya mañana": revisión a fondo de TODOS los partidos del domingo, todos los mercados (1X2, doble oportunidad, goles, ambos marcan, hándicaps, córners y tarjetas totales y por equipo). Incluir sí o sí los partidos colombianos (Medellín–Once Caldas y el resto de cuadrangulares del domingo) con árbitro designado y su promedio (valuestats), y la Liguilla MX. Para tarjetas en Colombia, el árbitro pesa mucho (ej. 27-nov: árbitro de 6.5 amarillas → más de 6.5 tarjetas ganó). Buscar escalón 10 en modo cuidadoso. Borrar este bloque cuando quede hecho.
+- 29-nov: escalón 10 saltado (3.er día). Revisión a fondo del domingo hecha (34 partidos con mercados + cuadrangular y Liguilla). Picks: Standard gana 6.25 y Como gana 2.06.
+- 29-nov: si el revisor deja un pick de tarjetas en 44–47 % con la mínima por encima de la cuota, NO se publica (Santa Fe–Nacional más de 5.5 perdió con 5).
+- 29-nov: campeón ya coronado (Flamengo) con bajas y celebración cercana: restarle 3 puntos a Pinnacle antes de comparar; el +5.7 % desapareció.
+- 29-nov: BetPlay (lista de Kambi) solo muestra unas 22 horas hacia adelante y esta vez no traía LaLiga ni Bundesliga aunque hoy.json sí: no asumir que BetPlay ofrece los partidos de hoy.json. otros_partidos solo puede llevar el día D si la lista no trae el siguiente.
+- 29-nov: los logs de cuotas_ahora con mercados se guardan en archivos (get_job_logs con tail grande); parsear con script en vez de leerlos.
