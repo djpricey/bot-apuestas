@@ -76,3 +76,8 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 2. El requisito de COLCHÓN se afloja: para "menos de X goles" basta con que la línea quede al menos 1.0 gol por encima de los goles esperados (antes 2.0). Para córners/tarjetas, al menos 2.0 por encima/debajo del promedio esperado (antes 2+, se deja igual).
 3. Se mantiene: probabilidad ≥ 75 % con dos fuentes de acuerdo y el recorte de 5 puntos por la calibración del tramo 1.25–1.60.
 4. Sigue la escalera sombra cada noche. Con 20+ casos se vuelve a revisar.
+
+- 30-nov: la lista de cuotas_ahora ("@24" y "lista@48") NO trajo Turquía, LaLiga ni Liga Portugal aunque BetPlay sí los tenía: hay que pedirlos por liga ("ruta:turkey/super_lig|*", "ruta:spain/la_liga|*", "ruta:portugal/primeira_liga|*", "ruta:england/premier_league|*"). "portugal/liga_portugal" y "colombia/primera_a" fallan.
+- 30-nov: antes de usar la media de córners "fuera" de los últimos 10, compárala con la de 75 partidos de hoy.json (mercados.datos): Atalanta 3.4 en 10 (con Milan, Juve, Roma, Fiorentina) vs 5.3 en 75. Si difieren mucho, manda la larga y el mercado.
+- 30-nov: escalón 10 = Casa Pia–Braga menos de 3.5 goles a 1.32 (Pinnacle 74.5 %, modelo 77.5 %, revisor 74–76 %). En el límite del modo cuidadoso.
+- Escalera sombra pendiente de liquidar (30-nov): Cagliari–Milan menos de 3.5 goles 1.35 (modelo propio bajo tras el recorte); Beşiktaş o empate vs Galatasaray 1.37 (Pinnacle 70.5 %, derbi).
