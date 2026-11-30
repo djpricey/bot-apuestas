@@ -63,3 +63,9 @@ Pedido del usuario: "seamos más cuidadosos con los siguientes 4 escalones". Hoy
 - 29-nov: campeón ya coronado (Flamengo) con bajas y celebración cercana: restarle 3 puntos a Pinnacle antes de comparar; el +5.7 % desapareció.
 - 29-nov: BetPlay (lista de Kambi) solo muestra unas 22 horas hacia adelante y esta vez no traía LaLiga ni Bundesliga aunque hoy.json sí: no asumir que BetPlay ofrece los partidos de hoy.json. otros_partidos solo puede llevar el día D si la lista no trae el siguiente.
 - 29-nov: los logs de cuotas_ahora con mercados se guardan en archivos (get_job_logs con tail grande); parsear con script en vez de leerlos.
+
+## ESCALERA "SOMBRA" (pedido del usuario 30-nov)
+El usuario quiere saber cómo salieron los candidatos a escalón que descartamos. Desde hoy, cada noche al liquidar:
+- Liquida también los 2–3 candidatos a escalón descartados del día anterior (los de "Los más cercanos" en el aviso de escalón) y guárdalos en docs/escalera_sombra.csv (fecha, partido, selección, cuota, prob, motivo del descarte, resultado, ganó sí/no).
+- Pendientes de liquidar (no se encontró resultado el 30-nov): 27-nov Groningen–Willem II menos de 4.5 goles 1.27; Fluminense–Cruzeiro menos de 12.5 córners 1.28. 28-nov Derby–Watford menos de 3.5 goles 1.32; América o empate vs Monterrey 1.30; Charleroi menos de 7.5 córners 1.30. 29-nov Flamengo sin empate 1.29; Mirassol–Athletico menos de 3.5 goles 1.32; Atlético-MG–Vasco más de 1.5 goles 1.26. Ya conocido: 27-nov Cali–Bucaramanga menos de 3.5 goles 1.27 → 1-1, habría ganado.
+- En el reporte, un aviso corto: "Escalera sombra: X de Y candidatos descartados habrían ganado". Con 20+ casos, si los descartados ganan ≥ 80 %, el modo cuidadoso es demasiado estricto y hay que decírselo al usuario.
