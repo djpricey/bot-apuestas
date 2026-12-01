@@ -82,3 +82,8 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 30-nov: escalón 10 = Casa Pia–Braga menos de 3.5 goles a 1.32 (Pinnacle 74.5 %, modelo 77.5 %, revisor 74–76 %). En el límite del modo cuidadoso.
 - Escalera sombra pendiente de liquidar (30-nov): Cagliari–Milan menos de 3.5 goles 1.35 (modelo propio bajo tras el recorte); Beşiktaş o empate vs Galatasaray 1.37 (Pinnacle 70.5 %, derbi).
 - 1-dic (00:36): escalón 10 GANADO (Casa Pia–Braga 1-1, 541 × 1.32 = 714). El usuario decidió SEGUIR CON LOS 714 COMPLETOS, sin retirar nada. Escalón 11 = 714 (miles). No vuelvas a sugerir la protección de retiro salvo que él pregunte.
+- Escalera sombra liquidada (1-dic): Cagliari–Milan menos de 3.5 ✅ (0-1) y Beşiktaş o empate ✅ (1-1). Acumulado 9 de 11.
+- 1-dic: escalón 11 saltado. Pendientes de sombra para liquidar el 2-dic: gana Inter vs Genoa 1.29 (rotación de Chivu, 73–74 %), gana Bayern vs Hertha 1.27 (sin Kane, Musiala, Olise, Neuer, Davies, Gnabry), Bucaramanga–Cali menos de 3.5 goles 1.25 (Bucaramanga obligado).
+- 1-dic: pick de valor Genoa menos de 2.5 tarjetas 1.48 (árbitro Crezzini ~2.3 amarillas). El revisor tumbó Peterborough más de 4.5 córners: el "córners en contra en casa" de football-data (Orient 6.9) no coincidió con APWin (4.9). Regla: antes de un "más córners" de un equipo, contrasta los córners concedidos del rival con una segunda fuente.
+- 1-dic: hoy.json solo traía Pinnacle de la AFC (madrugada). Para copas nacionales (Pokal, Coppa, Copa del Rey) usar cuotas de otras casas en previas (bet365, Betfred) como ancla.
+- 1-dic: un dato del escáner con córners altos y remates/goles casi nulos (Arbroath fuera: 5.0 córners, 4.9 remates, 0.3 goles) es sospechoso de atípico: no publicar sin ver partido a partido.
