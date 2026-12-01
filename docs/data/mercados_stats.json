@@ -1,8 +1,62 @@
 {
- "actualizado": "2026-12-01T01:50-05:00",
+ "actualizado": "2026-12-01T08:06-05:00",
  "revisados": 24,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Barnsley - Wycombe Wanderers",
+   "mercado": "Total de Tiros de Esquina a favor de Wycombe Wanderers",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.97,
+   "esperado": 9.01,
+   "prob": 0.831,
+   "cuota_minima": 1.25,
+   "ventaja": 0.638,
+   "kelly": 0.658,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.0,
+     "corners_contra": 7.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.0,
+     "corners_contra": 6.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Barnsley - Wycombe Wanderers",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 10.5",
+   "cuota": 1.64,
+   "esperado": 16.99,
+   "prob": 0.911,
+   "cuota_minima": 1.14,
+   "ventaja": 0.494,
+   "kelly": 0.772,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.0,
+     "corners_contra": 7.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.0,
+     "corners_contra": 6.6,
+     "n": 10
+    }
+   }
+  },
   {
    "inicio": "2026-12-01 14:45",
    "liga": "League Two",
@@ -59,60 +113,6 @@
   },
   {
    "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Barnsley - Wycombe Wanderers",
-   "mercado": "Total de Tiros de Esquina a favor de Wycombe Wanderers",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.55,
-   "esperado": 9.01,
-   "prob": 0.904,
-   "cuota_minima": 1.15,
-   "ventaja": 0.402,
-   "kelly": 0.731,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 7.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.0,
-     "corners_contra": 6.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Genoa",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.57,
-   "esperado": 1.73,
-   "prob": 0.873,
-   "cuota_minima": 1.19,
-   "ventaja": 0.371,
-   "kelly": 0.65,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 0.8,
-     "tarjetas_contra": 1.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
    "liga": "Escocia Championship",
    "partido": "Dunfermline Athletic - Arbroath",
    "mercado": "Total de Tiros de Esquina a favor de Arbroath",
@@ -134,33 +134,6 @@
     "visita_fuera": {
      "corners": 5.0,
      "corners_contra": 5.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League Two",
-   "partido": "Newport County - Walsall",
-   "mercado": "Total de Tiros de Esquina a favor de Newport County",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.67,
-   "esperado": 7.55,
-   "prob": 0.816,
-   "cuota_minima": 1.27,
-   "ventaja": 0.363,
-   "kelly": 0.541,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.3,
-     "corners_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.2,
-     "corners_contra": 6.5,
      "n": 10
     }
    }
@@ -193,55 +166,28 @@
    }
   },
   {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Genoa",
-   "mercado": "Total de tarjetas - Genoa",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.48,
-   "esperado": 0.86,
-   "prob": 0.917,
-   "cuota_minima": 1.13,
-   "ventaja": 0.356,
-   "kelly": 0.743,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 0.8,
-     "tarjetas_contra": 1.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-01 14:45",
-   "liga": "Escocia Championship",
-   "partido": "Greenock Morton - Ayr United",
-   "mercado": "Total de Tiros de Esquina a favor de Ayr United",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.66,
-   "esperado": 3.72,
-   "prob": 0.795,
-   "cuota_minima": 1.31,
-   "ventaja": 0.32,
-   "kelly": 0.485,
+   "liga": "League Two",
+   "partido": "Newport County - Walsall",
+   "mercado": "Total de Tiros de Esquina a favor de Newport County",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.63,
+   "esperado": 7.55,
+   "prob": 0.816,
+   "cuota_minima": 1.27,
+   "ventaja": 0.33,
+   "kelly": 0.524,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 3.8,
-     "corners_contra": 4.4,
+     "corners": 6.3,
+     "corners_contra": 4.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 6.1,
+     "corners": 5.2,
+     "corners_contra": 6.5,
      "n": 10
     }
    }
@@ -275,54 +221,27 @@
   },
   {
    "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Barnsley - Wycombe Wanderers",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.37,
-   "esperado": 16.99,
-   "prob": 0.945,
-   "cuota_minima": 1.1,
-   "ventaja": 0.294,
-   "kelly": 0.795,
+   "liga": "Escocia Championship",
+   "partido": "Greenock Morton - Ayr United",
+   "mercado": "Total de Tiros de Esquina a favor de Ayr United",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.63,
+   "esperado": 3.72,
+   "prob": 0.795,
+   "cuota_minima": 1.31,
+   "ventaja": 0.296,
+   "kelly": 0.47,
    "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 7.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.0,
-     "corners_contra": 6.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Championship",
-   "partido": "Coventry City - Ipswich Town",
-   "mercado": "Número total de tiros por parte de Ipswich Town (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 14.5",
-   "cuota": 1.43,
-   "esperado": 9.35,
-   "prob": 0.889,
-   "cuota_minima": 1.17,
-   "ventaja": 0.272,
-   "kelly": 0.631,
-   "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 17.6,
-     "tiros_contra": 8.5,
+     "corners": 3.8,
+     "corners_contra": 4.4,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 13.5,
-     "tiros_contra": 11.9,
+     "corners": 3.9,
+     "corners_contra": 6.1,
      "n": 10
     }
    }
@@ -333,12 +252,12 @@
    "partido": "Oxford United - Sheffield Wednesday",
    "mercado": "Total de Tiros de Esquina",
    "seleccion": "Menos de 12.5",
-   "cuota": 1.38,
+   "cuota": 1.4,
    "esperado": 7.66,
    "prob": 0.914,
    "cuota_minima": 1.14,
-   "ventaja": 0.261,
-   "kelly": 0.686,
+   "ventaja": 0.279,
+   "kelly": 0.697,
    "clave": "corners",
    "lado": "t",
    "datos": {
@@ -350,6 +269,60 @@
     "visita_fuera": {
      "corners": 2.8,
      "corners_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "Championship",
+   "partido": "Oxford United - Sheffield Wednesday",
+   "mercado": "Total de Tiros de Esquina a favor de Sheffield Wednesday",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.34,
+   "esperado": 2.86,
+   "prob": 0.943,
+   "cuota_minima": 1.1,
+   "ventaja": 0.263,
+   "kelly": 0.774,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.7,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.8,
+     "corners_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Championship",
+   "partido": "Coventry City - Ipswich Town",
+   "mercado": "Número total de tiros por parte de Ipswich Town (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 14.5",
+   "cuota": 1.42,
+   "esperado": 9.35,
+   "prob": 0.889,
+   "cuota_minima": 1.17,
+   "ventaja": 0.263,
+   "kelly": 0.625,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.6,
+     "tiros_contra": 8.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 13.5,
+     "tiros_contra": 11.9,
      "n": 10
     }
    }
@@ -383,27 +356,27 @@
   },
   {
    "inicio": "2026-12-01 14:45",
-   "liga": "Championship",
-   "partido": "Oxford United - Sheffield Wednesday",
-   "mercado": "Total de Tiros de Esquina a favor de Sheffield Wednesday",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.32,
-   "esperado": 2.86,
-   "prob": 0.943,
-   "cuota_minima": 1.1,
-   "ventaja": 0.244,
-   "kelly": 0.763,
+   "liga": "League One",
+   "partido": "Barnsley - Wycombe Wanderers",
+   "mercado": "Total de Tiros de Esquina a favor de Barnsley",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.47,
+   "esperado": 7.97,
+   "prob": 0.847,
+   "cuota_minima": 1.23,
+   "ventaja": 0.245,
+   "kelly": 0.521,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.7,
-     "corners_contra": 4.8,
+     "corners": 7.0,
+     "corners_contra": 7.7,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 2.8,
-     "corners_contra": 5.9,
+     "corners": 6.0,
+     "corners_contra": 6.6,
      "n": 10
     }
    }
@@ -431,33 +404,6 @@
     "visita_fuera": {
      "corners": 3.4,
      "corners_contra": 9.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:00",
-   "liga": "Eredivisie",
-   "partido": "Willem II - Excelsior Rotterdam",
-   "mercado": "Total de Tiros de Esquina a favor de Willem II",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.54,
-   "esperado": 6.15,
-   "prob": 0.805,
-   "cuota_minima": 1.29,
-   "ventaja": 0.239,
-   "kelly": 0.443,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.17,
-     "corners_contra": 4.83,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -571,28 +517,28 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Barnsley - Wycombe Wanderers",
-   "mercado": "Total de Tiros de Esquina a favor de Barnsley",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.42,
-   "esperado": 7.97,
-   "prob": 0.847,
-   "cuota_minima": 1.23,
-   "ventaja": 0.202,
-   "kelly": 0.482,
-   "clave": "corners",
-   "lado": "l",
+   "inicio": "2026-12-01 15:00",
+   "liga": "Championship",
+   "partido": "Coventry City - Ipswich Town",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 29.5",
+   "cuota": 1.46,
+   "esperado": 23.58,
+   "prob": 0.822,
+   "cuota_minima": 1.26,
+   "ventaja": 0.2,
+   "kelly": 0.436,
+   "clave": "tiros",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 7.7,
+     "tiros": 17.6,
+     "tiros_contra": 8.5,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 6.0,
-     "corners_contra": 6.6,
+     "tiros": 13.5,
+     "tiros_contra": 11.9,
      "n": 10
     }
    }
@@ -620,6 +566,33 @@
     "visita_fuera": {
      "tarjetas": 3.0,
      "tarjetas_contra": 2.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:00",
+   "liga": "Eredivisie",
+   "partido": "Willem II - Excelsior Rotterdam",
+   "mercado": "Total de Tiros de Esquina a favor de Excelsior Rotterdam",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.46,
+   "esperado": 4.3,
+   "prob": 0.819,
+   "cuota_minima": 1.27,
+   "ventaja": 0.196,
+   "kelly": 0.425,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.17,
+     "corners_contra": 4.83,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 3.9,
+     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -706,28 +679,28 @@
    }
   },
   {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Championship",
-   "partido": "Coventry City - Ipswich Town",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 30.5",
-   "cuota": 1.37,
-   "esperado": 23.58,
-   "prob": 0.855,
-   "cuota_minima": 1.22,
-   "ventaja": 0.172,
-   "kelly": 0.465,
-   "clave": "tiros",
-   "lado": "t",
+   "inicio": "2026-12-01 14:00",
+   "liga": "Eredivisie",
+   "partido": "Willem II - Excelsior Rotterdam",
+   "mercado": "Total de Tiros de Esquina a favor de Willem II",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.44,
+   "esperado": 6.15,
+   "prob": 0.805,
+   "cuota_minima": 1.29,
+   "ventaja": 0.159,
+   "kelly": 0.36,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 17.6,
-     "tiros_contra": 8.5,
-     "n": 10
+     "corners": 6.17,
+     "corners_contra": 4.83,
+     "n": 6
     },
     "visita_fuera": {
-     "tiros": 13.5,
-     "tiros_contra": 11.9,
+     "corners": 3.9,
+     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -736,25 +709,25 @@
    "inicio": "2026-12-01 15:00",
    "liga": "Serie A",
    "partido": "Inter - Genoa",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.44,
-   "esperado": 7.88,
-   "prob": 0.803,
-   "cuota_minima": 1.3,
-   "ventaja": 0.156,
-   "kelly": 0.354,
-   "clave": "tiros_puerta",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 8.5",
+   "cuota": 2.02,
+   "esperado": 8.23,
+   "prob": 0.568,
+   "cuota_minima": 1.83,
+   "ventaja": 0.147,
+   "kelly": 0.144,
+   "clave": "corners",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 6.6,
-     "tiros_puerta_contra": 2.9,
+     "corners": 6.2,
+     "corners_contra": 3.4,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 4.3,
+     "corners": 3.9,
+     "corners_contra": 4.2,
      "n": 10
     }
    }
@@ -787,28 +760,28 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Notts County - AFC Wimbledon",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 11.5",
-   "cuota": 1.38,
-   "esperado": 8.38,
-   "prob": 0.818,
-   "cuota_minima": 1.27,
-   "ventaja": 0.129,
-   "kelly": 0.339,
-   "clave": "corners",
-   "lado": "t",
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de tarjetas - Genoa",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.17,
+   "esperado": 0.86,
+   "prob": 0.97,
+   "cuota_minima": 1.07,
+   "ventaja": 0.135,
+   "kelly": 0.793,
+   "clave": "tarjetas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 5.0,
-     "corners_contra": 3.86,
-     "n": 7
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.3,
+     "n": 10
     },
     "visita_fuera": {
-     "corners": 4.6,
-     "corners_contra": 5.7,
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.8,
      "n": 10
     }
    }
@@ -868,60 +841,6 @@
    }
   },
   {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Championship",
-   "partido": "Coventry City - Ipswich Town",
-   "mercado": "Total de tarjetas - Coventry City",
-   "seleccion": "Menos de 1.5",
-   "cuota": 1.91,
-   "esperado": 1.49,
-   "prob": 0.589,
-   "cuota_minima": 1.76,
-   "ventaja": 0.126,
-   "kelly": 0.138,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 3.0,
-     "tarjetas_contra": 2.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Notts County - AFC Wimbledon",
-   "mercado": "Total de Tiros de Esquina a favor de Notts County",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.5,
-   "esperado": 4.92,
-   "prob": 0.747,
-   "cuota_minima": 1.39,
-   "ventaja": 0.121,
-   "kelly": 0.242,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.0,
-     "corners_contra": 3.86,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 4.6,
-     "corners_contra": 5.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-01 14:45",
    "liga": "League One",
    "partido": "Huddersfield Town - Stevenage FC",
@@ -949,27 +868,54 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:00",
-   "liga": "Eredivisie",
-   "partido": "Willem II - Excelsior Rotterdam",
-   "mercado": "Total de Tiros de Esquina a favor de Excelsior Rotterdam",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.36,
-   "esperado": 4.3,
-   "prob": 0.819,
-   "cuota_minima": 1.27,
+   "inicio": "2026-12-01 15:00",
+   "liga": "Championship",
+   "partido": "Coventry City - Ipswich Town",
+   "mercado": "Total de tarjetas - Coventry City",
+   "seleccion": "Menos de 1.5",
+   "cuota": 1.89,
+   "esperado": 1.49,
+   "prob": 0.589,
+   "cuota_minima": 1.76,
    "ventaja": 0.114,
-   "kelly": 0.316,
-   "clave": "corners",
-   "lado": "v",
+   "kelly": 0.128,
+   "clave": "tarjetas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.17,
-     "corners_contra": 4.83,
-     "n": 6
+     "tarjetas": 1.2,
+     "tarjetas_contra": 2.1,
+     "n": 10
     },
     "visita_fuera": {
-     "corners": 3.9,
+     "tarjetas": 3.0,
+     "tarjetas_contra": 2.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Notts County - AFC Wimbledon",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.36,
+   "esperado": 8.38,
+   "prob": 0.818,
+   "cuota_minima": 1.27,
+   "ventaja": 0.112,
+   "kelly": 0.312,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.0,
+     "corners_contra": 3.86,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.6,
      "corners_contra": 5.7,
      "n": 10
     }
@@ -1003,71 +949,17 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Mansfield Town - Stockport County",
-   "mercado": "Total de Tiros de Esquina a favor de Mansfield Town",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.4,
-   "esperado": 3.74,
-   "prob": 0.793,
-   "cuota_minima": 1.31,
-   "ventaja": 0.11,
-   "kelly": 0.275,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.7,
-     "corners_contra": 4.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.5,
-     "corners_contra": 3.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Genoa",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.66,
-   "esperado": 8.26,
-   "prob": 0.668,
-   "cuota_minima": 1.56,
-   "ventaja": 0.109,
-   "kelly": 0.165,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-01 15:00",
    "liga": "Championship",
    "partido": "Coventry City - Ipswich Town",
    "mercado": "Total de tiros a puerta por parte de Ipswich Town (Resuelta usando Opta Data)",
    "seleccion": "Menos de 6.5",
-   "cuota": 1.14,
+   "cuota": 1.15,
    "esperado": 2.64,
    "prob": 0.965,
    "cuota_minima": 1.08,
-   "ventaja": 0.1,
-   "kelly": 0.712,
+   "ventaja": 0.109,
+   "kelly": 0.729,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -1079,6 +971,33 @@
     "visita_fuera": {
      "tiros_puerta": 4.9,
      "tiros_puerta_contra": 4.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.26,
+   "esperado": 7.83,
+   "prob": 0.872,
+   "cuota_minima": 1.19,
+   "ventaja": 0.099,
+   "kelly": 0.38,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.6,
+     "tiros_puerta_contra": 2.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.9,
+     "tiros_puerta_contra": 4.3,
      "n": 10
     }
    }
@@ -1106,6 +1025,33 @@
     "visita_fuera": {
      "corners": 3.9,
      "corners_contra": 4.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Notts County - AFC Wimbledon",
+   "mercado": "Total de Tiros de Esquina a favor de Notts County",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.47,
+   "esperado": 4.92,
+   "prob": 0.747,
+   "cuota_minima": 1.39,
+   "ventaja": 0.099,
+   "kelly": 0.21,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.0,
+     "corners_contra": 3.86,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.6,
+     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -1140,33 +1086,6 @@
   {
    "inicio": "2026-12-01 14:45",
    "liga": "League One",
-   "partido": "Mansfield Town - Stockport County",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 9.5",
-   "cuota": 2.08,
-   "esperado": 9.57,
-   "prob": 0.528,
-   "cuota_minima": 1.97,
-   "ventaja": 0.098,
-   "kelly": 0.091,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.7,
-     "corners_contra": 4.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.5,
-     "corners_contra": 3.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
    "partido": "Blackpool - Luton Town",
    "mercado": "Total de Tiros de Esquina a favor de Luton Town",
    "seleccion": "Menos de 7.5",
@@ -1195,95 +1114,14 @@
    "inicio": "2026-12-01 15:00",
    "liga": "Serie A",
    "partido": "Inter - Genoa",
-   "mercado": "Total de Tiros de Esquina a favor de Inter",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.25,
-   "esperado": 5.23,
-   "prob": 0.876,
-   "cuota_minima": 1.19,
-   "ventaja": 0.095,
-   "kelly": 0.379,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "Championship",
-   "partido": "Oxford United - Sheffield Wednesday",
-   "mercado": "Total de Tiros de Esquina a favor de Oxford United",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.43,
-   "esperado": 4.8,
-   "prob": 0.761,
-   "cuota_minima": 1.37,
-   "ventaja": 0.089,
-   "kelly": 0.207,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.7,
-     "corners_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 2.8,
-     "corners_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Notts County - AFC Wimbledon",
-   "mercado": "Total de Tiros de Esquina a favor de AFC Wimbledon",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.52,
-   "esperado": 3.46,
-   "prob": 0.717,
-   "cuota_minima": 1.45,
-   "ventaja": 0.089,
-   "kelly": 0.172,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.0,
-     "corners_contra": 3.86,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 4.6,
-     "corners_contra": 5.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Genoa",
    "mercado": "Total de tiros a puerta por parte de Genoa (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.3,
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.61,
    "esperado": 1.99,
-   "prob": 0.837,
-   "cuota_minima": 1.24,
-   "ventaja": 0.088,
-   "kelly": 0.293,
+   "prob": 0.68,
+   "cuota_minima": 1.53,
+   "ventaja": 0.095,
+   "kelly": 0.155,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -1300,28 +1138,55 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:00",
-   "liga": "LaLiga 2",
-   "partido": "Albacete Balompié - UD Las Palmas",
-   "mercado": "Total de Tiros de Esquina a favor de UD Las Palmas",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.6,
-   "esperado": 5.01,
-   "prob": 0.679,
-   "cuota_minima": 1.53,
-   "ventaja": 0.086,
-   "kelly": 0.143,
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Mansfield Town - Stockport County",
+   "mercado": "Total de Tiros de Esquina a favor de Mansfield Town",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.38,
+   "esperado": 3.74,
+   "prob": 0.793,
+   "cuota_minima": 1.31,
+   "ventaja": 0.094,
+   "kelly": 0.247,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 5.0,
+     "corners": 5.7,
+     "corners_contra": 4.6,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 4.8,
+     "corners": 6.5,
+     "corners_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Mansfield Town - Stockport County",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.52,
+   "esperado": 9.57,
+   "prob": 0.717,
+   "cuota_minima": 1.45,
+   "ventaja": 0.09,
+   "kelly": 0.174,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.7,
+     "corners_contra": 4.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.5,
+     "corners_contra": 3.8,
      "n": 10
     }
    }
@@ -1360,11 +1225,11 @@
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 4.5",
    "cuota": 1.74,
-   "esperado": 4.04,
-   "prob": 0.624,
+   "esperado": 4.05,
+   "prob": 0.623,
    "cuota_minima": 1.67,
-   "ventaja": 0.085,
-   "kelly": 0.116,
+   "ventaja": 0.084,
+   "kelly": 0.114,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -1382,16 +1247,43 @@
   },
   {
    "inicio": "2026-12-01 15:00",
+   "liga": "Championship",
+   "partido": "Coventry City - Ipswich Town",
+   "mercado": "Total de Tiros de Esquina a favor de Coventry City",
+   "seleccion": "Menos de 4.5",
+   "cuota": 2.0,
+   "esperado": 4.57,
+   "prob": 0.541,
+   "cuota_minima": 1.92,
+   "ventaja": 0.081,
+   "kelly": 0.081,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.0,
+     "corners_contra": 2.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
    "liga": "Serie A",
    "partido": "Inter - Genoa",
    "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.3,
-   "esperado": 5.88,
-   "prob": 0.833,
-   "cuota_minima": 1.25,
-   "ventaja": 0.083,
-   "kelly": 0.277,
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.2,
+   "esperado": 5.84,
+   "prob": 0.9,
+   "cuota_minima": 1.16,
+   "ventaja": 0.08,
+   "kelly": 0.402,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
@@ -1408,56 +1300,29 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Burton Albion - Wigan Athletic",
-   "mercado": "Total de Tiros de Esquina a favor de Burton Albion",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.52,
-   "esperado": 4.35,
-   "prob": 0.711,
-   "cuota_minima": 1.46,
-   "ventaja": 0.081,
-   "kelly": 0.155,
+   "inicio": "2026-12-01 14:00",
+   "liga": "LaLiga 2",
+   "partido": "Albacete Balompié - UD Las Palmas",
+   "mercado": "Total de Tiros de Esquina a favor de UD Las Palmas",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.6,
+   "esperado": 4.98,
+   "prob": 0.675,
+   "cuota_minima": 1.54,
+   "ventaja": 0.08,
+   "kelly": 0.134,
    "clave": "corners",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 4.0,
-     "corners_contra": 6.1,
+     "corners": 6.2,
+     "corners_contra": 5.0,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.6,
-     "corners_contra": 6.3,
+     "corners": 4.3,
+     "corners_contra": 4.8,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Bradford City - Milton Keynes Dons",
-   "mercado": "Total de Tiros de Esquina a favor de Bradford City",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.81,
-   "esperado": 6.57,
-   "prob": 0.597,
-   "cuota_minima": 1.74,
-   "ventaja": 0.081,
-   "kelly": 0.1,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.2,
-     "corners_contra": 3.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.14,
-     "corners_contra": 5.29,
-     "n": 7
     }
    }
   },
@@ -1490,6 +1355,114 @@
   },
   {
    "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Notts County - AFC Wimbledon",
+   "mercado": "Total de Tiros de Esquina a favor de AFC Wimbledon",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.5,
+   "esperado": 3.46,
+   "prob": 0.717,
+   "cuota_minima": 1.45,
+   "ventaja": 0.075,
+   "kelly": 0.15,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.0,
+     "corners_contra": 3.86,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.6,
+     "corners_contra": 5.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 25.5",
+   "cuota": 2.55,
+   "esperado": 27.29,
+   "prob": 0.422,
+   "cuota_minima": 2.47,
+   "ventaja": 0.075,
+   "kelly": 0.049,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.7,
+     "tiros_contra": 8.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 10.1,
+     "tiros_contra": 14.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "Championship",
+   "partido": "Oxford United - Sheffield Wednesday",
+   "mercado": "Total de Tiros de Esquina a favor de Oxford United",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.41,
+   "esperado": 4.8,
+   "prob": 0.761,
+   "cuota_minima": 1.37,
+   "ventaja": 0.074,
+   "kelly": 0.18,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.7,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.8,
+     "corners_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.1,
+   "esperado": 1.73,
+   "prob": 0.975,
+   "cuota_minima": 1.07,
+   "ventaja": 0.073,
+   "kelly": 0.729,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
    "liga": "League Two",
    "partido": "Oldham Athletic - Bristol Rovers",
    "mercado": "Total de Tiros de Esquina a favor de Bristol Rovers",
@@ -1512,6 +1485,87 @@
      "corners": 3.9,
      "corners_contra": 4.3,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de tarjetas - Inter",
+   "seleccion": "Menos de 1.5",
+   "cuota": 1.37,
+   "esperado": 0.86,
+   "prob": 0.782,
+   "cuota_minima": 1.33,
+   "ventaja": 0.072,
+   "kelly": 0.194,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Bradford City - Milton Keynes Dons",
+   "mercado": "Total de Tiros de Esquina a favor de Milton Keynes Dons",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.4,
+   "esperado": 3.95,
+   "prob": 0.765,
+   "cuota_minima": 1.36,
+   "ventaja": 0.071,
+   "kelly": 0.177,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.2,
+     "corners_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.14,
+     "corners_contra": 5.29,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Bradford City - Milton Keynes Dons",
+   "mercado": "Total de Tiros de Esquina a favor de Bradford City",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.47,
+   "esperado": 6.57,
+   "prob": 0.727,
+   "cuota_minima": 1.43,
+   "ventaja": 0.068,
+   "kelly": 0.145,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.2,
+     "corners_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.14,
+     "corners_contra": 5.29,
+     "n": 7
     }
    }
   },
@@ -1543,28 +1597,55 @@
    }
   },
   {
-   "inicio": "2026-12-01 15:00",
-   "liga": "Championship",
-   "partido": "Coventry City - Ipswich Town",
-   "mercado": "Total de Tiros de Esquina a favor de Coventry City",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.97,
-   "esperado": 4.57,
-   "prob": 0.541,
-   "cuota_minima": 1.92,
-   "ventaja": 0.065,
-   "kelly": 0.067,
+   "inicio": "2026-12-01 14:45",
+   "liga": "League One",
+   "partido": "Burton Albion - Wigan Athletic",
+   "mercado": "Total de Tiros de Esquina a favor de Burton Albion",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.5,
+   "esperado": 4.35,
+   "prob": 0.711,
+   "cuota_minima": 1.46,
+   "ventaja": 0.066,
+   "kelly": 0.133,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.0,
-     "corners_contra": 2.1,
+     "corners": 4.0,
+     "corners_contra": 6.1,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 4.4,
+     "corners": 4.6,
+     "corners_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de Tiros de Esquina a favor de Inter",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.15,
+   "esperado": 5.2,
+   "prob": 0.925,
+   "cuota_minima": 1.12,
+   "ventaja": 0.064,
+   "kelly": 0.426,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 3.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.9,
+     "corners_contra": 4.2,
      "n": 10
     }
    }
@@ -1597,33 +1678,6 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:00",
-   "liga": "Eredivisie",
-   "partido": "Willem II - Excelsior Rotterdam",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 11.5",
-   "cuota": 2.9,
-   "esperado": 10.45,
-   "prob": 0.366,
-   "cuota_minima": 2.84,
-   "ventaja": 0.061,
-   "kelly": 0.032,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 6.17,
-     "corners_contra": 4.83,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 5.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-01 14:45",
    "liga": "League Two",
    "partido": "Grimsby Town - Colchester United",
@@ -1651,29 +1705,29 @@
    }
   },
   {
-   "inicio": "2026-12-01 14:45",
-   "liga": "League One",
-   "partido": "Bradford City - Milton Keynes Dons",
-   "mercado": "Total de Tiros de Esquina a favor de Milton Keynes Dons",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.38,
-   "esperado": 3.95,
-   "prob": 0.765,
-   "cuota_minima": 1.36,
-   "ventaja": 0.056,
-   "kelly": 0.147,
+   "inicio": "2026-12-01 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Genoa",
+   "mercado": "Total de Tiros de Esquina a favor de Genoa",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.97,
+   "esperado": 3.03,
+   "prob": 0.538,
+   "cuota_minima": 1.93,
+   "ventaja": 0.06,
+   "kelly": 0.062,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 7.2,
-     "corners_contra": 3.3,
+     "corners": 6.2,
+     "corners_contra": 3.4,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 6.14,
-     "corners_contra": 5.29,
-     "n": 7
+     "corners": 3.9,
+     "corners_contra": 4.2,
+     "n": 10
     }
    }
   },
