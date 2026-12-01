@@ -186,6 +186,7 @@ def detectar(partidos, ahora, max_eventos=120):
                                 "cuota_betplay": m["cuota"], "prob_pinnacle": round(pj, 3),
                                 "cuota_justa": round(1 / pj, 2), "ventaja": round(ev, 3),
                                 "kelly": round(ev / (m["cuota"] - 1), 3), "idea": idea(k),
+                                "clave": [k[0], k[1], k[2]], "local": p["local"], "visita": p["visita"], "fecha": p["fecha"],
                                 "senales": dict(sen), "veredicto": ver, "en_contra": contra})
     errores.sort(key=lambda x: -x["ventaja"])
     # Picks: solo errores respaldados por el análisis; una sola selección por partido y por idea (la de mejor Kelly)

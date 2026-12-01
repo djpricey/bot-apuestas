@@ -13,6 +13,15 @@ BANKROLL_INICIAL = 100.0  # unidades ficticias
 MAX_STAKE = 3.0
 MIN_STAKE = 0.5
 
+# Estrategia "error de precio" (desde 1-dic-2026): apuesta de prueba cuando BetPlay paga
+# más que la cuota justa de Pinnacle. No usa el modelo propio. Sirve de grupo de control
+# frente a los picks del análisis diario.
+ERR_VENTAJA_MIN = 0.05
+ERR_VENTAJA_MAX = 0.25   # más que esto suele ser un dato malo (otro evento, Sub-21, línea mal leída)
+ERR_CUOTA_MAX = 4.0
+ERR_MAX_DIA = 5
+ERR_STAKE = 1.0
+
 
 def _cargar(ruta):
     try:
@@ -36,6 +45,22 @@ def _gana(sel, hg, ag, local, visita):
     return None
 
 
+def _gana_clave(clave, hg, ag):
+    """Liquida por la clave del detector de errores: (categoría, tipo Kambi, línea)."""
+    cat, tipo, linea = clave
+    t = hg + ag
+    if cat == "1x2":
+        return {"OT_ONE": hg > ag, "OT_CROSS": hg == ag, "OT_TWO": ag > hg}.get(tipo)
+    if cat == "dc":
+        return {"OT_ONE_OR_CROSS": hg >= ag, "OT_CROSS_OR_TWO": ag >= hg, "OT_ONE_OR_TWO": hg != ag}.get(tipo)
+    if cat == "goles" and linea is not None:
+        return {"OT_OVER": t > linea, "OT_UNDER": t < linea}.get(tipo)
+    if cat == "btts":
+        ambos = hg > 0 and ag > 0
+        return {"OT_YES": ambos, "OT_NO": not ambos}.get(tipo)
+    return None
+
+
 def liquidar(libro, resultados):
     for a in libro["apuestas"]:
         if a["estado"] != "pendiente":
@@ -53,7 +78,7 @@ def liquidar(libro, resultados):
         hg, ag = (float(r["ag"]), float(r["hg"])) if invertido else (float(r["hg"]), float(r["ag"]))
         if pd.isna(hg) or pd.isna(ag):
             continue
-        g = _gana(a["seleccion"], hg, ag, a["local"], a["visita"])
+        g = _gana_clave(a["clave"], hg, ag) if a.get("clave") else _gana(a["seleccion"], hg, ag, a["local"], a["visita"])
         if g is None:
             continue
         a["resultado"] = f"{int(hg)}-{int(ag)}"
@@ -87,6 +112,49 @@ def apostar(libro, partidos, ahora):
     return nuevas
 
 
+def apostar_errores(libro, errores, ahora):
+    """Apuestas de prueba por error de precio (BetPlay > Pinnacle sin margen). Una por partido, máx. ERR_MAX_DIA por día."""
+    ya = {a["id"] for a in libro["apuestas"]}
+    por_dia = {}
+    for a in libro["apuestas"]:
+        if a.get("origen") == "error_precio":
+            por_dia[a["fecha"]] = por_dia.get(a["fecha"], 0) + 1
+    partidos_ya = {(a["fecha"], a["local"], a["visita"]) for a in libro["apuestas"] if a.get("origen") == "error_precio"}
+    cand = [e for e in errores
+            if e.get("clave") and e.get("local") and ERR_VENTAJA_MIN <= e["ventaja"] <= ERR_VENTAJA_MAX
+            and e["cuota_betplay"] <= ERR_CUOTA_MAX and (e.get("inicio") or "") > ahora.isoformat(timespec="minutes")]
+    nuevas = 0
+    for e in sorted(cand, key=lambda x: -x["kelly"]):
+        clave_p = (e["fecha"], e["local"], e["visita"])
+        if clave_p in partidos_ya or por_dia.get(e["fecha"], 0) >= ERR_MAX_DIA:
+            continue
+        pid = f"{e['fecha']}|{e['liga']}|{e['local']}|{e['visita']}|ERR|{e['seleccion']}"
+        if pid in ya:
+            continue
+        libro["apuestas"].append({
+            "id": pid, "origen": "error_precio", "fecha": e["fecha"], "inicio": e["inicio"], "liga": e["liga"],
+            "local": e["local"], "visita": e["visita"], "mercado": e["mercado"], "seleccion": e["seleccion"],
+            "clave": e["clave"], "cuota": e["cuota_betplay"], "prob": e["prob_pinnacle"], "ev": e["ventaja"],
+            "veredicto_detector": e.get("veredicto"), "stake": ERR_STAKE,
+            "estado": "pendiente", "resultado": "", "ganancia": 0.0,
+            "creada": ahora.isoformat(timespec="minutes"),
+        })
+        ya.add(pid)
+        partidos_ya.add(clave_p)
+        por_dia[e["fecha"]] = por_dia.get(e["fecha"], 0) + 1
+        nuevas += 1
+    return nuevas
+
+
+def _resumen_de(apuestas):
+    cerr = [a for a in apuestas if a["estado"] in ("ganada", "perdida")]
+    gan = sum(a["ganancia"] for a in cerr)
+    jug = sum(a["stake"] for a in cerr)
+    return {"ganancia": round(gan, 2), "roi": round(gan / jug, 4) if jug else None, "cerradas": len(cerr),
+            "ganadas": sum(1 for a in cerr if a["estado"] == "ganada"),
+            "pendientes": sum(1 for a in apuestas if a["estado"] == "pendiente")}
+
+
 def resumen(libro):
     cerr = [a for a in libro["apuestas"] if a["estado"] in ("ganada", "perdida")]
     gan = sum(a["ganancia"] for a in cerr)
@@ -98,13 +166,18 @@ def resumen(libro):
         "cerradas": len(cerr),
         "ganadas": sum(1 for a in cerr if a["estado"] == "ganada"),
         "pendientes": sum(1 for a in libro["apuestas"] if a["estado"] == "pendiente"),
+        "por_origen": {
+            "modelo": _resumen_de([a for a in libro["apuestas"] if a.get("origen", "modelo") == "modelo"]),
+            "error_precio": _resumen_de([a for a in libro["apuestas"] if a.get("origen") == "error_precio"]),
+        },
     }
 
 
-def correr(ruta, partidos, resultados, ahora):
+def correr(ruta, partidos, resultados, ahora, errores=None):
     libro = _cargar(ruta)
     liquidar(libro, resultados)
     n = apostar(libro, partidos, ahora)
+    n += apostar_errores(libro, errores or [], ahora)
     libro["resumen"] = resumen(libro)
     libro["actualizado"] = ahora.isoformat(timespec="minutes")
     with open(ruta, "w", encoding="utf-8") as fh:

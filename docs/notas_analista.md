@@ -87,3 +87,8 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 1-dic: pick de valor Genoa menos de 2.5 tarjetas 1.48 (árbitro Crezzini ~2.3 amarillas). El revisor tumbó Peterborough más de 4.5 córners: el "córners en contra en casa" de football-data (Orient 6.9) no coincidió con APWin (4.9). Regla: antes de un "más córners" de un equipo, contrasta los córners concedidos del rival con una segunda fuente.
 - 1-dic: hoy.json solo traía Pinnacle de la AFC (madrugada). Para copas nacionales (Pokal, Coppa, Copa del Rey) usar cuotas de otras casas en previas (bet365, Betfred) como ancla.
 - 1-dic: un dato del escáner con córners altos y remates/goles casi nulos (Arbroath fuera: 5.0 córners, 4.9 remates, 0.3 goles) es sospechoso de atípico: no publicar sin ver partido a partido.
+
+## BOT: APUESTAS DE PRUEBA POR ERROR DE PRECIO (desde 1-dic-2026, aprobado por el usuario)
+- El libro del bot (docs/data/apuestas_bot.json) ahora anota apuestas de PRUEBA con origen "error_precio": BetPlay paga 5–25 % más que Pinnacle sin margen, cuota ≤ 4.0, una por partido, máx. 5 por día, stake 1 u. NO usa el modelo propio ni el veredicto (lo guarda en "veredicto_detector" para analizar después). Las de origen "modelo" siguen igual (hoy no salen porque el bot aprendió a pesar 100 % el mercado).
+- En la página, estas apuestas van SIEMPRE marcadas como "Prueba del bot (no es pick)". Nunca las mezcles con los picks ni con la escalera.
+- Es un grupo de control: en el reporte, una línea corta comparando "error de precio puro" (resumen.por_origen.error_precio) contra los picks del análisis. Con 50+ cerradas de cada lado, decirle al usuario qué rinde mejor.

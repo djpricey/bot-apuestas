@@ -408,7 +408,7 @@ def main():
 
     # para liquidar se suman los resultados de selecciones que trae API-Football (la base pública llega con días de atraso)
     res_liq = pd.concat([res, sel_api], ignore_index=True) if not sel_api.empty else res
-    correr_libro(os.path.join(SALIDA, "apuestas_bot.json"), partidos, res_liq, ahora)
+    correr_libro(os.path.join(SALIDA, "apuestas_bot.json"), partidos, res_liq, ahora, errores=errores)
     vivo = calificar_en_vivo(res_liq)
     en_vivo = metricas(vivo) if not vivo.empty else {"n": 0}
     with open(os.path.join(SALIDA, "evaluacion.json"), "w", encoding="utf-8") as fh:
