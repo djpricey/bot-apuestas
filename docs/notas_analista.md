@@ -81,3 +81,4 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 30-nov: antes de usar la media de córners "fuera" de los últimos 10, compárala con la de 75 partidos de hoy.json (mercados.datos): Atalanta 3.4 en 10 (con Milan, Juve, Roma, Fiorentina) vs 5.3 en 75. Si difieren mucho, manda la larga y el mercado.
 - 30-nov: escalón 10 = Casa Pia–Braga menos de 3.5 goles a 1.32 (Pinnacle 74.5 %, modelo 77.5 %, revisor 74–76 %). En el límite del modo cuidadoso.
 - Escalera sombra pendiente de liquidar (30-nov): Cagliari–Milan menos de 3.5 goles 1.35 (modelo propio bajo tras el recorte); Beşiktaş o empate vs Galatasaray 1.37 (Pinnacle 70.5 %, derbi).
+- 1-dic (00:36): escalón 10 GANADO (Casa Pia–Braga 1-1, 541 × 1.32 = 714). El usuario decidió SEGUIR CON LOS 714 COMPLETOS, sin retirar nada. Escalón 11 = 714 (miles). No vuelvas a sugerir la protección de retiro salvo que él pregunte.
