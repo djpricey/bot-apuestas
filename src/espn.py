@@ -41,6 +41,8 @@ def _get(url, intentos=3):
             r = requests.get(url, headers=UA, timeout=40)
             if r.status_code == 200:
                 return r.json()
+            if r.status_code in (400, 404):
+                return {}
         except Exception:  # noqa: BLE001
             pass
         time.sleep(2 * (i + 1))
@@ -63,18 +65,19 @@ def _cargar(ruta, vacio):
 
 
 def eventos(slug, desde, hasta):
-    """Partidos terminados de una liga entre dos fechas (YYYYMMDD), en tramos de 30 días."""
-    res = []
+    """Partidos terminados de una liga entre dos fechas (YYYYMMDD). ESPN ya no acepta rangos: va día por día."""
+    from concurrent.futures import ThreadPoolExecutor
     ini = datetime.strptime(desde, "%Y%m%d")
     fin = datetime.strptime(hasta, "%Y%m%d")
-    while ini <= fin:
-        tramo_fin = min(ini + timedelta(days=29), fin)
-        j = _get(f"{BASE}/{slug}/scoreboard?dates={ini:%Y%m%d}-{tramo_fin:%Y%m%d}&limit=900")
+    dias = [(ini + timedelta(days=i)).strftime("%Y%m%d") for i in range((fin - ini).days + 1)]
+    with ThreadPoolExecutor(6) as ex:
+        js = list(ex.map(lambda d: _get(f"{BASE}/{slug}/scoreboard?dates={d}", intentos=2), dias))
+    res, vistos = [], set()
+    for j in js:
         for ev in j.get("events", []):
-            if (ev.get("status", {}).get("type", {}).get("completed")):
+            if ev.get("status", {}).get("type", {}).get("completed") and ev["id"] not in vistos:
+                vistos.add(ev["id"])
                 res.append(ev)
-        ini = tramo_fin + timedelta(days=1)
-        time.sleep(0.3)
     return res
 
 
@@ -109,14 +112,13 @@ def actualizar(desde=None):
     nuevos = 0
     for slug in LIGAS:
         evs = eventos(slug, desde, hasta)
-        for ev in evs:
-            if ev["id"] in datos["partidos"]:
-                continue
-            d = detalle(slug, ev)
-            time.sleep(0.25)
-            if d:
-                datos["partidos"][ev["id"]] = d
-                nuevos += 1
+        faltan = [ev for ev in evs if ev["id"] not in datos["partidos"]]
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(6) as ex:
+            for ev, d in zip(faltan, ex.map(lambda e: detalle(slug, e), faltan)):
+                if d:
+                    datos["partidos"][ev["id"]] = d
+                    nuevos += 1
         print(f"  espn {slug}: {len(evs)} terminados, total guardados {sum(1 for p in datos['partidos'].values() if p['slug'] == slug)}")
     datos["actualizado"] = hoy.isoformat(timespec="minutes")
     with open(RUTA_PARTIDOS, "w", encoding="utf-8") as fh:

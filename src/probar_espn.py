@@ -11,7 +11,8 @@ def ver(url):
 for q in ["dates=20261101-20261130&limit=900", "dates=20261101-20261130", "dates=20261129", "dates=20260801-20260830&limit=900"]:
     print("eng.1", q, ver(f"{BASE}/eng.1/scoreboard?{q}"))
 for s in ["col.1","chi.1","ecu.1","per.1","uru.1","par.1","bol.1","ven.1","conmebol.libertadores","conmebol.sudamericana","col.2","bra.2","arg.2","mex.2","usa.usl.1","crc.1","gua.1","hon.1","concacaf.champions"]:
-    st, n, ids = ver(f"{BASE}/{s}/scoreboard?dates=20261001-20261130")
+    st, n, ids = ver(f"{BASE}/{s}/scoreboard?dates=20261122")
+    if not ids: st, n, ids = ver(f"{BASE}/{s}/scoreboard?dates=20261108")
     det = ""
     if ids:
         j = requests.get(f"{BASE}/{s}/summary?event={ids[0]}", headers=UA, timeout=30).json()
