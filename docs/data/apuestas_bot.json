@@ -187,6 +187,90 @@
    "resultado": "4-0",
    "ganancia": -1.0,
    "creada": "2026-11-20T06:52-05:00"
+  },
+  {
+   "id": "2026-12-02|Premier League|Hull|Nott'm Forest|Local",
+   "fecha": "2026-12-02",
+   "inicio": "2026-12-02T14:30-05:00",
+   "liga": "Premier League",
+   "local": "Hull",
+   "visita": "Nott'm Forest",
+   "seleccion": "Local",
+   "cuota": 3.99,
+   "prob": 0.308,
+   "ev": 0.228,
+   "stake": 2.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T00:56-05:00"
+  },
+  {
+   "id": "2026-12-03|Premier League|Tottenham|Fulham|Menos de 2.5",
+   "fecha": "2026-12-03",
+   "inicio": "2026-12-03T15:00-05:00",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visita": "Fulham",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.02,
+   "prob": 0.524,
+   "ev": 0.059,
+   "stake": 1.5,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T00:56-05:00"
+  },
+  {
+   "id": "2026-12-03|Brasil|Remo|Corinthians|ERR|Menos de 1.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-03",
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "local": "Remo",
+   "visita": "Corinthians",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    1.5
+   ],
+   "cuota": 3.7,
+   "prob": 0.292,
+   "ev": 0.08,
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T00:56-05:00"
+  },
+  {
+   "id": "2026-12-02|Escocia|Kilmarnock|Hibernian|ERR|1",
+   "origen": "error_precio",
+   "fecha": "2026-12-02",
+   "inicio": "2026-12-02T14:45-05:00",
+   "liga": "Escocia",
+   "local": "Kilmarnock",
+   "visita": "Hibernian",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "cuota": 3.4,
+   "prob": 0.314,
+   "ev": 0.068,
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T00:56-05:00"
   }
  ],
  "resumen": {
@@ -195,23 +279,23 @@
   "roi": -0.0221,
   "cerradas": 11,
   "ganadas": 4,
-  "pendientes": 0,
+  "pendientes": 4,
   "por_origen": {
    "modelo": {
     "ganancia": -0.43,
     "roi": -0.0221,
     "cerradas": 11,
     "ganadas": 4,
-    "pendientes": 0
+    "pendientes": 2
    },
    "error_precio": {
     "ganancia": 0,
     "roi": null,
     "cerradas": 0,
     "ganadas": 0,
-    "pendientes": 0
+    "pendientes": 2
    }
   }
  },
- "actualizado": "2026-12-01T23:11-05:00"
+ "actualizado": "2026-12-02T00:56-05:00"
 }

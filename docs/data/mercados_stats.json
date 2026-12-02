@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:11-05:00",
+ "actualizado": "2026-12-02T00:56-05:00",
  "revisados": 43,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -522,12 +522,12 @@
    "partido": "Liverpool - Sunderland",
    "mercado": "Total de Faltas Cometidas por Liverpool (Resuelta usando Opta Data)",
    "seleccion": "Más de 12.5",
-   "cuota": 1.61,
+   "cuota": 1.6,
    "esperado": 16.57,
    "prob": 0.797,
    "cuota_minima": 1.31,
-   "ventaja": 0.283,
-   "kelly": 0.464,
+   "ventaja": 0.275,
+   "kelly": 0.458,
    "clave": "faltas",
    "lado": "l",
    "datos": {
@@ -1138,6 +1138,33 @@
    }
   },
   {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Liverpool - Sunderland",
+   "mercado": "Número total de tiros por parte de Sunderland (Resuelta usando Opta Data)",
+   "seleccion": "Más de 9.5",
+   "cuota": 1.77,
+   "esperado": 11.87,
+   "prob": 0.671,
+   "cuota_minima": 1.55,
+   "ventaja": 0.188,
+   "kelly": 0.244,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.7,
+     "tiros_contra": 12.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 11.3,
+     "tiros_contra": 15.9,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-02 14:45",
    "liga": "Escocia",
    "partido": "St Johnstone - St Mirren",
@@ -1516,33 +1543,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Liverpool - Sunderland",
-   "mercado": "Número total de tiros por parte de Sunderland (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.72,
-   "esperado": 11.87,
-   "prob": 0.671,
-   "cuota_minima": 1.55,
-   "ventaja": 0.154,
-   "kelly": 0.215,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.7,
-     "tiros_contra": 12.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.3,
-     "tiros_contra": 15.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 15:00",
    "liga": "Serie A",
    "partido": "Como - Cremonese",
@@ -1678,6 +1678,33 @@
    }
   },
   {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Liverpool - Sunderland",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.79,
+   "esperado": 8.53,
+   "prob": 0.642,
+   "cuota_minima": 1.62,
+   "ventaja": 0.149,
+   "kelly": 0.189,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 3.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-02 15:00",
    "liga": "Serie A",
    "partido": "Como - Cremonese",
@@ -1700,6 +1727,60 @@
     "visita_fuera": {
      "tarjetas": 1.8,
      "tarjetas_contra": 1.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Liverpool - Sunderland",
+   "mercado": "Total de Tiros de Esquina a favor de Sunderland",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.56,
+   "esperado": 4.25,
+   "prob": 0.735,
+   "cuota_minima": 1.42,
+   "ventaja": 0.146,
+   "kelly": 0.262,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.9,
+     "corners_contra": 5.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.7,
+     "corners_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Liverpool - Sunderland",
+   "mercado": "Número total de tiros por parte de Liverpool (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 20.5",
+   "cuota": 1.58,
+   "esperado": 17.47,
+   "prob": 0.724,
+   "cuota_minima": 1.44,
+   "ventaja": 0.145,
+   "kelly": 0.249,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.7,
+     "tiros_contra": 12.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 11.3,
+     "tiros_contra": 15.9,
      "n": 10
     }
    }
@@ -1813,33 +1894,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Liverpool - Sunderland",
-   "mercado": "Número total de tiros por parte de Liverpool (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 20.5",
-   "cuota": 1.57,
-   "esperado": 17.47,
-   "prob": 0.724,
-   "cuota_minima": 1.44,
-   "ventaja": 0.137,
-   "kelly": 0.241,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.7,
-     "tiros_contra": 12.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.3,
-     "tiros_contra": 15.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 14:45",
    "liga": "Escocia",
    "partido": "Kilmarnock - Hibernian",
@@ -1924,25 +1978,25 @@
    "inicio": "2026-12-02 14:30",
    "liga": "Premier League",
    "partido": "Liverpool - Sunderland",
-   "mercado": "Total de Tiros de Esquina a favor de Sunderland",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.54,
-   "esperado": 4.25,
-   "prob": 0.735,
-   "cuota_minima": 1.42,
-   "ventaja": 0.132,
-   "kelly": 0.244,
-   "clave": "corners",
+   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.48,
+   "esperado": 3.54,
+   "prob": 0.457,
+   "cuota_minima": 2.28,
+   "ventaja": 0.133,
+   "kelly": 0.09,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 6.9,
-     "corners_contra": 5.1,
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 3.4,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.7,
-     "corners_contra": 5.1,
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 5.0,
      "n": 10
     }
    }
@@ -2706,33 +2760,6 @@
   {
    "inicio": "2026-12-02 14:30",
    "liga": "Premier League",
-   "partido": "Liverpool - Sunderland",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.49,
-   "esperado": 8.53,
-   "prob": 0.74,
-   "cuota_minima": 1.4,
-   "ventaja": 0.103,
-   "kelly": 0.21,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
    "partido": "Manchester City - Leeds United",
    "mercado": "Total de Tiros de Esquina",
    "seleccion": "Más de 7.5",
@@ -2780,6 +2807,33 @@
     "visita_fuera": {
      "tiros_puerta": 3.4,
      "tiros_puerta_contra": 4.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Liverpool - Sunderland",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 10.5",
+   "cuota": 2.08,
+   "esperado": 11.13,
+   "prob": 0.529,
+   "cuota_minima": 1.97,
+   "ventaja": 0.101,
+   "kelly": 0.093,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 6.9,
+     "corners_contra": 5.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.7,
+     "corners_contra": 5.1,
      "n": 10
     }
    }
@@ -2920,33 +2974,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Liverpool - Sunderland",
-   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.4,
-   "esperado": 3.54,
-   "prob": 0.457,
-   "cuota_minima": 2.28,
-   "ventaja": 0.097,
-   "kelly": 0.069,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 14:45",
    "liga": "Escocia",
    "partido": "Falkirk - Motherwell",
@@ -2996,33 +3023,6 @@
     "visita_fuera": {
      "tarjetas": 2.3,
      "tarjetas_contra": 1.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Liverpool - Sunderland",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 10.5",
-   "cuota": 2.07,
-   "esperado": 11.13,
-   "prob": 0.529,
-   "cuota_minima": 1.97,
-   "ventaja": 0.096,
-   "kelly": 0.089,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 6.9,
-     "corners_contra": 5.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.7,
-     "corners_contra": 5.1,
      "n": 10
     }
    }
@@ -3347,33 +3347,6 @@
     "visita_fuera": {
      "tarjetas": 2.4,
      "tarjetas_contra": 1.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Chelsea - Crystal Palace",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 25.5",
-   "cuota": 2.48,
-   "esperado": 27.0,
-   "prob": 0.438,
-   "cuota_minima": 2.37,
-   "ventaja": 0.087,
-   "kelly": 0.059,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 14.2,
-     "tiros_contra": 12.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 9.7,
-     "tiros_contra": 17.0,
      "n": 10
     }
    }
