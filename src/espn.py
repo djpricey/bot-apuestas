@@ -1,0 +1,168 @@
+"""Estadísticas por partido desde la API pública de ESPN (sin clave).
+
+Guarda por partido: remates, remates a puerta, córners, faltas, amarillas, rojas,
+atajadas y posesión de cada equipo. Con eso arma promedios casa/fuera (últimos 10)
+para los mercados de remates, remates a puerta, atajadas y faltas.
+
+Uso:
+  python -m src.espn                 # actualiza los últimos 4 días y recalcula promedios
+  python -m src.espn desde=20260701  # recarga desde esa fecha (primera vez)
+"""
+import json
+import os
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+SALIDA = os.path.join("docs", "data")
+RUTA_PARTIDOS = os.path.join(SALIDA, "espn_partidos.json")
+RUTA_STATS = os.path.join(SALIDA, "estadisticas_espn.json")
+BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"}
+
+# slug de ESPN -> nombre de liga del bot
+LIGAS = {
+    "eng.1": "Premier League", "eng.2": "Championship", "esp.1": "LaLiga", "ita.1": "Serie A",
+    "ger.1": "Bundesliga", "fra.1": "Ligue 1", "ned.1": "Eredivisie", "por.1": "Portugal",
+    "sco.1": "Escocia", "bel.1": "Bélgica", "tur.1": "Turquía", "col.1": "Colombia",
+    "mex.1": "México", "bra.1": "Brasil", "arg.1": "Argentina", "usa.1": "MLS",
+    "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League",
+}
+CAMPOS = {"totalShots": "remates", "shotsOnTarget": "a_puerta", "wonCorners": "corners", "foulsCommitted": "faltas",
+          "yellowCards": "amarillas", "redCards": "rojas", "saves": "atajadas", "possessionPct": "posesion"}
+N_ULTIMOS = 10
+
+
+def _get(url, intentos=3):
+    for i in range(intentos):
+        try:
+            r = requests.get(url, headers=UA, timeout=40)
+            if r.status_code == 200:
+                return r.json()
+        except Exception:  # noqa: BLE001
+            pass
+        time.sleep(2 * (i + 1))
+    return {}
+
+
+def _num(v):
+    try:
+        return float(str(v).replace("%", ""))
+    except (TypeError, ValueError):
+        return None
+
+
+def _cargar(ruta, vacio):
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return vacio
+
+
+def eventos(slug, desde, hasta):
+    """Partidos terminados de una liga entre dos fechas (YYYYMMDD), en tramos de 30 días."""
+    res = []
+    ini = datetime.strptime(desde, "%Y%m%d")
+    fin = datetime.strptime(hasta, "%Y%m%d")
+    while ini <= fin:
+        tramo_fin = min(ini + timedelta(days=29), fin)
+        j = _get(f"{BASE}/{slug}/scoreboard?dates={ini:%Y%m%d}-{tramo_fin:%Y%m%d}&limit=900")
+        for ev in j.get("events", []):
+            if (ev.get("status", {}).get("type", {}).get("completed")):
+                res.append(ev)
+        ini = tramo_fin + timedelta(days=1)
+        time.sleep(0.3)
+    return res
+
+
+def detalle(slug, ev):
+    s = _get(f"{BASE}/{slug}/summary?event={ev['id']}")
+    equipos = s.get("boxscore", {}).get("teams", [])
+    comp = (ev.get("competitions") or [{}])[0]
+    lado = {c["team"]["id"]: c.get("homeAway") for c in comp.get("competitors", [])}
+    goles = {c.get("homeAway"): _num(c.get("score")) for c in comp.get("competitors", [])}
+    out = {"id": ev["id"], "liga": LIGAS[slug], "slug": slug, "fecha": ev["date"][:10]}
+    for t in equipos:
+        ha = lado.get(t["team"]["id"])
+        if ha not in ("home", "away"):
+            continue
+        st = {CAMPOS[x["name"]]: _num(x.get("displayValue")) for x in t.get("statistics", []) if x.get("name") in CAMPOS}
+        clave = "local" if ha == "home" else "visita"
+        out[clave] = t["team"]["displayName"]
+        out[clave + "_stats"] = st
+    out["goles"] = [goles.get("home"), goles.get("away")]
+    if "local" not in out or "visita" not in out:
+        return None
+    if out["local_stats"].get("remates") is None or out["visita_stats"].get("remates") is None:
+        return None  # partido sin estadísticas (pasa en ligas chicas)
+    return out
+
+
+def actualizar(desde=None):
+    datos = _cargar(RUTA_PARTIDOS, {"partidos": {}})
+    hoy = datetime.now(timezone(timedelta(hours=-5)))
+    desde = desde or (hoy - timedelta(days=4)).strftime("%Y%m%d")
+    hasta = hoy.strftime("%Y%m%d")
+    nuevos = 0
+    for slug in LIGAS:
+        evs = eventos(slug, desde, hasta)
+        for ev in evs:
+            if ev["id"] in datos["partidos"]:
+                continue
+            d = detalle(slug, ev)
+            time.sleep(0.25)
+            if d:
+                datos["partidos"][ev["id"]] = d
+                nuevos += 1
+        print(f"  espn {slug}: {len(evs)} terminados, total guardados {sum(1 for p in datos['partidos'].values() if p['slug'] == slug)}")
+    datos["actualizado"] = hoy.isoformat(timespec="minutes")
+    with open(RUTA_PARTIDOS, "w", encoding="utf-8") as fh:
+        json.dump(datos, fh, ensure_ascii=False)
+    print(f"ESPN: {nuevos} partidos nuevos")
+    return datos
+
+
+def promedios(datos):
+    """Promedios casa/fuera de los últimos N partidos de liga de cada equipo: a favor y en contra."""
+    por_equipo = {}
+    for p in sorted(datos["partidos"].values(), key=lambda x: x["fecha"]):
+        if p["liga"] in ("Champions League", "Europa League", "Conference League"):
+            continue  # copas aparte: mezclan niveles de liga
+        for yo, rival, cond in (("local", "visita", "casa"), ("visita", "local", "fuera")):
+            clave = (p["liga"], p[yo])
+            fila = {"fecha": p["fecha"]}
+            for c in ("remates", "a_puerta", "corners", "faltas", "amarillas", "rojas", "atajadas", "posesion"):
+                fila[c] = p[yo + "_stats"].get(c)
+                fila[c + "_contra"] = p[rival + "_stats"].get(c)
+            g = p.get("goles") or [None, None]
+            fila["goles"], fila["goles_contra"] = (g[0], g[1]) if yo == "local" else (g[1], g[0])
+            por_equipo.setdefault(clave, {"casa": [], "fuera": []})[cond].append(fila)
+    salida = {}
+    for (liga, eq), conds in por_equipo.items():
+        e = {}
+        for cond, filas in conds.items():
+            ult = filas[-N_ULTIMOS:]
+            if not ult:
+                continue
+            prom = {"n": len(ult), "ultimo": ult[-1]["fecha"]}
+            for c in ult[0]:
+                if c == "fecha":
+                    continue
+                vals = [f[c] for f in ult if f.get(c) is not None]
+                prom[c] = round(sum(vals) / len(vals), 2) if vals else None
+            e[cond] = prom
+        salida.setdefault(liga, {})[eq] = e
+    with open(RUTA_STATS, "w", encoding="utf-8") as fh:
+        json.dump({"actualizado": datos.get("actualizado"), "fuente": "ESPN (Opta/Stats Perform)", "n_ultimos": N_ULTIMOS,
+                   "nota": "Promedio de los últimos 10 partidos de liga en casa y fuera. Remates = totalShots de ESPN.",
+                   "equipos": salida}, fh, ensure_ascii=False, indent=1)
+    print(f"ESPN: promedios de {sum(len(v) for v in salida.values())} equipos en {len(salida)} ligas")
+
+
+if __name__ == "__main__":
+    arg = dict(a.split("=", 1) for a in sys.argv[1:] if "=" in a)
+    d = actualizar(arg.get("desde"))
+    promedios(d)

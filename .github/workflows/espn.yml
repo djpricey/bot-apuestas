@@ -1,0 +1,30 @@
+name: Estadisticas ESPN
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: "Fecha inicial YYYYMMDD (vacío = últimos 4 días)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "20 5 * * *"   # 12:20 a. m. en Colombia, antes de la corrida de las 12:55
+permissions:
+  contents: write
+jobs:
+  espn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          if [ -n "${{ inputs.desde }}" ]; then python -m src.espn desde=${{ inputs.desde }}; else python -m src.espn; fi
+      - run: |
+          git config user.name "bot-apuestas"
+          git config user.email "bot@users.noreply.github.com"
+          git add docs/data/espn_partidos.json docs/data/estadisticas_espn.json
+          git diff --cached --quiet || git commit -m "Estadísticas ESPN $(date -u +%F)"
+          git pull --rebase origin main && git push origin HEAD:main
