@@ -166,3 +166,43 @@ if __name__ == "__main__":
     arg = dict(a.split("=", 1) for a in sys.argv[1:] if "=" in a)
     d = actualizar(arg.get("desde"))
     promedios(d)
+
+
+CONVERTIR = {"remates": "tiros", "a_puerta": "tiros_puerta", "corners": "corners", "faltas": "faltas",
+             "atajadas": "atajadas", "goles": "goles"}
+
+
+def _a_formato_bot(prom):
+    """Pasa un bloque casa/fuera de ESPN al formato de estadisticas.json (tiros, tiros_puerta, tarjetas...)."""
+    out = {"n": prom.get("n", 0)}
+    for a, b in CONVERTIR.items():
+        out[b], out[b + "_contra"] = prom.get(a), prom.get(a + "_contra")
+    for suf in ("", "_contra"):
+        am, ro = prom.get("amarillas" + suf), prom.get("rojas" + suf)
+        out["tarjetas" + suf] = round(am + (ro or 0), 2) if am is not None else None
+    return out
+
+
+def complementar(est_eq, ruta=RUTA_STATS):
+    """Completa las ligas sin tiros/córners/tarjetas (Colombia, Brasil, Argentina, México, MLS) con ESPN.
+    Las ligas que ya traen esos datos de football-data.co.uk no se tocan."""
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            espn = json.load(fh).get("equipos", {})
+    except Exception:  # noqa: BLE001
+        return est_eq, []
+    usadas = []
+    for liga, equipos in espn.items():
+        actual = est_eq.get(liga, {})
+        con_datos = any((v.get("casa") or {}).get("tiros") is not None for v in actual.values())
+        if con_datos:
+            continue
+        est_eq[liga] = {eq: {c: _a_formato_bot(e[c]) for c in ("casa", "fuera") if c in e}
+                        for eq, e in equipos.items()}
+        for v in est_eq[liga].values():
+            v.setdefault("casa", {"n": 0})
+            v.setdefault("fuera", {"n": 0})
+        usadas.append(liga)
+    if usadas:
+        print("  estadísticas ESPN añadidas para:", ", ".join(usadas))
+    return est_eq, usadas

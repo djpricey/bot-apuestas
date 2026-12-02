@@ -22,9 +22,10 @@ jobs:
       - run: pip install requests
       - run: |
           if [ -n "${{ inputs.desde }}" ]; then python -m src.espn desde=${{ inputs.desde }}; else python -m src.espn; fi
+      - run: python -m src.calibrar_tiros || true
       - run: |
           git config user.name "bot-apuestas"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/data/espn_partidos.json docs/data/estadisticas_espn.json
+          git add docs/data/espn_partidos.json docs/data/estadisticas_espn.json docs/calibracion_tiros.md docs/data/factores_tiros.json 2>/dev/null || git add docs/data/espn_partidos.json docs/data/estadisticas_espn.json
           git diff --cached --quiet || git commit -m "Estadísticas ESPN $(date -u +%F)"
           git pull --rebase origin main && git push origin HEAD:main

@@ -391,6 +391,8 @@ def main():
     try:
         with open(os.path.join(SALIDA, "estadisticas.json"), encoding="utf-8") as fh:
             est_eq = json.load(fh).get("equipos", {})
+        from . import espn
+        est_eq, _ = espn.complementar(est_eq)
         cand, revisados = kambi.escanear_estadisticas(ahora, est_eq)
         with open(os.path.join(SALIDA, "mercados_stats.json"), "w", encoding="utf-8") as fh:
             json.dump({"actualizado": ahora.isoformat(timespec="minutes"), "revisados": revisados,
