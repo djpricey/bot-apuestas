@@ -271,6 +271,56 @@
    "resultado": "",
    "ganancia": 0.0,
    "creada": "2026-12-02T00:56-05:00"
+  },
+  {
+   "id": "2026-12-03|Brasil|Bragantino|Fluminense|ERR|Menos de 2.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-03",
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "local": "Bragantino",
+   "visita": "Fluminense",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 2.5",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    2.5
+   ],
+   "cuota": 2.43,
+   "prob": 0.444,
+   "ev": 0.079,
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T17:05-05:00"
+  },
+  {
+   "id": "2026-12-03|Brasil|Palmeiras|Coritiba|ERR|2",
+   "origen": "error_precio",
+   "fecha": "2026-12-03",
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "local": "Palmeiras",
+   "visita": "Coritiba",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "cuota": 2.55,
+   "prob": 0.413,
+   "ev": 0.053,
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-02T17:05-05:00"
   }
  ],
  "resumen": {
@@ -279,7 +329,7 @@
   "roi": -0.0221,
   "cerradas": 11,
   "ganadas": 4,
-  "pendientes": 4,
+  "pendientes": 6,
   "por_origen": {
    "modelo": {
     "ganancia": -0.43,
@@ -293,9 +343,9 @@
     "roi": null,
     "cerradas": 0,
     "ganadas": 0,
-    "pendientes": 2
+    "pendientes": 4
    }
   }
  },
- "actualizado": "2026-12-02T12:09-05:00"
+ "actualizado": "2026-12-02T17:05-05:00"
 }

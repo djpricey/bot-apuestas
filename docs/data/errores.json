@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T12:09-05:00",
+ "actualizado": "2026-12-02T17:05-05:00",
  "umbral": 0.02,
  "picks": [
   {
@@ -61,35 +61,6 @@
    "veredicto": "respaldado",
    "en_contra": [],
    "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-02T14:45-05:00",
-   "liga": "Escocia",
-   "partido": "St Johnstone vs St Mirren",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 3.9,
-   "prob_pinnacle": 0.264,
-   "cuota_justa": 3.79,
-   "ventaja": 0.03,
-   "kelly": 0.01,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "St Johnstone",
-   "visita": "St Mirren",
-   "fecha": "2026-12-02",
-   "senales": {
-    "modelo": 0.241,
-    "rachas": 0.6,
-    "cruces": 0.667
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
   }
  ],
  "errores": [
@@ -99,11 +70,11 @@
    "partido": "Bragantino vs Fluminense",
    "mercado": "Total de goles",
    "seleccion": "Menos de 1.5",
-   "cuota_betplay": 4.9,
+   "cuota_betplay": 5.1,
    "prob_pinnacle": 0.225,
    "cuota_justa": 4.44,
-   "ventaja": 0.103,
-   "kelly": 0.026,
+   "ventaja": 0.147,
+   "kelly": 0.036,
    "idea": "goles-OT_UNDER",
    "clave": [
     "goles",
@@ -157,6 +128,36 @@
    "inicio": "2026-12-02T19:30-05:00",
    "liga": "Brasil",
    "partido": "Bragantino vs Fluminense",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 2.5",
+   "cuota_betplay": 2.43,
+   "prob_pinnacle": 0.444,
+   "cuota_justa": 2.25,
+   "ventaja": 0.079,
+   "kelly": 0.055,
+   "idea": "goles-OT_UNDER",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    2.5
+   ],
+   "local": "Bragantino",
+   "visita": "Fluminense",
+   "fecha": "2026-12-03",
+   "senales": {
+    "modelo": 0.572,
+    "rachas": 0.4,
+    "cruces": 0.333
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
+   ]
+  },
+  {
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "partido": "Bragantino vs Fluminense",
    "mercado": "Resultado Final",
    "seleccion": "2",
    "cuota_betplay": 5.3,
@@ -182,6 +183,65 @@
    "en_contra": [],
    "misma_idea": [
     "X2"
+   ]
+  },
+  {
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "partido": "Palmeiras vs Coritiba",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 2.55,
+   "prob_pinnacle": 0.413,
+   "cuota_justa": 2.42,
+   "ventaja": 0.053,
+   "kelly": 0.034,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "Palmeiras",
+   "visita": "Coritiba",
+   "fecha": "2026-12-03",
+   "senales": {
+    "modelo": 0.086,
+    "rachas": 0.4
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo"
+   ]
+  },
+  {
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "partido": "Cruzeiro vs Internacional",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 5.4,
+   "prob_pinnacle": 0.195,
+   "cuota_justa": 5.13,
+   "ventaja": 0.053,
+   "kelly": 0.012,
+   "idea": "goles-OT_UNDER",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    1.5
+   ],
+   "local": "Cruzeiro",
+   "visita": "Internacional",
+   "fecha": "2026-12-03",
+   "senales": {
+    "modelo": 0.235,
+    "rachas": 0.225,
+    "cruces": 0.0
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
    ]
   },
   {
@@ -219,30 +279,60 @@
    "inicio": "2026-12-02T19:30-05:00",
    "liga": "Brasil",
    "partido": "Bragantino vs Fluminense",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 2.35,
-   "prob_pinnacle": 0.444,
-   "cuota_justa": 2.25,
-   "ventaja": 0.043,
-   "kelly": 0.032,
-   "idea": "goles-OT_UNDER",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "X2",
+   "cuota_betplay": 2.38,
+   "prob_pinnacle": 0.44,
+   "cuota_justa": 2.27,
+   "ventaja": 0.047,
+   "kelly": 0.034,
+   "idea": "visita",
    "clave": [
-    "goles",
-    "OT_UNDER",
-    2.5
+    "dc",
+    "OT_CROSS_OR_TWO",
+    null
    ],
    "local": "Bragantino",
    "visita": "Fluminense",
    "fecha": "2026-12-03",
    "senales": {
-    "modelo": 0.572,
-    "rachas": 0.4,
+    "modelo": 0.63,
+    "rachas": 0.3,
+    "cruces": 0.667
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2026-12-02T19:30-05:00",
+   "liga": "Brasil",
+   "partido": "Bragantino vs Fluminense",
+   "mercado": "Resultado Final",
+   "seleccion": "X",
+   "cuota_betplay": 4.35,
+   "prob_pinnacle": 0.24,
+   "cuota_justa": 4.17,
+   "ventaja": 0.044,
+   "kelly": 0.013,
+   "idea": "otro",
+   "clave": [
+    "1x2",
+    "OT_CROSS",
+    null
+   ],
+   "local": "Bragantino",
+   "visita": "Fluminense",
+   "fecha": "2026-12-03",
+   "senales": {
+    "modelo": 0.293,
+    "rachas": 0.1,
     "cruces": 0.333
    },
    "veredicto": "en contra",
    "en_contra": [
-    "cruces"
+    "rachas"
    ]
   },
   {
@@ -273,96 +363,6 @@
    "veredicto": "respaldado",
    "en_contra": [],
    "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-02T14:45-05:00",
-   "liga": "Escocia",
-   "partido": "Dundee vs Celtic",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 4.5",
-   "cuota_betplay": 4.1,
-   "prob_pinnacle": 0.253,
-   "cuota_justa": 3.95,
-   "ventaja": 0.037,
-   "kelly": 0.012,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    4.5
-   ],
-   "local": "Dundee",
-   "visita": "Celtic",
-   "fecha": "2026-12-02",
-   "senales": {
-    "modelo": 0.248,
-    "rachas": 0.125,
-    "cruces": 0.2
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T14:45-05:00",
-   "liga": "Escocia",
-   "partido": "Dundee vs Celtic",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 1.43,
-   "prob_pinnacle": 0.723,
-   "cuota_justa": 1.38,
-   "ventaja": 0.034,
-   "kelly": 0.079,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Dundee",
-   "visita": "Celtic",
-   "fecha": "2026-12-02",
-   "senales": {
-    "modelo": 0.67,
-    "rachas": 0.325,
-    "cruces": 0.8
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T19:30-05:00",
-   "liga": "Brasil",
-   "partido": "Bragantino vs Fluminense",
-   "mercado": "Doble Oportunidad",
-   "seleccion": "X2",
-   "cuota_betplay": 2.35,
-   "prob_pinnacle": 0.44,
-   "cuota_justa": 2.27,
-   "ventaja": 0.034,
-   "kelly": 0.025,
-   "idea": "visita",
-   "clave": [
-    "dc",
-    "OT_CROSS_OR_TWO",
-    null
-   ],
-   "local": "Bragantino",
-   "visita": "Fluminense",
-   "fecha": "2026-12-03",
-   "senales": {
-    "modelo": 0.63,
-    "rachas": 0.3,
-    "cruces": 0.667
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
   },
   {
    "inicio": "2026-12-02T19:30-05:00",
@@ -398,121 +398,6 @@
   {
    "inicio": "2026-12-02T19:30-05:00",
    "liga": "Brasil",
-   "partido": "Palmeiras vs Coritiba",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 2.5,
-   "prob_pinnacle": 0.413,
-   "cuota_justa": 2.42,
-   "ventaja": 0.032,
-   "kelly": 0.022,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Palmeiras",
-   "visita": "Coritiba",
-   "fecha": "2026-12-03",
-   "senales": {
-    "modelo": 0.086,
-    "rachas": 0.4
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "modelo"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T19:30-05:00",
-   "liga": "Brasil",
-   "partido": "Bragantino vs Fluminense",
-   "mercado": "Resultado Final",
-   "seleccion": "X",
-   "cuota_betplay": 4.3,
-   "prob_pinnacle": 0.24,
-   "cuota_justa": 4.17,
-   "ventaja": 0.032,
-   "kelly": 0.01,
-   "idea": "otro",
-   "clave": [
-    "1x2",
-    "OT_CROSS",
-    null
-   ],
-   "local": "Bragantino",
-   "visita": "Fluminense",
-   "fecha": "2026-12-03",
-   "senales": {
-    "modelo": 0.293,
-    "rachas": 0.1,
-    "cruces": 0.333
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T14:45-05:00",
-   "liga": "Escocia",
-   "partido": "St Johnstone vs St Mirren",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 3.9,
-   "prob_pinnacle": 0.264,
-   "cuota_justa": 3.79,
-   "ventaja": 0.03,
-   "kelly": 0.01,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "St Johnstone",
-   "visita": "St Mirren",
-   "fecha": "2026-12-02",
-   "senales": {
-    "modelo": 0.241,
-    "rachas": 0.6,
-    "cruces": 0.667
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-02T14:30-05:00",
-   "liga": "Premier League",
-   "partido": "Hull vs Nott'm Forest",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 3.5",
-   "cuota_betplay": 3.65,
-   "prob_pinnacle": 0.282,
-   "cuota_justa": 3.55,
-   "ventaja": 0.029,
-   "kelly": 0.011,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    3.5
-   ],
-   "local": "Hull",
-   "visita": "Nott'm Forest",
-   "fecha": "2026-12-02",
-   "senales": {
-    "modelo": 0.207,
-    "rachas": 0.3
-   },
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-02T19:30-05:00",
-   "liga": "Brasil",
    "partido": "Bahia vs Atletico-MG",
    "mercado": "Total de goles",
    "seleccion": "Más de 3.5",
@@ -539,65 +424,6 @@
    "en_contra": [
     "modelo",
     "cruces"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T19:30-05:00",
-   "liga": "Brasil",
-   "partido": "Cruzeiro vs Internacional",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 5.25,
-   "prob_pinnacle": 0.195,
-   "cuota_justa": 5.13,
-   "ventaja": 0.024,
-   "kelly": 0.006,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Cruzeiro",
-   "visita": "Internacional",
-   "fecha": "2026-12-03",
-   "senales": {
-    "modelo": 0.235,
-    "rachas": 0.225,
-    "cruces": 0.0
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "cruces"
-   ]
-  },
-  {
-   "inicio": "2026-12-02T19:30-05:00",
-   "liga": "Brasil",
-   "partido": "Remo vs Corinthians",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 3.5,
-   "prob_pinnacle": 0.292,
-   "cuota_justa": 3.42,
-   "ventaja": 0.022,
-   "kelly": 0.009,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Remo",
-   "visita": "Corinthians",
-   "fecha": "2026-12-03",
-   "senales": {
-    "modelo": 0.283,
-    "rachas": 0.1
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
    ]
   },
   {
