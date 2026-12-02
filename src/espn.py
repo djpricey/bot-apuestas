@@ -28,11 +28,15 @@ LIGAS = {
     "ger.1": "Bundesliga", "fra.1": "Ligue 1", "ned.1": "Eredivisie", "por.1": "Portugal",
     "sco.1": "Escocia", "bel.1": "Bélgica", "tur.1": "Turquía", "col.1": "Colombia",
     "mex.1": "México", "bra.1": "Brasil", "arg.1": "Argentina", "usa.1": "MLS",
+    "chi.1": "Chile", "ecu.1": "Ecuador", "per.1": "Perú", "uru.1": "Uruguay", "par.1": "Paraguay",
+    "bol.1": "Bolivia", "bra.2": "Brasil Serie B", "arg.2": "Argentina Primera Nacional",
+    "conmebol.libertadores": "Libertadores", "conmebol.sudamericana": "Sudamericana",
     "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League",
 }
 CAMPOS = {"totalShots": "remates", "shotsOnTarget": "a_puerta", "wonCorners": "corners", "foulsCommitted": "faltas",
           "yellowCards": "amarillas", "redCards": "rojas", "saves": "atajadas", "possessionPct": "posesion"}
 N_ULTIMOS = 10
+COPAS = ("Champions League", "Europa League", "Conference League", "Libertadores", "Sudamericana")
 
 
 def _get(url, intentos=3):
@@ -131,7 +135,7 @@ def promedios(datos):
     """Promedios casa/fuera de los últimos N partidos de liga de cada equipo: a favor y en contra."""
     por_equipo = {}
     for p in sorted(datos["partidos"].values(), key=lambda x: x["fecha"]):
-        if p["liga"] in ("Champions League", "Europa League", "Conference League"):
+        if p["liga"] in COPAS:
             continue  # copas aparte: mezclan niveles de liga
         for yo, rival, cond in (("local", "visita", "casa"), ("visita", "local", "fuera")):
             clave = (p["liga"], p[yo])

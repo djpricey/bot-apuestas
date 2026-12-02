@@ -34,7 +34,7 @@ def p_mas(linea, mu, f):
 
 def main():
     partidos = sorted(json.load(open(RUTA, encoding="utf-8"))["partidos"].values(), key=lambda p: p["fecha"])
-    partidos = [p for p in partidos if p["liga"] not in ("Champions League", "Europa League", "Conference League")]
+    partidos = [p for p in partidos if p["liga"] not in ("Champions League", "Europa League", "Conference League", "Libertadores", "Sudamericana")]
     hist = defaultdict(lambda: {"casa": [], "fuera": []})
     casos = defaultdict(list)  # stat -> [(mu, real)]
     for p in partidos:
