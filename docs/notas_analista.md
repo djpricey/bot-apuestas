@@ -98,3 +98,11 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 2-dic: un sub-agente de contexto confundió la forma de Kilmarnock con la de dic-2025 ("6 sin ganar, 0-0 en St Mirren"; real: ganó 4-1 el 28-nov). Los resultados de forma se toman de hoy.json (forma.ultimos) o ESPN, no de previas de Sports Mole sin fecha.
 - 2-dic: St Johnstone ascendió en abril-2026: sus promedios "en casa" de football-data mezclan la Championship. No usar sus córners/tarjetas concedidos hasta tener 8+ partidos de Premiership.
 - 2-dic: en la última fecha de una liga (Brasileirão), Pinnacle ya descuenta la motivación; las "ventajas" de 3–5 % del equipo sin nada en juego (Bahia) son humo.
+
+## Remates, a puerta, faltas, atajadas, córners y tarjetas con ESPN (2-dic)
+- Fuente: ESPN (datos Opta), sin clave. `docs/data/estadisticas_espn.json` = últimos 10 de liga en casa / fuera de cada equipo, con a favor y en contra. Se actualiza solo a las 12:20 a. m. (workflow espn.yml).
+- Ligas: Premier, Championship, LaLiga, Serie A, Bundesliga, Ligue 1, Eredivisie, Portugal, Escocia, Bélgica, Turquía y en América: **Colombia, Brasil, Brasil B, Argentina, México, MLS, Chile, Ecuador, Perú, Uruguay, Paraguay, Bolivia** (+ Libertadores/Sudamericana guardadas, sin usarlas en promedios).
+- El escáner de BetPlay (`mercados_stats.json`) ya usa ESPN para las ligas de América que antes no tenían estos datos.
+- Método calibrado (ver `docs/calibracion_tiros.md`, 1.147 partidos sin mirar el futuro): esperado = w·(promedio del equipo y del rival) + (1−w)·media de la liga; luego binomial negativa con su factor. Pesos y factores en `docs/data/factores_tiros.json`. Los totales del partido se acercan mucho a la media de la liga (w 0.2–0.5): no te dejes llevar por un equipo que "siempre" tira mucho.
+- Calibración: dentro de ±5 puntos en casi todos los tramos. Las probabilidades reales casi nunca pasan de 65–70 % en la línea principal: el valor sale de líneas mal puestas en BetPlay, no de "seguros". Úsalo para picks de valor; para la escalera solo líneas alejadas (2+ unidades de colchón).
+- En el análisis por partido muestra siempre: remates, a puerta, córners, faltas y tarjetas esperados de cada equipo (casa/fuera) + la línea de BetPlay + justo/caro.

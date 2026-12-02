@@ -2,6 +2,7 @@
 
 Sin claves ni sesión. Guarda una muestra en docs/data/kambi_probe.json para revisar qué mercados trae.
 """
+import os
 import json
 import time
 import urllib.request
@@ -332,10 +333,30 @@ def _buscar_equipo(nombre, est, liga=None):
     return mejor if s_mejor >= 0.8 else None
 
 
+CLAVE_ESPN = {"tiros": "remates", "tiros_puerta": "a_puerta", "corners": "corners", "faltas": "faltas",
+              "atajadas": "atajadas", "tarjetas": "amarillas"}
+_FACTORES = None
+
+
+def _ajuste(clave, lado):
+    """(peso del equipo, factor de varianza) calibrados con ESPN (docs/data/factores_tiros.json).
+    Sin calibración: peso 1 y el VAR_FACTOR de siempre."""
+    global _FACTORES
+    if _FACTORES is None:
+        try:
+            with open(os.path.join("docs", "data", "factores_tiros.json"), encoding="utf-8") as fh:
+                _FACTORES = json.load(fh)
+        except Exception:  # noqa: BLE001
+            _FACTORES = {}
+    k = f"{CLAVE_ESPN.get(clave, clave)} {dict(l='local', v='visita', t='total')[lado]}"
+    a = _FACTORES.get(k)
+    return (a["peso_equipo"], a["factor"]) if a else (1.0, VAR_FACTOR[clave])
+
+
 def _medias_liga(est_liga):
     """Promedios de la liga: lo que hace un local en casa y un visitante fuera, por estadística."""
     med = {}
-    for c in ("corners", "tarjetas", "tiros", "tiros_puerta", "faltas", "goles"):
+    for c in ("corners", "tarjetas", "tiros", "tiros_puerta", "faltas", "goles", "atajadas"):
         h = [v["casa"].get(c) for v in est_liga.values() if v["casa"].get(c) is not None]
         a = [v["fuera"].get(c) for v in est_liga.values() if v["fuera"].get(c) is not None]
         med[c + "_casa"] = sum(h) / len(h) if h else None
@@ -409,7 +430,8 @@ def escanear_estadisticas(ahora, est, horas=40, max_eventos=180, ev_min=0.05):
         except Exception:  # noqa: BLE001
             continue
         n += 1
-        esp = _esperados(sl, sv, medias.setdefault(el[0], _medias_liga(est[el[0]])))
+        med_l = medias.setdefault(el[0], _medias_liga(est[el[0]]))
+        esp = _esperados(sl, sv, med_l)
         hora = ini.astimezone(timezone(timedelta(hours=-5))).strftime("%Y-%m-%d %H:%M")
         for m in ms:
             t = _tipo_stat(m["en"], e["local"], e["visita"])
@@ -419,9 +441,15 @@ def escanear_estadisticas(ahora, est, horas=40, max_eventos=180, ev_min=0.05):
             mu = (esp.get(clave + "_l") or 0) + (esp.get(clave + "_v") or 0) if lado == "t" else esp.get(f"{clave}_{lado}")
             if not mu:
                 continue
-            if abs(m["linea"] - mu) > 3 * math.sqrt(VAR_FACTOR[clave] * mu) + 1:
+            # encoge hacia la media de la liga con el peso calibrado (lo extremo de un equipo se repite menos)
+            w, fv = _ajuste(clave, lado)
+            mc, mf = med_l.get(clave + "_casa"), med_l.get(clave + "_fuera")
+            base = {"l": mc, "v": mf, "t": (mc + mf) if (mc and mf) else None}[lado]
+            if base:
+                mu = w * mu + (1 - w) * base
+            if abs(m["linea"] - mu) > 3 * math.sqrt(fv * mu) + 1:
                 continue  # línea muy lejos de lo esperado: probablemente otro mercado o dato raro
-            pu = _nb_cdf(m["linea"], mu, VAR_FACTOR[clave])
+            pu = _nb_cdf(m["linea"], mu, fv)
             pj = 1 - pu if m["tipo"] == "OT_OVER" else pu
             evv = pj * m["cuota"] - 1
             if evv >= ev_min and pj >= 0.35:

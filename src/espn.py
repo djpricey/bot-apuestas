@@ -29,7 +29,7 @@ LIGAS = {
     "sco.1": "Escocia", "bel.1": "Bélgica", "tur.1": "Turquía", "col.1": "Colombia",
     "mex.1": "México", "bra.1": "Brasil", "arg.1": "Argentina", "usa.1": "MLS",
     "chi.1": "Chile", "ecu.1": "Ecuador", "per.1": "Perú", "uru.1": "Uruguay", "par.1": "Paraguay",
-    "bol.1": "Bolivia", "bra.2": "Brasil Serie B", "arg.2": "Argentina Primera Nacional",
+    "bol.1": "Bolivia", "bra.2": "Brasil Serie B",
     "conmebol.libertadores": "Libertadores", "conmebol.sudamericana": "Sudamericana",
     "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League",
 }
@@ -85,6 +85,12 @@ def eventos(slug, desde, hasta):
     return res
 
 
+def valido(p):
+    """Descarta partidos sin estadísticas reales (ESPN a veces pone todo en cero)."""
+    rl, rv = p["local_stats"].get("remates"), p["visita_stats"].get("remates")
+    return rl is not None and rv is not None and (rl + rv) > 0
+
+
 def detalle(slug, ev):
     s = _get(f"{BASE}/{slug}/summary?event={ev['id']}")
     equipos = s.get("boxscore", {}).get("teams", [])
@@ -103,9 +109,7 @@ def detalle(slug, ev):
     out["goles"] = [goles.get("home"), goles.get("away")]
     if "local" not in out or "visita" not in out:
         return None
-    if out["local_stats"].get("remates") is None or out["visita_stats"].get("remates") is None:
-        return None  # partido sin estadísticas (pasa en ligas chicas)
-    return out
+    return out if valido(out) else None  # partido sin estadísticas (pasa en ligas chicas)
 
 
 def actualizar(desde=None):
@@ -135,7 +139,7 @@ def promedios(datos):
     """Promedios casa/fuera de los últimos N partidos de liga de cada equipo: a favor y en contra."""
     por_equipo = {}
     for p in sorted(datos["partidos"].values(), key=lambda x: x["fecha"]):
-        if p["liga"] in COPAS:
+        if p["liga"] in COPAS or not valido(p):
             continue  # copas aparte: mezclan niveles de liga
         for yo, rival, cond in (("local", "visita", "casa"), ("visita", "local", "fuera")):
             clave = (p["liga"], p[yo])
