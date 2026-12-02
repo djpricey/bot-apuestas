@@ -108,5 +108,5 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - En el análisis por partido muestra siempre: remates, a puerta, córners, faltas y tarjetas esperados de cada equipo (casa/fuera) + la línea de BetPlay + justo/caro.
 
 ## Apuestas propias del usuario (2-dic)
-- En la base `apuestas` las de tipo "propia" son análisis del usuario (algunas por diversión). Liquidarlas con resultado real, pero NO sumarlas al récord del bot ni a la calibración. Sirven para comparar: cuando el usuario acierte algo que el bot descartó, anotar qué vio él.
+- En la base `apuestas` las de tipo "propia" son del usuario; el campo `motivo` dice "análisis" o "diversión". Medir solo las de análisis. Liquidarlas con resultado real, pero NO sumarlas al récord del bot ni a la calibración. Sirven para comparar: cuando el usuario acierte algo que el bot descartó, anotar qué vio él.
 - Escalón 11 jugado 2-dic: Dundee FC vs Celtic, gana Celtic @1.44, monto 750 (714 del reto + 36 que puso él). Liquidarlo esta noche.
