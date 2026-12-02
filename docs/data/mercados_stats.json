@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T11:08-05:00",
+ "actualizado": "2026-12-02T11:12-05:00",
  "revisados": 43,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -112,33 +112,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee FC - Celtic",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 1.85,
-   "esperado": 9.21,
-   "prob": 0.787,
-   "cuota_minima": 1.32,
-   "ventaja": 0.456,
-   "kelly": 0.536,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.7,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 2.2,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 12:00",
    "liga": "Bundesliga",
    "partido": "Bayer Leverkusen - RB Leipzig",
@@ -215,6 +188,33 @@
     "visita_fuera": {
      "tiros": 7.5,
      "tiros_contra": 17.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 12:00",
+   "liga": "Bundesliga",
+   "partido": "Bayer Leverkusen - RB Leipzig",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 1.72,
+   "esperado": 9.89,
+   "prob": 0.839,
+   "cuota_minima": 1.24,
+   "ventaja": 0.442,
+   "kelly": 0.614,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.6,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 4.1,
+     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -978,6 +978,33 @@
   {
    "inicio": "2026-12-02 14:30",
    "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Paradas del Portero - Manchester City (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.53,
+   "esperado": 3.04,
+   "prob": 0.779,
+   "cuota_minima": 1.34,
+   "ventaja": 0.192,
+   "kelly": 0.362,
+   "clave": "atajadas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.7,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 4.0,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
    "partido": "Liverpool - Sunderland",
    "mercado": "Número total de tiros por parte de Sunderland (Resuelta usando Opta Data)",
    "seleccion": "Más de 9.5",
@@ -1160,60 +1187,6 @@
     "visita_fuera": {
      "corners": 8.1,
      "corners_contra": 2.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 8.5",
-   "cuota": 1.45,
-   "esperado": 12.28,
-   "prob": 0.808,
-   "cuota_minima": 1.29,
-   "ventaja": 0.171,
-   "kelly": 0.38,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.2,
-     "corners_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 6.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Paradas del Portero - Manchester City (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.5,
-   "esperado": 3.04,
-   "prob": 0.779,
-   "cuota_minima": 1.34,
-   "ventaja": 0.168,
-   "kelly": 0.337,
-   "clave": "atajadas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.7,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.0,
-     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -1408,6 +1381,33 @@
    }
   },
   {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de tiros a puerta por parte de Leeds United (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.55,
+   "esperado": 4.16,
+   "prob": 0.745,
+   "cuota_minima": 1.4,
+   "ventaja": 0.154,
+   "kelly": 0.281,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-02 15:00",
    "liga": "Serie A",
    "partido": "Como - Cremonese",
@@ -1543,33 +1543,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 2.12,
-   "esperado": 10.12,
-   "prob": 0.539,
-   "cuota_minima": 1.93,
-   "ventaja": 0.143,
-   "kelly": 0.128,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 14:45",
    "liga": "Bundesliga",
    "partido": "Eintracht Frankfurt - Borussia Dortmund",
@@ -1619,33 +1592,6 @@
     "visita_fuera": {
      "corners": 5.8,
      "corners_contra": 4.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de tiros a puerta por parte de Leeds United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.53,
-   "esperado": 4.16,
-   "prob": 0.745,
-   "cuota_minima": 1.4,
-   "ventaja": 0.14,
-   "kelly": 0.263,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
@@ -2058,33 +2004,6 @@
   {
    "inicio": "2026-12-02 14:30",
    "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de Tiros de Esquina a favor de Leeds United",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.72,
-   "esperado": 2.99,
-   "prob": 0.653,
-   "cuota_minima": 1.59,
-   "ventaja": 0.123,
-   "kelly": 0.171,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.2,
-     "corners_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 6.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
    "partido": "Chelsea - Crystal Palace",
    "mercado": "Total de Tiros de Esquina",
    "seleccion": "Más de 9.5",
@@ -2191,33 +2110,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de Tiros de Esquina a favor de Manchester City",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.16,
-   "esperado": 9.29,
-   "prob": 0.961,
-   "cuota_minima": 1.08,
-   "ventaja": 0.114,
-   "kelly": 0.715,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.2,
-     "corners_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 6.6,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 15:15",
    "liga": "Premier League",
    "partido": "Aston Villa - Everton",
@@ -2272,6 +2164,33 @@
    }
   },
   {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de tarjetas - Leeds United",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.27,
+   "esperado": 1.71,
+   "prob": 0.876,
+   "cuota_minima": 1.19,
+   "ventaja": 0.113,
+   "kelly": 0.419,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.1,
+     "tarjetas_contra": 1.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-02 14:45",
    "liga": "Escocia",
    "partido": "Falkirk - Motherwell",
@@ -2294,6 +2213,33 @@
     "visita_fuera": {
      "tarjetas": 1.9,
      "tarjetas_contra": 1.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de Tiros de Esquina a favor de Leeds United",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.7,
+   "esperado": 2.99,
+   "prob": 0.653,
+   "cuota_minima": 1.59,
+   "ventaja": 0.11,
+   "kelly": 0.157,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.2,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 6.6,
      "n": 10
     }
    }
@@ -2407,6 +2353,33 @@
    }
   },
   {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de Tiros de Esquina a favor de Manchester City",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.15,
+   "esperado": 9.29,
+   "prob": 0.961,
+   "cuota_minima": 1.08,
+   "ventaja": 0.105,
+   "kelly": 0.698,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.2,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 6.6,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-02 14:45",
    "liga": "Bundesliga",
    "partido": "Eintracht Frankfurt - Borussia Dortmund",
@@ -2429,33 +2402,6 @@
     "visita_fuera": {
      "tarjetas": 2.1,
      "tarjetas_contra": 2.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Total de tarjetas - Leeds United",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.26,
-   "esperado": 1.71,
-   "prob": 0.876,
-   "cuota_minima": 1.19,
-   "ventaja": 0.104,
-   "kelly": 0.401,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.1,
-     "tarjetas_contra": 1.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 2.0,
      "n": 10
     }
    }
@@ -2537,6 +2483,33 @@
     "visita_fuera": {
      "corners": 5.5,
      "corners_contra": 6.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 7.5",
+   "cuota": 1.26,
+   "esperado": 12.28,
+   "prob": 0.875,
+   "cuota_minima": 1.19,
+   "ventaja": 0.102,
+   "kelly": 0.392,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.2,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 6.6,
      "n": 10
     }
    }
@@ -2645,33 +2618,6 @@
     "visita_fuera": {
      "tarjetas": 2.3,
      "tarjetas_contra": 1.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 12:00",
-   "liga": "Bundesliga",
-   "partido": "Bayer Leverkusen - RB Leipzig",
-   "mercado": "Número total de tiros por parte de RB Leipzig (Resuelta usando Opta Data)",
-   "seleccion": "Más de 12.5",
-   "cuota": 1.67,
-   "esperado": 14.93,
-   "prob": 0.656,
-   "cuota_minima": 1.58,
-   "ventaja": 0.096,
-   "kelly": 0.143,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 22.5,
-     "tiros_contra": 11.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 16.3,
-     "tiros_contra": 15.5,
      "n": 10
     }
    }
@@ -2957,45 +2903,18 @@
    "prob": 0.656,
    "cuota_minima": 1.58,
    "ventaja": 0.089,
-   "kelly": 0.279,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.7,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.0,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-02 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee FC - Celtic",
-   "mercado": "Total de tarjetas - Celtic",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.0,
-   "esperado": 1.65,
-   "prob": 0.544,
-   "cuota_minima": 1.91,
-   "ventaja": 0.089,
-   "kelly": 0.089,
-   "clave": "tarjetas",
+   "kelly": 0.135,
+   "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 0.9,
-     "tarjetas_contra": 1.5,
+     "tiros": 22.5,
+     "tiros_contra": 11.7,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 2.1,
+     "tiros": 16.3,
+     "tiros_contra": 15.5,
      "n": 10
     }
    }
@@ -3320,6 +3239,33 @@
     "visita_fuera": {
      "corners": 4.8,
      "corners_contra": 5.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-02 14:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Leeds United",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.66,
+   "esperado": 10.12,
+   "prob": 0.651,
+   "cuota_minima": 1.6,
+   "ventaja": 0.08,
+   "kelly": 0.121,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
@@ -3703,33 +3649,6 @@
    }
   },
   {
-   "inicio": "2026-12-02 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester City - Leeds United",
-   "mercado": "Número total de tiros por parte de Manchester City (Resuelta usando Opta Data)",
-   "seleccion": "Más de 15.5",
-   "cuota": 1.6,
-   "esperado": 18.32,
-   "prob": 0.668,
-   "cuota_minima": 1.56,
-   "ventaja": 0.068,
-   "kelly": 0.114,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 17.0,
-     "tiros_contra": 8.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 12.3,
-     "tiros_contra": 15.4,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-02 14:45",
    "liga": "Escocia",
    "partido": "St Johnstone - St Mirren",
@@ -3949,16 +3868,16 @@
    "inicio": "2026-12-02 14:30",
    "liga": "Premier League",
    "partido": "Manchester City - Leeds United",
-   "mercado": "Número total de tiros por parte de Leeds United (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 8.5",
-   "cuota": 2.08,
-   "esperado": 8.86,
-   "prob": 0.508,
-   "cuota_minima": 2.05,
-   "ventaja": 0.057,
-   "kelly": 0.052,
+   "mercado": "Número total de tiros por parte de Manchester City (Resuelta usando Opta Data)",
+   "seleccion": "Más de 16.5",
+   "cuota": 1.77,
+   "esperado": 18.32,
+   "prob": 0.598,
+   "cuota_minima": 1.74,
+   "ventaja": 0.059,
+   "kelly": 0.076,
    "clave": "tiros",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "tiros": 17.0,
