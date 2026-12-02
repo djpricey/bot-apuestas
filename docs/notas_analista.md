@@ -92,3 +92,9 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - El libro del bot (docs/data/apuestas_bot.json) ahora anota apuestas de PRUEBA con origen "error_precio": BetPlay paga 5–25 % más que Pinnacle sin margen, cuota ≤ 4.0, una por partido, máx. 5 por día, stake 1 u. NO usa el modelo propio ni el veredicto (lo guarda en "veredicto_detector" para analizar después). Las de origen "modelo" siguen igual (hoy no salen porque el bot aprendió a pesar 100 % el mercado).
 - En la página, estas apuestas van SIEMPRE marcadas como "Prueba del bot (no es pick)". Nunca las mezcles con los picks ni con la escalera.
 - Es un grupo de control: en el reporte, una línea corta comparando "error de precio puro" (resumen.por_origen.error_precio) contra los picks del análisis. Con 50+ cerradas de cada lado, decirle al usuario qué rinde mejor.
+
+- 2-dic: escalera sombra 11 de 14. Los 3 descartes que perdieron fueron por MOTIVACIÓN (0 de 3); los 11 descartados por colchón/probabilidad ganaron todos. A los 20 casos, proponer al usuario aflojar el umbral de probabilidad (no el de motivación).
+- 2-dic: escalón 11 saltado (2.º día). Sombra pendiente para el 3-dic: Remo–Corinthians menos de 3.5 goles 1.33 (prob. tras recorte), Grêmio–Mirassol menos de 3.5 1.37 (motivación: Grêmio obligado), gana Celtic en Dundee 1.38 (74 %).
+- 2-dic: un sub-agente de contexto confundió la forma de Kilmarnock con la de dic-2025 ("6 sin ganar, 0-0 en St Mirren"; real: ganó 4-1 el 28-nov). Los resultados de forma se toman de hoy.json (forma.ultimos) o ESPN, no de previas de Sports Mole sin fecha.
+- 2-dic: St Johnstone ascendió en abril-2026: sus promedios "en casa" de football-data mezclan la Championship. No usar sus córners/tarjetas concedidos hasta tener 8+ partidos de Premiership.
+- 2-dic: en la última fecha de una liga (Brasileirão), Pinnacle ya descuenta la motivación; las "ventajas" de 3–5 % del equipo sin nada en juego (Bahia) son humo.
