@@ -109,4 +109,11 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 
 ## Apuestas propias del usuario (2-dic)
 - En la base `apuestas` las de tipo "propia" son del usuario; el campo `motivo` dice "análisis" o "diversión". Medir solo las de análisis. Liquidarlas con resultado real, pero NO sumarlas al récord del bot ni a la calibración. Sirven para comparar: cuando el usuario acierte algo que el bot descartó, anotar qué vio él.
-- Escalón 11 jugado 2-dic: Dundee FC vs Celtic, gana Celtic @1.44, monto 750 (714 del reto + 36 que puso él). Liquidarlo esta noche.
+- Escalón 11 jugado 2-dic: Dundee FC vs Celtic, gana Celtic @1.44, monto 750. GANADO (1-3). Escalón 12 = 1,080 (miles).
+
+## 3-dic
+- Escalón 12 saltado (1.er día). Sombra pendiente para el 4-dic: Monterrey–Chivas menos de 3.5 goles 1.30 (Pinnacle 73.9 %), Tottenham menos de 2.5 goles propios 1.25 (75.7 % vía Pinnacle), gana Juventus vs Sassuolo 1.34 (71 %, rotación). Escalera sombra acumulada: 14 de 17.
+- 3-dic: hoy.json solo trajo 8 partidos y errores.json vino vacío; el análisis salió de cuotas_ahora ("@22" + rutas de Copa del Rey, Coppa, Premier). Para el escáner de props usé un script propio con espn_partidos.json + factores_tiros.json (esperado = w·base + (1−w)·media de liga, binomial negativa) y promedié con BetPlay sin margen: casi todo quedó entre −5 % y +5 %.
+- 3-dic: si el revisor deja la prob. en un punto donde la mínima (1.04/p) supera la cuota, no se publica aunque el modelo diga +5 % (Monterrey más de 4.5 córners: 57 % → mínima 1.82 vs 1.80).
+- 3-dic: en Coppa Italia con rotación fuerte, no usar remates de liga del rival de agosto–septiembre: mirar las últimas salidas contra equipos fuertes (Sassuolo 7 y 6 remates en Como y Roma vs media 14).
+- Leverkusen–Leipzig (pedido del 2-dic) era de la Pokal del 2-dic: ya se había jugado. Marcado hecho.
