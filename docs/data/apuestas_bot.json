@@ -200,9 +200,9 @@
    "prob": 0.308,
    "ev": 0.228,
    "stake": 2.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-1",
+   "ganancia": -2.0,
    "creada": "2026-12-02T00:56-05:00"
   },
   {
@@ -267,9 +267,9 @@
    "ev": 0.068,
    "veredicto_detector": "en contra",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-2",
+   "ganancia": -1.0,
    "creada": "2026-12-02T00:56-05:00"
   },
   {
@@ -324,28 +324,28 @@
   }
  ],
  "resumen": {
-  "bankroll": 99.57,
-  "ganancia": -0.43,
-  "roi": -0.0221,
-  "cerradas": 11,
+  "bankroll": 96.57,
+  "ganancia": -3.43,
+  "roi": -0.1524,
+  "cerradas": 13,
   "ganadas": 4,
-  "pendientes": 6,
+  "pendientes": 4,
   "por_origen": {
    "modelo": {
-    "ganancia": -0.43,
-    "roi": -0.0221,
-    "cerradas": 11,
+    "ganancia": -2.43,
+    "roi": -0.113,
+    "cerradas": 12,
     "ganadas": 4,
-    "pendientes": 2
+    "pendientes": 1
    },
    "error_precio": {
-    "ganancia": 0,
-    "roi": null,
-    "cerradas": 0,
+    "ganancia": -1.0,
+    "roi": -1.0,
+    "cerradas": 1,
     "ganadas": 0,
-    "pendientes": 4
+    "pendientes": 3
    }
   }
  },
- "actualizado": "2026-12-03T00:56-05:00"
+ "actualizado": "2026-12-03T08:14-05:00"
 }
