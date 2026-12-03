@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T23:29-05:00",
+ "actualizado": "2026-12-03T00:56-05:00",
  "edge_min": 0.05,
  "escalera": null,
  "partidos": [
@@ -11,49 +11,49 @@
    "visita": "BG Tampines Rovers",
    "solo_mercado": true,
    "pinnacle": {
-    "c1": 1.057,
-    "cx": 12.99,
-    "c2": 16.84,
+    "c1": 1.065,
+    "cx": 11.76,
+    "c2": 16.64,
     "p1x2": [
-     0.874,
-     0.071,
+     0.866,
+     0.078,
      0.055
     ],
     "totales": {
      "3": {
-      "mas": 1.34,
-      "menos": 2.93,
-      "p_mas": 0.686
+      "mas": 1.35,
+      "menos": 2.88,
+      "p_mas": 0.681
      },
      "3.25": {
-      "mas": 1.518,
-      "menos": 2.34,
-      "p_mas": 0.607
+      "mas": 1.529,
+      "menos": 2.31,
+      "p_mas": 0.602
      },
      "3.5": {
-      "mas": 1.704,
-      "menos": 2.04,
-      "p_mas": 0.545
+      "mas": 1.714,
+      "menos": 2.02,
+      "p_mas": 0.541
      },
      "3.75": {
-      "mas": 1.892,
-      "menos": 1.847,
-      "p_mas": 0.494
+      "mas": 1.9,
+      "menos": 1.833,
+      "p_mas": 0.491
      },
      "4": {
-      "mas": 2.16,
-      "menos": 1.628,
-      "p_mas": 0.43
+      "mas": 2.17,
+      "menos": 1.621,
+      "p_mas": 0.428
      },
      "4.25": {
-      "mas": 2.4,
-      "menos": 1.492,
-      "p_mas": 0.383
+      "mas": 2.41,
+      "menos": 1.49,
+      "p_mas": 0.382
      },
      "4.5": {
-      "mas": 2.65,
-      "menos": 1.408,
-      "p_mas": 0.347
+      "mas": 2.66,
+      "menos": 1.406,
+      "p_mas": 0.346
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -62,7 +62,125 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true
+   "betplay": {
+    "id": 1028812777,
+    "nombre": "Machida Zelvia - Tampines Rovers FC",
+    "n_mercados": 4,
+    "mercados": [
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_CROSS",
+      "op": "1X",
+      "linea": null,
+      "cuota": 1.01
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_TWO",
+      "op": "12",
+      "linea": null,
+      "cuota": 1.03
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_CROSS_OR_TWO",
+      "op": "X2",
+      "linea": null,
+      "cuota": 5.5
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.07
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 8.5
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 17.0
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 3.5,
+      "cuota": 1.68
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 3.5,
+      "cuota": 1.96
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.11
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 5.8
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 4.5,
+      "cuota": 2.55
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 4.5,
+      "cuota": 1.41
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 1.26
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 3.2
+     }
+    ]
+   }
   },
   {
    "inicio": "2026-12-03T05:00-05:00",
@@ -72,49 +190,49 @@
    "visita": "PKR Svay Rieng",
    "solo_mercado": true,
    "pinnacle": {
-    "c1": 1.403,
-    "cx": 4.59,
-    "c2": 5.95,
+    "c1": 1.588,
+    "cx": 4.14,
+    "c2": 4.38,
     "p1x2": [
-     0.649,
-     0.198,
-     0.153
+     0.573,
+     0.22,
+     0.208
     ],
     "totales": {
      "2.5": {
-      "mas": 1.366,
-      "menos": 2.85,
-      "p_mas": 0.676
+      "mas": 1.389,
+      "menos": 2.75,
+      "p_mas": 0.664
      },
      "2.75": {
-      "mas": 1.44,
-      "menos": 2.57,
-      "p_mas": 0.641
+      "mas": 1.471,
+      "menos": 2.48,
+      "p_mas": 0.628
      },
      "3": {
-      "mas": 1.561,
-      "menos": 2.31,
-      "p_mas": 0.597
+      "mas": 1.606,
+      "menos": 2.22,
+      "p_mas": 0.58
      },
      "3.25": {
-      "mas": 1.781,
-      "menos": 1.98,
-      "p_mas": 0.526
+      "mas": 1.84,
+      "menos": 1.917,
+      "p_mas": 0.51
      },
      "3.5": {
-      "mas": 1.97,
-      "menos": 1.763,
-      "p_mas": 0.472
+      "mas": 2.04,
+      "menos": 1.714,
+      "p_mas": 0.457
      },
      "3.75": {
-      "mas": 2.2,
-      "menos": 1.595,
-      "p_mas": 0.42
+      "mas": 2.29,
+      "menos": 1.549,
+      "p_mas": 0.403
      },
      "4": {
-      "mas": 2.59,
-      "menos": 1.434,
-      "p_mas": 0.356
+      "mas": 2.73,
+      "menos": 1.395,
+      "p_mas": 0.338
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -123,7 +241,285 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true
+   "betplay": {
+    "id": 1028812779,
+    "nombre": "Shanghai Shenhua - Svay Rieng FC",
+    "n_mercados": 11,
+    "mercados": [
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.2
+     },
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 3.5
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": -1.0,
+      "cuota": 2.12
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": -1.0,
+      "cuota": 3.2
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": -1.0,
+      "cuota": 2.12
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 1.43
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 2.48
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 4.5,
+      "cuota": 3.4
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 4.5,
+      "cuota": 1.24
+     },
+     {
+      "mercado": "Total de goles de Shanghai Shenhua",
+      "en": "Total Goals by Shanghai Shenhua",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 2.28
+     },
+     {
+      "mercado": "Total de goles de Shanghai Shenhua",
+      "en": "Total Goals by Shanghai Shenhua",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 1.48
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_CROSS",
+      "op": "1X",
+      "linea": null,
+      "cuota": 1.11
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_TWO",
+      "op": "12",
+      "linea": null,
+      "cuota": 1.15
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_CROSS_OR_TWO",
+      "op": "X2",
+      "linea": null,
+      "cuota": 2.12
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.42
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 12.5
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 2.6
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 2.0
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 1.63
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 3.5,
+      "cuota": 2.08
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 3.5,
+      "cuota": 1.61
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.53
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 3.95
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 4.7
+     },
+     {
+      "mercado": "Total de goles de Svay Rieng FC",
+      "en": "Total Goals by Svay Rieng FC",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 0.5,
+      "cuota": 1.36
+     },
+     {
+      "mercado": "Total de goles de Svay Rieng FC",
+      "en": "Total Goals by Svay Rieng FC",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 0.5,
+      "cuota": 2.65
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": -2.0,
+      "cuota": 3.5
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": -2.0,
+      "cuota": 3.7
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": -2.0,
+      "cuota": 1.43
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.96
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 2.55
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 4.6
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_YES",
+      "op": "Sí",
+      "linea": null,
+      "cuota": 1.52
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_NO",
+      "op": "No",
+      "linea": null,
+      "cuota": 2.3
+     }
+    ]
+   }
   },
   {
    "inicio": "2026-12-03T05:00-05:00",
@@ -138,40 +534,40 @@
     "c2": null,
     "p1x2": null,
     "totales": {
-     "3.5": {
-      "mas": 1.386,
-      "menos": 2.61,
-      "p_mas": 0.653
-     },
      "3.75": {
-      "mas": 1.46,
-      "menos": 2.39,
-      "p_mas": 0.621
+      "mas": 1.438,
+      "menos": 2.45,
+      "p_mas": 0.63
      },
      "4": {
-      "mas": 1.578,
-      "menos": 2.17,
-      "p_mas": 0.579
+      "mas": 1.534,
+      "menos": 2.21,
+      "p_mas": 0.59
      },
      "4.25": {
-      "mas": 1.775,
-      "menos": 1.917,
-      "p_mas": 0.519
+      "mas": 1.719,
+      "menos": 1.952,
+      "p_mas": 0.532
      },
      "4.5": {
-      "mas": 1.943,
-      "menos": 1.724,
-      "p_mas": 0.47
+      "mas": 1.9,
+      "menos": 1.781,
+      "p_mas": 0.484
      },
      "4.75": {
-      "mas": 2.13,
-      "menos": 1.578,
-      "p_mas": 0.426
+      "mas": 2.1,
+      "menos": 1.621,
+      "p_mas": 0.436
      },
      "5": {
-      "mas": 2.45,
-      "menos": 1.436,
-      "p_mas": 0.37
+      "mas": 2.39,
+      "menos": 1.458,
+      "p_mas": 0.379
+     },
+     "5.25": {
+      "mas": 2.62,
+      "menos": 1.384,
+      "p_mas": 0.346
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -180,7 +576,117 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true
+   "betplay": {
+    "id": 1028966587,
+    "nombre": "Lion City Sailors - Wofoo Tai Po",
+    "n_mercados": 3,
+    "mercados": [
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 4.5,
+      "cuota": 1.81
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 4.5,
+      "cuota": 1.82
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.04
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 12.0
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 25.0
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 1.12
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 4.75
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 3.5,
+      "cuota": 1.35
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 3.5,
+      "cuota": 2.75
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 5.5,
+      "cuota": 2.65
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 5.5,
+      "cuota": 1.38
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.09
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 6.1
+     }
+    ]
+   }
   },
   {
    "inicio": "2026-12-03T05:00-05:00",
@@ -190,49 +696,49 @@
    "visita": "BG Pathum United",
    "solo_mercado": true,
    "pinnacle": {
-    "c1": 1.757,
-    "cx": 3.93,
-    "c2": 3.82,
+    "c1": 1.9,
+    "cx": 3.85,
+    "c2": 3.34,
     "p1x2": [
-     0.524,
-     0.234,
-     0.241
+     0.485,
+     0.239,
+     0.276
     ],
     "totales": {
-     "2.25": {
-      "mas": 1.406,
-      "menos": 2.75,
-      "p_mas": 0.662
-     },
      "2.5": {
-      "mas": 1.568,
-      "menos": 2.29,
-      "p_mas": 0.594
+      "mas": 1.48,
+      "menos": 2.51,
+      "p_mas": 0.629
      },
      "2.75": {
-      "mas": 1.714,
-      "menos": 2.07,
-      "p_mas": 0.547
+      "mas": 1.588,
+      "menos": 2.25,
+      "p_mas": 0.586
      },
      "3": {
-      "mas": 1.943,
-      "menos": 1.84,
-      "p_mas": 0.486
+      "mas": 1.763,
+      "menos": 2.01,
+      "p_mas": 0.533
      },
      "3.25": {
-      "mas": 2.19,
-      "menos": 1.645,
-      "p_mas": 0.429
+      "mas": 2.02,
+      "menos": 1.781,
+      "p_mas": 0.469
      },
      "3.5": {
-      "mas": 2.41,
-      "menos": 1.515,
-      "p_mas": 0.386
+      "mas": 2.23,
+      "menos": 1.621,
+      "p_mas": 0.421
      },
      "3.75": {
-      "mas": 2.83,
-      "menos": 1.386,
-      "p_mas": 0.329
+      "mas": 2.56,
+      "menos": 1.462,
+      "p_mas": 0.364
+     },
+     "4": {
+      "mas": 3.17,
+      "menos": 1.315,
+      "p_mas": 0.293
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -241,7 +747,6 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true,
    "betplay": {
     "id": 1028966588,
     "nombre": "Adelaide United - BG Pathumthani United",
@@ -530,49 +1035,49 @@
    "visita": "Kuching City FC",
    "solo_mercado": true,
    "pinnacle": {
-    "c1": 2.15,
-    "cx": 3.48,
-    "c2": 2.68,
+    "c1": 1.97,
+    "cx": 3.98,
+    "c2": 2.94,
     "p1x2": [
-     0.413,
-     0.255,
-     0.331
+     0.462,
+     0.229,
+     0.309
     ],
     "totales": {
      "2.25": {
-      "mas": 1.393,
-      "menos": 2.62,
-      "p_mas": 0.653
+      "mas": 1.381,
+      "menos": 2.78,
+      "p_mas": 0.668
      },
      "2.5": {
-      "mas": 1.555,
-      "menos": 2.19,
-      "p_mas": 0.585
+      "mas": 1.54,
+      "menos": 2.31,
+      "p_mas": 0.6
      },
      "2.75": {
-      "mas": 1.704,
-      "menos": 1.99,
-      "p_mas": 0.539
+      "mas": 1.684,
+      "menos": 2.08,
+      "p_mas": 0.553
      },
      "3": {
-      "mas": 1.934,
-      "menos": 1.769,
-      "p_mas": 0.478
+      "mas": 1.909,
+      "menos": 1.847,
+      "p_mas": 0.492
      },
      "3.25": {
-      "mas": 2.17,
-      "menos": 1.591,
-      "p_mas": 0.423
+      "mas": 2.16,
+      "menos": 1.636,
+      "p_mas": 0.431
      },
      "3.5": {
-      "mas": 2.38,
-      "menos": 1.471,
-      "p_mas": 0.382
+      "mas": 2.39,
+      "menos": 1.505,
+      "p_mas": 0.386
      },
      "3.75": {
       "mas": 2.76,
-      "menos": 1.355,
-      "p_mas": 0.329
+      "menos": 1.387,
+      "p_mas": 0.334
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -581,7 +1086,245 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true
+   "betplay": {
+    "id": 1028812793,
+    "nombre": "Kitchee - Kuching FA",
+    "n_mercados": 11,
+    "mercados": [
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": -1.0,
+      "cuota": 3.0
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": -1.0,
+      "cuota": 3.2
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": -1.0,
+      "cuota": 1.64
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.65
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 10.5
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 2.12
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_YES",
+      "op": "Sí",
+      "linea": null,
+      "cuota": 1.52
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_NO",
+      "op": "No",
+      "linea": null,
+      "cuota": 2.3
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 2.23
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 1.5
+     },
+     {
+      "mercado": "Total de goles de Kuching FA",
+      "en": "Total Goals by Kuching FA",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 2.28
+     },
+     {
+      "mercado": "Total de goles de Kuching FA",
+      "en": "Total Goals by Kuching FA",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 1.49
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_CROSS",
+      "op": "1X",
+      "linea": null,
+      "cuota": 1.26
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_TWO",
+      "op": "12",
+      "linea": null,
+      "cuota": 1.19
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_CROSS_OR_TWO",
+      "op": "X2",
+      "linea": null,
+      "cuota": 1.64
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 2.45
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 2.35
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 3.45
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 1.57
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 2.15
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 3.5,
+      "cuota": 2.43
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 3.5,
+      "cuota": 1.45
+     },
+     {
+      "mercado": "Total de goles de Kitchee",
+      "en": "Total Goals by Kitchee",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 1.73
+     },
+     {
+      "mercado": "Total de goles de Kitchee",
+      "en": "Total Goals by Kitchee",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 1.86
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.97
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 3.55
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 3.05
+     },
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 1.48
+     },
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 2.25
+     }
+    ]
+   }
   },
   {
    "inicio": "2026-12-03T07:15-05:00",
@@ -591,49 +1334,49 @@
    "visita": "Gangwon FC",
    "solo_mercado": true,
    "pinnacle": {
-    "c1": 4.56,
-    "cx": 3.81,
-    "c2": 1.617,
+    "c1": 4.13,
+    "cx": 3.77,
+    "c2": 1.689,
     "p1x2": [
-     0.199,
-     0.239,
-     0.562
+     0.22,
+     0.241,
+     0.539
     ],
     "totales": {
      "2": {
-      "mas": 1.281,
-      "menos": 3.29,
-      "p_mas": 0.72
+      "mas": 1.294,
+      "menos": 3.21,
+      "p_mas": 0.713
      },
      "2.25": {
-      "mas": 1.456,
-      "menos": 2.52,
-      "p_mas": 0.634
+      "mas": 1.469,
+      "menos": 2.49,
+      "p_mas": 0.629
      },
      "2.5": {
-      "mas": 1.641,
-      "menos": 2.15,
-      "p_mas": 0.567
+      "mas": 1.653,
+      "menos": 2.13,
+      "p_mas": 0.563
      },
      "2.75": {
-      "mas": 1.813,
-      "menos": 1.952,
-      "p_mas": 0.518
+      "mas": 1.826,
+      "menos": 1.925,
+      "p_mas": 0.513
      },
      "3": {
-      "mas": 2.05,
-      "menos": 1.709,
-      "p_mas": 0.455
+      "mas": 2.08,
+      "menos": 1.689,
+      "p_mas": 0.448
      },
      "3.25": {
-      "mas": 2.29,
-      "menos": 1.549,
-      "p_mas": 0.403
+      "mas": 2.33,
+      "menos": 1.531,
+      "p_mas": 0.397
      },
      "3.5": {
-      "mas": 2.54,
-      "menos": 1.45,
-      "p_mas": 0.363
+      "mas": 2.59,
+      "menos": 1.436,
+      "p_mas": 0.357
      }
     },
     "fuente": "Pinnacle vía OddsPapi"
@@ -642,7 +1385,285 @@
    "mercados": [],
    "recomendacion": [],
    "valor": [],
-   "desactualizado": true
+   "betplay": {
+    "id": 1028812787,
+    "nombre": "Phnom Penh Crown FC - Gangwon",
+    "n_mercados": 11,
+    "mercados": [
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 4.4
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 3.75
+     },
+     {
+      "mercado": "Resultado Final",
+      "en": "Full Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 1.58
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 2.55
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 9.5
+     },
+     {
+      "mercado": "Primer gol (Empate: sin goles)",
+      "en": "First Goal (Draw: No Goals)",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 1.47
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 1.19
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 3.8
+     },
+     {
+      "mercado": "Total de goles de Gangwon",
+      "en": "Total Goals by Gangwon",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 1.57
+     },
+     {
+      "mercado": "Total de goles de Gangwon",
+      "en": "Total Goals by Gangwon",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 2.08
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 1.5,
+      "cuota": 2.28
+     },
+     {
+      "mercado": "Total de goles - 1.ª parte",
+      "en": "Total Goals - 1st Half",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 1.5,
+      "cuota": 1.48
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_YES",
+      "op": "Sí",
+      "linea": null,
+      "cuota": 1.66
+     },
+     {
+      "mercado": "Ambos Equipos Marcarán",
+      "en": "Both Teams To Score",
+      "tipo": "OT_NO",
+      "op": "No",
+      "linea": null,
+      "cuota": 2.05
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": 1.0,
+      "cuota": 2.02
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": 1.0,
+      "cuota": 2.95
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": 1.0,
+      "cuota": 2.33
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 3.5,
+      "cuota": 2.55
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 3.5,
+      "cuota": 1.41
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": 2.0,
+      "cuota": 1.35
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": 2.0,
+      "cuota": 3.75
+     },
+     {
+      "mercado": "Hándicap 3-Way",
+      "en": "3-Way Handicap",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": 2.0,
+      "cuota": 4.1
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 4.5
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_CROSS",
+      "op": "X",
+      "linea": null,
+      "cuota": 2.38
+     },
+     {
+      "mercado": "Descanso",
+      "en": "Half Time",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 2.1
+     },
+     {
+      "mercado": "Total de goles de Phnom Penh Crown FC",
+      "en": "Total Goals by Phnom Penh Crown FC",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 0.5,
+      "cuota": 1.43
+     },
+     {
+      "mercado": "Total de goles de Phnom Penh Crown FC",
+      "en": "Total Goals by Phnom Penh Crown FC",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 0.5,
+      "cuota": 2.38
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_CROSS",
+      "op": "1X",
+      "linea": null,
+      "cuota": 2.02
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_ONE_OR_TWO",
+      "op": "12",
+      "linea": null,
+      "cuota": 1.17
+     },
+     {
+      "mercado": "Doble Oportunidad",
+      "en": "Double Chance",
+      "tipo": "OT_CROSS_OR_TWO",
+      "op": "X2",
+      "linea": null,
+      "cuota": 1.12
+     },
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_ONE",
+      "op": "1",
+      "linea": null,
+      "cuota": 3.3
+     },
+     {
+      "mercado": "Apuesta sin empate",
+      "en": "Draw No Bet",
+      "tipo": "OT_TWO",
+      "op": "2",
+      "linea": null,
+      "cuota": 1.23
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_OVER",
+      "op": "Más de",
+      "linea": 2.5,
+      "cuota": 1.62
+     },
+     {
+      "mercado": "Total de goles",
+      "en": "Total Goals",
+      "tipo": "OT_UNDER",
+      "op": "Menos de",
+      "linea": 2.5,
+      "cuota": 2.06
+     }
+    ]
+   }
   },
   {
    "inicio": "2026-12-03T15:00-05:00",
@@ -651,11 +1672,11 @@
      "mercado": "Córners totales",
      "clave": "corners_total",
      "seleccion": "Más de 8.5",
-     "prob": 0.68,
-     "cuota_minima": 1.53,
+     "prob": 0.688,
+     "cuota_minima": 1.51,
      "esperado": 10.96,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -669,11 +1690,11 @@
      "mercado": "Córners totales",
      "clave": "corners_total",
      "seleccion": "Más de 9.5",
-     "prob": 0.613,
-     "cuota_minima": 1.7,
+     "prob": 0.605,
+     "cuota_minima": 1.72,
      "esperado": 10.96,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -687,11 +1708,11 @@
      "mercado": "Córners del local",
      "clave": "corners_local",
      "seleccion": "Más de 3.5",
-     "prob": 0.789,
-     "cuota_minima": 1.32,
+     "prob": 0.796,
+     "cuota_minima": 1.31,
      "esperado": 6.4,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -705,11 +1726,11 @@
      "mercado": "Córners del local",
      "clave": "corners_local",
      "seleccion": "Más de 4.5",
-     "prob": 0.692,
-     "cuota_minima": 1.5,
+     "prob": 0.697,
+     "cuota_minima": 1.49,
      "esperado": 6.4,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -727,7 +1748,7 @@
      "cuota_minima": 1.7,
      "esperado": 6.4,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -741,11 +1762,11 @@
      "mercado": "Córners de la visita",
      "clave": "corners_visita",
      "seleccion": "Más de 2.5",
-     "prob": 0.806,
-     "cuota_minima": 1.29,
+     "prob": 0.811,
+     "cuota_minima": 1.28,
      "esperado": 4.56,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -759,11 +1780,11 @@
      "mercado": "Córners de la visita",
      "clave": "corners_visita",
      "seleccion": "Más de 3.5",
-     "prob": 0.616,
-     "cuota_minima": 1.69,
+     "prob": 0.628,
+     "cuota_minima": 1.66,
      "esperado": 4.56,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -777,11 +1798,11 @@
      "mercado": "Córners de la visita",
      "clave": "corners_visita",
      "seleccion": "Menos de 5.5",
-     "prob": 0.616,
-     "cuota_minima": 1.69,
+     "prob": 0.628,
+     "cuota_minima": 1.66,
      "esperado": 4.56,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_favor": 5.69,
       "local_contra": 4.8,
@@ -795,28 +1816,11 @@
      "mercado": "Tarjetas totales",
      "clave": "tarjetas_total",
      "seleccion": "Más de 2.5",
-     "prob": 0.738,
-     "cuota_minima": 1.41,
+     "prob": 0.734,
+     "cuota_minima": 1.42,
      "esperado": 4.03,
      "respaldado": false,
-     "backtest_n": 1332,
-     "datos": {
-      "local_tarjetas": 2.25,
-      "visita_tarjetas": 2.0,
-      "arbitro": "P Tierney",
-      "arbitro_promedio": 3.67,
-      "arbitro_partidos": 18
-     }
-    },
-    {
-     "mercado": "Tarjetas totales",
-     "clave": "tarjetas_total",
-     "seleccion": "Más de 3.5",
-     "prob": 0.561,
-     "cuota_minima": 1.85,
-     "esperado": 4.03,
-     "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_tarjetas": 2.25,
       "visita_tarjetas": 2.0,
@@ -829,11 +1833,11 @@
      "mercado": "Tarjetas totales",
      "clave": "tarjetas_total",
      "seleccion": "Menos de 4.5",
-     "prob": 0.622,
+     "prob": 0.623,
      "cuota_minima": 1.67,
      "esperado": 4.03,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_tarjetas": 2.25,
       "visita_tarjetas": 2.0,
@@ -846,11 +1850,11 @@
      "mercado": "Tarjetas totales",
      "clave": "tarjetas_total",
      "seleccion": "Menos de 5.5",
-     "prob": 0.738,
-     "cuota_minima": 1.41,
+     "prob": 0.734,
+     "cuota_minima": 1.42,
      "esperado": 4.03,
      "respaldado": false,
-     "backtest_n": 1332,
+     "backtest_n": 1320,
      "datos": {
       "local_tarjetas": 2.25,
       "visita_tarjetas": 2.0,
@@ -867,7 +1871,9 @@
      "prob_datos": 0.75,
      "prob": 0.626,
      "cuota_minima": 1.66,
-     "por": "Menos de 2.5 en 80 % de los de Tottenham y 70 % de los de Fulham"
+     "por": "Menos de 2.5 en 80 % de los de Tottenham y 70 % de los de Fulham",
+     "cuota_casa": 1.93,
+     "paga_suficiente": true
     },
     {
      "seleccion": "Tottenham o empate",
@@ -955,13 +1961,21 @@
    "marcador": "1-1",
    "goles_local": 1.21,
    "goles_visita": 0.98,
-   "c1": null,
-   "cx": null,
-   "c2": null,
-   "co25": null,
-   "cu25": null,
-   "mercado": null,
-   "final": null,
+   "c1": 1.78,
+   "cx": 3.77,
+   "c2": 4.86,
+   "co25": 1.95,
+   "cu25": 1.93,
+   "mercado": [
+    0.544,
+    0.257,
+    0.199
+   ],
+   "final": [
+    0.502,
+    0.271,
+    0.226
+   ],
    "peso_modelo": 0.3,
    "valor": [],
    "bajas": {
@@ -970,73 +1984,73 @@
    },
    "pinnacle": {
     "c1": 1.781,
-    "cx": 3.82,
-    "c2": 4.76,
+    "cx": 3.77,
+    "c2": 4.86,
     "p1x2": [
-     0.543,
-     0.253,
-     0.203
+     0.544,
+     0.257,
+     0.199
     ],
     "totales": {
      "0.5": {
-      "mas": 1.054,
-      "menos": 12.75,
-      "p_mas": 0.924
+      "mas": 1.06,
+      "menos": 11.85,
+      "p_mas": 0.918
      },
      "1.5": {
-      "mas": 1.267,
-      "menos": 3.97,
-      "p_mas": 0.758
+      "mas": 1.291,
+      "menos": 3.75,
+      "p_mas": 0.744
      },
      "1.75": {
-      "mas": 1.322,
-      "menos": 3.51,
-      "p_mas": 0.726
+      "mas": 1.354,
+      "menos": 3.3,
+      "p_mas": 0.709
      },
      "2": {
-      "mas": 1.408,
-      "menos": 3.07,
-      "p_mas": 0.686
+      "mas": 1.456,
+      "menos": 2.86,
+      "p_mas": 0.663
      },
      "2.25": {
-      "mas": 1.636,
-      "menos": 2.36,
-      "p_mas": 0.591
+      "mas": 1.699,
+      "menos": 2.24,
+      "p_mas": 0.569
      },
      "2.5": {
-      "mas": 1.869,
-      "menos": 2.02,
-      "p_mas": 0.519
+      "mas": 1.952,
+      "menos": 1.934,
+      "p_mas": 0.498
      },
      "2.75": {
-      "mas": 2.09,
-      "menos": 1.793,
-      "p_mas": 0.462
+      "mas": 2.19,
+      "menos": 1.724,
+      "p_mas": 0.44
      },
      "3": {
-      "mas": 2.47,
-      "menos": 1.584,
-      "p_mas": 0.391
+      "mas": 2.64,
+      "menos": 1.523,
+      "p_mas": 0.366
      },
      "3.25": {
-      "mas": 2.78,
-      "menos": 1.467,
-      "p_mas": 0.345
+      "mas": 2.96,
+      "menos": 1.423,
+      "p_mas": 0.325
      },
      "3.5": {
-      "mas": 3.1,
-      "menos": 1.392,
-      "p_mas": 0.31
+      "mas": 3.29,
+      "menos": 1.357,
+      "p_mas": 0.292
      }
     },
     "btts": {
-     "si": 1.787,
-     "no": 2.09,
-     "p_si": 0.539
+     "si": 1.854,
+     "no": 2.0,
+     "p_si": 0.519
     },
     "fuente": "Pinnacle vía OddsPapi"
    },
-   "fuente_cuotas": null,
+   "fuente_cuotas": "Pinnacle (OddsPapi)",
    "stats": {
     "local_casa": {
      "n": 10,
@@ -1073,7 +2087,6 @@
      "atajadas_rival": 2.6
     }
    },
-   "pinnacle_anterior": "2026-12-02T00:56-05:00",
    "betplay": {
     "id": 1028072720,
     "nombre": "Tottenham - Fulham",
@@ -8824,7 +9837,7 @@
     },
     {
      "seleccion": "Más de 1.5 goles",
-     "prob_modelo": 0.761,
+     "prob_modelo": 0.76,
      "prob_datos": 0.7,
      "prob": 0.7,
      "cuota_minima": 1.49,
@@ -8909,13 +9922,21 @@
    "marcador": "1-1",
    "goles_local": 1.33,
    "goles_visita": 1.42,
-   "c1": null,
-   "cx": null,
-   "c2": null,
-   "co25": null,
-   "cu25": null,
-   "mercado": null,
-   "final": null,
+   "c1": 2.58,
+   "cx": 3.4,
+   "c2": 2.83,
+   "co25": 2.1,
+   "cu25": 1.78,
+   "mercado": [
+    0.374,
+    0.284,
+    0.341
+   ],
+   "final": [
+    0.374,
+    0.284,
+    0.341
+   ],
    "peso_modelo": 0.0,
    "valor": [],
    "bajas": {
@@ -8923,69 +9944,69 @@
     "visita": []
    },
    "pinnacle": {
-    "c1": 2.38,
-    "cx": 3.44,
-    "c2": 2.98,
+    "c1": 2.58,
+    "cx": 3.4,
+    "c2": 2.83,
     "p1x2": [
-     0.402,
-     0.278,
-     0.321
+     0.374,
+     0.284,
+     0.341
     ],
     "totales": {
      "0.5": {
-      "mas": 1.062,
-      "menos": 10.24,
-      "p_mas": 0.906
+      "mas": 1.076,
+      "menos": 9.58,
+      "p_mas": 0.899
      },
      "1.5": {
-      "mas": 1.292,
-      "menos": 3.56,
-      "p_mas": 0.734
+      "mas": 1.342,
+      "menos": 3.33,
+      "p_mas": 0.713
+     },
+     "1.75": {
+      "mas": 1.427,
+      "menos": 2.94,
+      "p_mas": 0.673
      },
      "2": {
-      "mas": 1.465,
-      "menos": 2.72,
-      "p_mas": 0.65
+      "mas": 1.558,
+      "menos": 2.52,
+      "p_mas": 0.618
      },
      "2.25": {
-      "mas": 1.714,
-      "menos": 2.16,
-      "p_mas": 0.558
+      "mas": 1.833,
+      "menos": 2.04,
+      "p_mas": 0.527
      },
      "2.5": {
-      "mas": 1.961,
-      "menos": 1.869,
-      "p_mas": 0.488
+      "mas": 2.1,
+      "menos": 1.781,
+      "p_mas": 0.459
      },
      "2.75": {
-      "mas": 2.23,
-      "menos": 1.671,
-      "p_mas": 0.428
-     },
-     "3": {
-      "mas": 2.7,
-      "menos": 1.471,
-      "p_mas": 0.353
+      "mas": 2.41,
+      "menos": 1.598,
+      "p_mas": 0.399
      },
      "3.5": {
-      "mas": 3.35,
-      "menos": 1.321,
-      "p_mas": 0.283
+      "mas": 3.67,
+      "menos": 1.293,
+      "p_mas": 0.261
      },
      "4.5": {
-      "mas": 6.39,
-      "menos": 1.117,
-      "p_mas": 0.149
+      "mas": 7.2,
+      "menos": 1.107,
+      "p_mas": 0.133
      }
     },
     "btts": {
-     "si": 1.746,
-     "no": 2.08,
-     "p_si": 0.544
+     "si": 1.84,
+     "no": 2.0,
+     "p_si": 0.521
     },
     "fuente": "Pinnacle vía OddsPapi"
    },
-   "fuente_cuotas": null,
+   "fuente_cuotas": "Pinnacle (OddsPapi)",
    "stats": {
     "local_casa": {
      "n": 10,
@@ -9021,8 +10042,7 @@
      "atajadas": null,
      "atajadas_rival": null
     }
-   },
-   "pinnacle_anterior": "2026-12-02T00:56-05:00"
+   }
   }
  ]
 }
