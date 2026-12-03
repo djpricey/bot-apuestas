@@ -58,6 +58,13 @@ def _gana_clave(clave, hg, ag):
     if cat == "btts":
         ambos = hg > 0 and ag > 0
         return {"OT_YES": ambos, "OT_NO": not ambos}.get(tipo)
+    if cat in ("goles_l", "goles_v") and linea is not None:
+        g = hg if cat == "goles_l" else ag
+        return {"OT_OVER": g > linea, "OT_UNDER": g < linea}.get(tipo)
+    if cat == "dnb":
+        if hg == ag:
+            return "nula"
+        return {"OT_ONE": hg > ag, "OT_TWO": ag > hg}.get(tipo)
     return None
 
 
@@ -82,6 +89,9 @@ def liquidar(libro, resultados):
         if g is None:
             continue
         a["resultado"] = f"{int(hg)}-{int(ag)}"
+        if g == "nula":
+            a["estado"], a["ganancia"] = "nula", 0.0
+            continue
         a["estado"] = "ganada" if g else "perdida"
         a["ganancia"] = round(a["stake"] * (a["cuota"] - 1), 2) if g else -a["stake"]
 

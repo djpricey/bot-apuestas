@@ -102,11 +102,40 @@ def _parse(bo_list):
     return res
 
 
+def _lambdas_pin(pin):
+    """Goles esperados (local, visita) que reproducen el 1X2 y el total principal de Pinnacle (Poisson)."""
+    p = (pin or {}).get("p1x2")
+    tot = [(float(l), v["p_mas"]) for l, v in ((pin or {}).get("totales") or {}).items()
+           if v.get("p_mas") is not None and float(l) % 1 == 0.5]
+    if not p or not tot:
+        return None
+    linea, pmas = min(tot, key=lambda x: abs(x[0] - 2.5))
+    import numpy as np
+    from math import lgamma
+    ls = np.arange(0.05, 4.0, 0.025)
+    k = np.arange(11)
+    lf = np.array([lgamma(i + 1) for i in k])
+    pm = np.exp(-ls[:, None] + k[None, :] * np.log(ls[:, None]) - lf[None, :])  # P(goles=k | lambda)
+    cdf = np.cumsum(pm, axis=1)
+    # P(local > visita) = sum_j P(v=j) * P(l > j)
+    sup = 1 - cdf  # P(X > j)
+    p1 = sup @ pm.T          # p1[a, b] = sum_j P_b(j) * P_a(>j): local a, visita b
+    p2 = (pm @ sup.T)        # p2[a, b] = sum_j P_a(j) * P_b(>j)
+    tot_l = ls[:, None] + ls[None, :]
+    po = 1 - np.exp(-tot_l) * sum(tot_l ** i / math.factorial(i) for i in range(int(linea) + 1))
+    err = (p1 - p[0]) ** 2 + (p2 - p[2]) ** 2 + (po - pmas) ** 2
+    i, j = np.unravel_index(np.argmin(err), err.shape)
+    return float(ls[i]), float(ls[j])
+
+
 def _justas(pin):
     """Probabilidades sin margen de Pinnacle para cada (mercado, tipo, línea)."""
     j = {}
     p = (pin or {}).get("p1x2")
     if p:
+        # empate no apuesta: probabilidad condicionada a que no haya empate (el empate devuelve)
+        j[("dnb", "OT_ONE", None)] = p[0] / (p[0] + p[2])
+        j[("dnb", "OT_TWO", None)] = p[2] / (p[0] + p[2])
         j[("1x2", "OT_ONE", None)], j[("1x2", "OT_CROSS", None)], j[("1x2", "OT_TWO", None)] = p
         j[("dc", "OT_ONE_OR_CROSS", None)] = p[0] + p[1]
         j[("dc", "OT_CROSS_OR_TWO", None)] = p[1] + p[2]
@@ -119,11 +148,27 @@ def _justas(pin):
     b = (pin or {}).get("btts")
     if b and b.get("p_si") is not None:
         j[("btts", "OT_YES", None)], j[("btts", "OT_NO", None)] = b["p_si"], 1 - b["p_si"]
+    # goles de cada equipo ("equipo marca" = más de 0.5), derivados de Pinnacle
+    lam = _lambdas_pin(pin)
+    if lam:
+        for lado, l in (("goles_l", lam[0]), ("goles_v", lam[1])):
+            for linea in (0.5, 1.5, 2.5, 3.5):
+                pmas = 1 - sum(math.exp(-l) * l ** k / math.factorial(k) for k in range(int(linea) + 1))
+                j[(lado, "OT_OVER", linea)], j[(lado, "OT_UNDER", linea)] = pmas, 1 - pmas
     return j
 
 
-def _clave(m):
+def _clave(m, local=None, visita=None):
     en = m["en"].lower()
+    if en == "draw no bet":
+        return ("dnb", m["tipo"], None)
+    if en.startswith("total goals by ") and " - " not in en and local and visita:
+        from . import oddspapi as op
+        eq = m["en"][len("total goals by "):]
+        sl, sv = op.parecido(eq, local), op.parecido(eq, visita)
+        if max(sl, sv) >= 0.6 and m["tipo"] in ("OT_OVER", "OT_UNDER"):
+            return ("goles_l" if sl >= sv else "goles_v", m["tipo"], m["linea"])
+        return None
     if en in ("full time", "match odds", "1x2"):
         return ("1x2", m["tipo"], None)
     if en == "double chance":
@@ -174,7 +219,7 @@ def detectar(partidos, ahora, max_eventos=120):
                         "mercados": ms}
         just = _justas(p.get("pinnacle"))
         for m in ms:
-            k = _clave(m)
+            k = _clave(m, p["local"], p["visita"])
             if not k or k not in just:
                 continue
             pj = just[k]
@@ -221,30 +266,45 @@ def _res(s):
 
 
 def _prob_de(partidos_lista, k, local, visita):
-    """Proporción de partidos (lista de (L, gl, gv, V)) donde se cumple la selección k, vista desde local/visita."""
+    """Proporción de partidos (lista de (L, gl, gv, V)) donde se cumple la selección k, vista desde local/visita.
+    g1 = goles del lado "local" del partido analizado (o de su equivalente: el rival del visitante), g2 = del lado visita."""
     if not partidos_lista:
         return None
-    ok = 0
+    ok = n = 0
+    fam, tipo, linea = k
     for L, gl, gv, V in partidos_lista:
         tot = gl + gv
-        fam, tipo, linea = k
         if fam == "goles":
             ok += (tot > linea) if tipo == "OT_OVER" else (tot < linea)
-        elif fam == "btts":
+            n += 1
+            continue
+        if fam == "btts":
             ok += (gl > 0 and gv > 0) if tipo == "OT_YES" else not (gl > 0 and gv > 0)
+            n += 1
+            continue
+        if L == local or V == visita:
+            g1, g2 = gl, gv
+        elif V == local or L == visita:
+            g1, g2 = gv, gl
         else:
-            # resultado desde el punto de vista del equipo "local" del partido analizado
-            if L == local or V == visita:
-                g1, g2 = (gl, gv) if L == local else (gv, gl)
-            elif V == local or L == visita:
-                g1, g2 = (gv, gl) if V == local else (gl, gv)
-            else:
-                continue
-            r = "1" if g1 > g2 else "X" if g1 == g2 else "2"
-            quiere = {"OT_ONE": "1", "OT_CROSS": "X", "OT_TWO": "2", "OT_ONE_OR_CROSS": "1X",
-                      "OT_CROSS_OR_TWO": "X2", "OT_ONE_OR_TWO": "12"}.get(tipo, "")
-            ok += r in quiere
-    return ok / len(partidos_lista)
+            continue
+        if fam in ("goles_l", "goles_v"):
+            g = g1 if fam == "goles_l" else g2
+            ok += (g > linea) if tipo == "OT_OVER" else (g < linea)
+            n += 1
+            continue
+        r = "1" if g1 > g2 else "X" if g1 == g2 else "2"
+        if fam == "dnb":
+            if r == "X":
+                continue  # el empate devuelve: no cuenta
+            ok += r == ("1" if tipo == "OT_ONE" else "2")
+            n += 1
+            continue
+        quiere = {"OT_ONE": "1", "OT_CROSS": "X", "OT_TWO": "2", "OT_ONE_OR_CROSS": "1X",
+                  "OT_CROSS_OR_TWO": "X2", "OT_ONE_OR_TWO": "12"}.get(tipo, "")
+        ok += r in quiere
+        n += 1
+    return ok / n if n else None
 
 
 def senales(p, k):
@@ -258,6 +318,12 @@ def senales(p, k):
         out.append(("modelo", round(1 - pu if tipo == "OT_OVER" else pu, 3)))
     elif fam == "btts" and p.get("btts") is not None:
         out.append(("modelo", p["btts"] if tipo == "OT_YES" else 1 - p["btts"]))
+    elif fam in ("goles_l", "goles_v") and lam and mu:
+        l = lam if fam == "goles_l" else mu
+        pu = _poisson_tot(l, math.floor(linea))
+        out.append(("modelo", round(1 - pu if tipo == "OT_OVER" else pu, 3)))
+    elif fam == "dnb" and p.get("p1") is not None and (p["p1"] + p["p2"]) > 0:
+        out.append(("modelo", round((p["p1"] if tipo == "OT_ONE" else p["p2"]) / (p["p1"] + p["p2"]), 3)))
     elif fam in ("1x2", "dc") and p.get("p1") is not None:
         m = {"OT_ONE": p["p1"], "OT_CROSS": p["px"], "OT_TWO": p["p2"], "OT_ONE_OR_CROSS": p["p1"] + p["px"],
              "OT_CROSS_OR_TWO": p["px"] + p["p2"], "OT_ONE_OR_TWO": p["p1"] + p["p2"]}.get(tipo)
@@ -294,7 +360,7 @@ def veredicto(pj, sen):
 def idea(k):
     """Agrupa selecciones que son la misma apuesta (p. ej. más de 2.5 y más de 3.5)."""
     fam, tipo, _ = k
-    if fam in ("1x2", "dc"):
+    if fam in ("1x2", "dc", "dnb"):
         return "local" if tipo in ("OT_ONE", "OT_ONE_OR_CROSS") else "visita" if tipo in ("OT_TWO", "OT_CROSS_OR_TWO") else "otro"
     return f"{fam}-{tipo}"
 

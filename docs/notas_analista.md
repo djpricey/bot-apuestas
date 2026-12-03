@@ -128,3 +128,8 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
   - Prefiere una sola selección cuando haya una de igual probabilidad: la combinada paga dos márgenes de la casa.
   - Muestra siempre la probabilidad de cada pata y la total.
 - En el reporte: el escalón va primero, con la opción B (alternativa) y la hora límite.
+
+## Goles por equipo y empate no apuesta (3-dic)
+- El detector ahora compara contra Pinnacle también: **goles de cada equipo** ("equipo marca" = más de 0.5, y líneas 1.5/2.5/3.5) y **empate no apuesta**. Los goles por equipo salen de los goles esperados que reproducen el 1X2 y el total de Pinnacle (Poisson).
+- En el análisis de cada partido muestra siempre: probabilidad de que marque cada equipo, su cuota justa y lo que paga BetPlay. Ejemplo 3-dic: "Fulham marca" a 1.50 pedía 67 %; justo era 61 % (1.63). Ganó, pero estaba caro.
+- Para la escalera, los mercados de equipo (por ejemplo "favorito marca" o "rival menos de 1.5 goles") cuentan igual que cualquier otro si cumplen prob ≥ 70 % y cuota 1.25–1.60.
