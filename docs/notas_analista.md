@@ -117,3 +117,14 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 3-dic: si el revisor deja la prob. en un punto donde la mínima (1.04/p) supera la cuota, no se publica aunque el modelo diga +5 % (Monterrey más de 4.5 córners: 57 % → mínima 1.82 vs 1.80).
 - 3-dic: en Coppa Italia con rotación fuerte, no usar remates de liga del rival de agosto–septiembre: mirar las últimas salidas contra equipos fuertes (Sassuolo 7 y 6 remates en Como y Roma vs media 14).
 - Leverkusen–Leipzig (pedido del 2-dic) era de la Pokal del 2-dic: ya se había jugado. Marcado hecho.
+
+## RETO 2 — ESCALERA DESDE 250 MIL (3-dic) — REEMPLAZA AL MODO CUIDADOSO
+- El reto 1 se perdió en el escalón 12 (Tottenham–Fulham, 3-dic; 11 escalones ganados, 20 mil → 1.080.000). Reto nuevo en la base: `retos/r1796334720000`, inicial 250 (miles), meta 10 escalones.
+- **Hay escalón TODOS los días.** Nunca dejes la escalera vacía. Si nada cumple, pon la opción más probable que haya y dilo ("escalón de menor confianza").
+- **Vuelven las reglas de antes (las de los escalones 1–9):** prob ≥ 70 % (sin recorte de 5 puntos), EV ≥ −3 %, cuota final 1.25–1.60. Colchón: el de antes. Se quita el modo cuidadoso de los escalones 10–13.
+- **Se permiten combinadas de 2 selecciones** (pedido del usuario), por ejemplo un favorito a 1.18 + otro a 1.20 para llegar a ~1.40:
+  - De partidos DISTINTOS. Cada selección con prob ≥ 80 % y que no dependa de rotaciones.
+  - Probabilidad combinada (multiplicada) ≥ 70 %. Cuota combinada 1.30–1.55.
+  - Prefiere una sola selección cuando haya una de igual probabilidad: la combinada paga dos márgenes de la casa.
+  - Muestra siempre la probabilidad de cada pata y la total.
+- En el reporte: el escalón va primero, con la opción B (alternativa) y la hora límite.
