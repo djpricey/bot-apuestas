@@ -142,3 +142,11 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 
 ## Alineaciones y remates (3-dic)
 - El modelo de remates/córners no lee alineaciones. Cuando haya once confirmado (o el usuario mande pantallazo), ajusta a mano: sin delantero centro o sin el creador principal, baja los remates del equipo un 10–15 % y sus córners un 5–10 %. Dilo en la razón. Ej.: Tottenham–Fulham 3-dic, Tottenham sin 9 (sin Solanke).
+
+## 4-dic
+- Reto 2: escalón 1 GANADO (Monterrey 0-0 Chivas, 250 × 1.27 = 317.5). Escalón 2 propuesto: Alavés–Espanyol menos de 3.5 a 1.28 (menor confianza, 74–77 %); opción B Molde–Viking ambos marcan 1.25. Sombra pendiente para el 5-dic: Telstar–Groningen no empate 1.27 (empates 2/7 y 2/6), Molde–Viking ambos marcan 1.25 (si no se usó).
+- Escalera sombra: 17 de 20 (85 %). Los 3 perdidos fueron descartes por motivación. Conclusión a los 20 casos: el umbral de probabilidad del modo cuidadoso era demasiado estricto (ya reemplazado por el reto 2); el filtro de motivación se mantiene.
+- 4-dic: hoy.json no trajo Pinnacle de ligas (solo la CAF). Sin Pinnacle, usar bet365 de las previas (Sports Mole / footballpredictions / kickoff.co.uk) como segunda fuente de mercado.
+- 4-dic: el modelo de remates/tiros a puerta (w·equipo + (1−w)·liga) ENCOGE DEMASIADO a los equipos extremos: dio "PSG menos de 5.5 tiros a puerta" a +19 % cuando PSG fuera tiró 5+ a puerta en 6 de 8. Antes de publicar un "menos" de un equipo top, mira su lista partido a partido.
+- 4-dic: medias de 6–7 partidos se inflan con un atípico (Telstar 30 remates contra ADO): contar cuántos partidos pasan la línea (X de N) en vez de usar la media.
+- 4-dic: para "no empate" (12) no te fíes del Poisson (subestima empates); mira la tasa real de empates de local en casa y visitante fuera.
