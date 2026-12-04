@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-04T06:57-05:00",
+ "actualizado": "2026-12-04T17:18-05:00",
  "edge_min": 0.05,
  "en_vivo": {
-  "n": 379,
-  "logloss_modelo": 0.9574,
+  "n": 380,
+  "logloss_modelo": 0.958,
   "logloss_mercado": 0.824,
   "logloss_modelo_mismos": 0.8692,
   "logloss_combinado": 0.8692,
@@ -27,20 +27,20 @@
    {
     "rango": "20-30%",
     "esperado": 0.252,
-    "real": 0.238,
-    "n": 454
+    "real": 0.237,
+    "n": 455
    },
    {
     "rango": "30-40%",
     "esperado": 0.345,
-    "real": 0.315,
-    "n": 178
+    "real": 0.318,
+    "n": 179
    },
    {
     "rango": "40-50%",
     "esperado": 0.452,
-    "real": 0.518,
-    "n": 139
+    "real": 0.514,
+    "n": 140
    },
    {
     "rango": "50-60%",
@@ -75,13 +75,13 @@
   ]
  },
  "backtest_global": {
-  "n": 6486,
+  "n": 6487,
   "logloss_modelo": 0.992,
-  "logloss_mercado": 0.962,
-  "logloss_modelo_mismos": 0.9882,
-  "logloss_combinado": 0.9882,
+  "logloss_mercado": 0.9622,
+  "logloss_modelo_mismos": 0.9883,
+  "logloss_combinado": 0.9883,
   "peso_modelo": 1.0,
-  "n_con_cuotas": 1829,
+  "n_con_cuotas": 1830,
   "apuestas_valor": 53,
   "roi_valor": -0.1927,
   "calibracion": [
@@ -101,19 +101,19 @@
     "rango": "20-30%",
     "esperado": 0.254,
     "real": 0.254,
-    "n": 7475
+    "n": 7476
    },
    {
     "rango": "30-40%",
     "esperado": 0.343,
     "real": 0.338,
-    "n": 3896
+    "n": 3897
    },
    {
     "rango": "40-50%",
     "esperado": 0.447,
     "real": 0.448,
-    "n": 2371
+    "n": 2372
    },
    {
     "rango": "50-60%",
@@ -1062,13 +1062,13 @@
    "partidos_usados": 612
   },
   "Premier League": {
-   "n": 368,
-   "logloss_modelo": 1.0434,
-   "logloss_mercado": 1.0181,
-   "logloss_modelo_mismos": 1.0256,
-   "logloss_combinado": 1.0158,
+   "n": 369,
+   "logloss_modelo": 1.0438,
+   "logloss_mercado": 1.0195,
+   "logloss_modelo_mismos": 1.0264,
+   "logloss_combinado": 1.0171,
    "peso_modelo": 0.3,
-   "n_con_cuotas": 198,
+   "n_con_cuotas": 199,
    "apuestas_valor": 41,
    "roi_valor": -0.2737,
    "calibracion": [
@@ -1087,20 +1087,20 @@
     {
      "rango": "20-30%",
      "esperado": 0.254,
-     "real": 0.275,
-     "n": 491
+     "real": 0.274,
+     "n": 492
     },
     {
      "rango": "30-40%",
      "esperado": 0.346,
-     "real": 0.35,
-     "n": 217
+     "real": 0.353,
+     "n": 218
     },
     {
      "rango": "40-50%",
      "esperado": 0.444,
-     "real": 0.396,
-     "n": 149
+     "real": 0.393,
+     "n": 150
     },
     {
      "rango": "50-60%",
@@ -1135,7 +1135,7 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": true,
-   "partidos_usados": 757
+   "partidos_usados": 758
   },
   "Selecciones": {
    "n": 1036,
