@@ -133,3 +133,12 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - El detector ahora compara contra Pinnacle también: **goles de cada equipo** ("equipo marca" = más de 0.5, y líneas 1.5/2.5/3.5) y **empate no apuesta**. Los goles por equipo salen de los goles esperados que reproducen el 1X2 y el total de Pinnacle (Poisson).
 - En el análisis de cada partido muestra siempre: probabilidad de que marque cada equipo, su cuota justa y lo que paga BetPlay. Ejemplo 3-dic: "Fulham marca" a 1.50 pedía 67 %; justo era 61 % (1.63). Ganó, pero estaba caro.
 - Para la escalera, los mercados de equipo (por ejemplo "favorito marca" o "rival menos de 1.5 goles") cuentan igual que cualquier otro si cumplen prob ≥ 70 % y cuota 1.25–1.60.
+
+## Varios escalones en un día (3-dic, pedido del usuario)
+- Si en el día hay más de una opción que cumple la regla de escalera, propón hasta 3 escalones **en orden de hora**: escalón A, B, C.
+- Cada escalón siguiente debe empezar **después de que termine el anterior** (deja ~2 h entre inicios), porque se juega con lo que pagó el anterior. Si se solapan, no sirve: escoge el mejor de los dos.
+- Cada uno cumple solo la regla completa (prob ≥ 70 %, cuota 1.25–1.60, partido distinto). No bajes la exigencia para llenar el segundo o el tercero.
+- En el reporte: "Escalón A (hora) → si gana, Escalón B (hora) con el monto nuevo". En `escalera` del reporte va el A; los demás en `escalera_extra` [{partido, hora, seleccion, cuota_ref, cuota_minima, prob, razon}].
+
+## Alineaciones y remates (3-dic)
+- El modelo de remates/córners no lee alineaciones. Cuando haya once confirmado (o el usuario mande pantallazo), ajusta a mano: sin delantero centro o sin el creador principal, baja los remates del equipo un 10–15 % y sus córners un 5–10 %. Dilo en la razón. Ej.: Tottenham–Fulham 3-dic, Tottenham sin 9 (sin Solanke).
