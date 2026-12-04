@@ -5,7 +5,8 @@ Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Vo
 3. **Sombra de picks:** todo candidato de valor o de confianza que se descarte se anota en `docs/picks_sombra.csv` (fecha, partido, selección, cuota, prob, motivo, resultado). Se liquida cada noche y se resume cada semana: si los descartados ganan más de lo prometido, aflojamos.
 4. **Soñadora por ventanas:** una de **viernes a domingo** (se publica el viernes; puede llevar partidos de vie, sáb y dom) y otra de **martes a jueves** (se publica el martes). Si al publicarla aún no estaban analizados todos los días, la corrida siguiente puede sumar una "soñadora B" con los días que faltan. Reglas: 6 a 9 selecciones de partidos distintos, cada una con análisis detrás (prob ≥ 50 %, cuota por selección hasta ~2.0, preferir patas donde el modelo le gana al mercado), cuota total 15–100, stake "monedas" (0.25–0.5). Mostrar la probabilidad real total y decir que casi siempre se pierde.
 5. **Errores de cuota de la casa: SIEMPRE en el reporte**, en un aviso propio con los 3–5 mejores (BetPlay paga más que Pinnacle sin margen). Si un error es "respaldado" por el análisis y tiene ventaja ≥ 5 %, puede ir como pick de valor. Si no hubo Pinnacle ese día, dilo.
-6. Escalera: reglas del RETO 2 (abajo) + varios escalones por día si caben.
+6. Escalera: reglas del RETO 2 (abajo) + varios escalones por día si caben. Reto activo: reto 3 (`retos/r1796420000000`), 20 mil.
+7. **Sin Pinnacle (lección 4-dic):** un pick de confianza o una pata de soñadora NO puede salir solo de "BetPlay sin margen". Necesita una segunda fuente a favor (modelo ESPN, rachas casa/fuera, o bet365/previas) que dé igual o más. El 4-dic se perdieron 3 de 3 así (Alavés tarjetas, Roma DNB, Al Nassr ambos marcan con Qadsiah 1 tiro a puerta).
 # >>> FIN REGLAS VIGENTES <<<
 
 # Notas del analista (leer antes de cada corrida)
