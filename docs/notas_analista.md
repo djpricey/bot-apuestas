@@ -1,3 +1,13 @@
+# >>> REGLAS VIGENTES DESDE EL 4-DIC (mandan sobre todo lo anterior que las contradiga) <<<
+Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Volvemos a tener picks TODOS los días, sin inventar datos.
+1. **Más probables: todos los días, hasta 3** (mínimo 1 si existe algo razonable). Prob calibrada ≥ 68 %, EV ≥ −5 %, cuota ≥ 1.25, partidos distintos. Marcarlos como "de confianza", no "de valor". Stake 1.
+2. **De valor: EV ≥ 4 %.** El revisor SOLO puede tumbar un pick con un dato concreto en contra (baja, racha que contradice, media inflada por un partido raro) y debe escribirlo. "Me da duda" no basta. Si lo tumba, va a la sombra de picks.
+3. **Sombra de picks:** todo candidato de valor o de confianza que se descarte se anota en `docs/picks_sombra.csv` (fecha, partido, selección, cuota, prob, motivo, resultado). Se liquida cada noche y se resume cada semana: si los descartados ganan más de lo prometido, aflojamos.
+4. **Soñadora por ventanas:** una de **viernes a domingo** (se publica el viernes; puede llevar partidos de vie, sáb y dom) y otra de **martes a jueves** (se publica el martes). Si al publicarla aún no estaban analizados todos los días, la corrida siguiente puede sumar una "soñadora B" con los días que faltan. Reglas: 6 a 9 selecciones de partidos distintos, cada una con análisis detrás (prob ≥ 50 %, cuota por selección hasta ~2.0, preferir patas donde el modelo le gana al mercado), cuota total 15–100, stake "monedas" (0.25–0.5). Mostrar la probabilidad real total y decir que casi siempre se pierde.
+5. **Errores de cuota de la casa: SIEMPRE en el reporte**, en un aviso propio con los 3–5 mejores (BetPlay paga más que Pinnacle sin margen). Si un error es "respaldado" por el análisis y tiene ventaja ≥ 5 %, puede ir como pick de valor. Si no hubo Pinnacle ese día, dilo.
+6. Escalera: reglas del RETO 2 (abajo) + varios escalones por día si caben.
+# >>> FIN REGLAS VIGENTES <<<
+
 # Notas del analista (leer antes de cada corrida)
 
 ## Pedidos pendientes del usuario
