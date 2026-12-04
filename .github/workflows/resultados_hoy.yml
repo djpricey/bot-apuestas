@@ -1,0 +1,14 @@
+name: Resultados ESPN de un dia
+on:
+  workflow_dispatch:
+    inputs:
+      fecha: {required: true}
+      ligas: {required: true}
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests && python -m src.resultados_hoy "${{ inputs.fecha }}" "${{ inputs.ligas }}"
