@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T17:03-05:00",
+ "actualizado": "2026-12-03T22:37-05:00",
  "revisados": 13,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -17,33 +17,6 @@
    "kelly": 0.27,
    "clave": "tiros",
    "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.5,
-     "tiros_contra": 12.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 12.7,
-     "tiros_contra": 16.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-04 14:00",
-   "liga": "Eredivisie",
-   "partido": "SC Telstar - FC Groningen",
-   "mercado": "Número total de tiros por parte de FC Groningen (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 15.5",
-   "cuota": 1.68,
-   "esperado": 12.82,
-   "prob": 0.727,
-   "cuota_minima": 1.43,
-   "ventaja": 0.221,
-   "kelly": 0.324,
-   "clave": "tiros",
-   "lado": "v",
    "datos": {
     "local_casa": {
      "tiros": 15.5,
@@ -85,6 +58,33 @@
    }
   },
   {
+   "inicio": "2026-12-04 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - FC Groningen",
+   "mercado": "Número total de tiros por parte de FC Groningen (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 15.5",
+   "cuota": 1.67,
+   "esperado": 12.82,
+   "prob": 0.727,
+   "cuota_minima": 1.43,
+   "ventaja": 0.213,
+   "kelly": 0.318,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.5,
+     "tiros_contra": 12.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 12.7,
+     "tiros_contra": 16.3,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-04 14:45",
    "liga": "Serie A",
    "partido": "Bolonia - Roma",
@@ -117,12 +117,12 @@
    "partido": "Toulouse - PSG",
    "mercado": "Paradas del Portero - PSG (Resuelta usando Opta Data)",
    "seleccion": "Más de 2.5",
-   "cuota": 1.8,
+   "cuota": 1.82,
    "esperado": 3.55,
    "prob": 0.662,
    "cuota_minima": 1.57,
-   "ventaja": 0.192,
-   "kelly": 0.24,
+   "ventaja": 0.205,
+   "kelly": 0.251,
    "clave": "atajadas",
    "lado": "v",
    "datos": {
@@ -277,25 +277,25 @@
    "inicio": "2026-12-04 14:45",
    "liga": "Ligue 1",
    "partido": "Toulouse - PSG",
-   "mercado": "Total de tiros a puerta por parte de PSG (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 2.43,
-   "esperado": 6.04,
-   "prob": 0.466,
-   "cuota_minima": 2.23,
-   "ventaja": 0.132,
-   "kelly": 0.093,
-   "clave": "tiros_puerta",
+   "mercado": "Total de Tiros de Esquina a favor de PSG",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.45,
+   "esperado": 4.67,
+   "prob": 0.774,
+   "cuota_minima": 1.34,
+   "ventaja": 0.122,
+   "kelly": 0.271,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.5,
-     "tiros_puerta_contra": 4.6,
+     "corners": 4.7,
+     "corners_contra": 4.3,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 6.3,
-     "tiros_puerta_contra": 5.1,
+     "corners": 4.8,
+     "corners_contra": 2.9,
      "n": 10
     }
    }
@@ -329,33 +329,6 @@
   },
   {
    "inicio": "2026-12-04 14:45",
-   "liga": "Ligue 1",
-   "partido": "Toulouse - PSG",
-   "mercado": "Total de Tiros de Esquina a favor de PSG",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.43,
-   "esperado": 4.67,
-   "prob": 0.774,
-   "cuota_minima": 1.34,
-   "ventaja": 0.106,
-   "kelly": 0.247,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.7,
-     "corners_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.8,
-     "corners_contra": 2.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-04 14:45",
    "liga": "Serie A",
    "partido": "Bolonia - Roma",
    "mercado": "Total de Tiros de Esquina a favor de Bolonia",
@@ -377,6 +350,60 @@
     "visita_fuera": {
      "corners": 5.7,
      "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-04 14:45",
+   "liga": "Ligue 1",
+   "partido": "Toulouse - PSG",
+   "mercado": "Total de tiros a puerta por parte de PSG (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.83,
+   "esperado": 6.04,
+   "prob": 0.602,
+   "cuota_minima": 1.73,
+   "ventaja": 0.101,
+   "kelly": 0.122,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.5,
+     "tiros_puerta_contra": 4.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.3,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-04 14:45",
+   "liga": "Ligue 1",
+   "partido": "Toulouse - PSG",
+   "mercado": "Número total de tiros por parte de Toulouse (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 1.85,
+   "esperado": 11.99,
+   "prob": 0.593,
+   "cuota_minima": 1.75,
+   "ventaja": 0.097,
+   "kelly": 0.114,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 13.4,
+     "tiros_contra": 12.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 16.6,
+     "tiros_contra": 12.9,
      "n": 10
     }
    }
@@ -409,33 +436,6 @@
    }
   },
   {
-   "inicio": "2026-12-03 22:00",
-   "liga": "México",
-   "partido": "CF Monterrey - Chivas Guadalajara",
-   "mercado": "Total de Tiros de Esquina a favor de CF Monterrey",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.7,
-   "esperado": 5.9,
-   "prob": 0.64,
-   "cuota_minima": 1.62,
-   "ventaja": 0.089,
-   "kelly": 0.127,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.11,
-     "corners_contra": 4.0,
-     "n": 9
-    },
-    "visita_fuera": {
-     "corners": 5.11,
-     "corners_contra": 4.89,
-     "n": 9
-    }
-   }
-  },
-  {
    "inicio": "2026-12-04 14:45",
    "liga": "League One",
    "partido": "Wycombe Wanderers - Milton Keynes Dons",
@@ -459,6 +459,33 @@
      "corners": 6.25,
      "corners_contra": 5.62,
      "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-04 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - FC Groningen",
+   "mercado": "Paradas del Portero - FC Groningen (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.74,
+   "esperado": 3.34,
+   "prob": 0.625,
+   "cuota_minima": 1.66,
+   "ventaja": 0.088,
+   "kelly": 0.119,
+   "clave": "atajadas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.4,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.4,
+     "atajadas_contra": null,
+     "n": 10
     }
    }
   },
@@ -493,25 +520,25 @@
    "inicio": "2026-12-04 14:00",
    "liga": "Eredivisie",
    "partido": "SC Telstar - FC Groningen",
-   "mercado": "Paradas del Portero - FC Groningen (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.73,
-   "esperado": 3.34,
-   "prob": 0.625,
-   "cuota_minima": 1.66,
+   "mercado": "Total de tiros a puerta por parte de FC Groningen (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.85,
+   "esperado": 6.42,
+   "prob": 0.585,
+   "cuota_minima": 1.78,
    "ventaja": 0.082,
-   "kelly": 0.112,
-   "clave": "atajadas",
+   "kelly": 0.096,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "atajadas": 3.4,
-     "atajadas_contra": null,
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.7,
      "n": 10
     },
     "visita_fuera": {
-     "atajadas": 3.4,
-     "atajadas_contra": null,
+     "tiros_puerta": 6.1,
+     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
@@ -557,33 +584,6 @@
    "kelly": 0.077,
    "clave": "tiros_puerta",
    "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 5.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.1,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-04 14:00",
-   "liga": "Eredivisie",
-   "partido": "SC Telstar - FC Groningen",
-   "mercado": "Total de tiros a puerta por parte de FC Groningen (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.84,
-   "esperado": 6.42,
-   "prob": 0.585,
-   "cuota_minima": 1.78,
-   "ventaja": 0.076,
-   "kelly": 0.09,
-   "clave": "tiros_puerta",
-   "lado": "v",
    "datos": {
     "local_casa": {
      "tiros_puerta": 4.7,
@@ -655,25 +655,25 @@
    "inicio": "2026-12-04 14:45",
    "liga": "Ligue 1",
    "partido": "Toulouse - PSG",
-   "mercado": "Número total de tiros por parte de Toulouse (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 1.81,
-   "esperado": 11.99,
-   "prob": 0.593,
-   "cuota_minima": 1.75,
-   "ventaja": 0.073,
-   "kelly": 0.09,
-   "clave": "tiros",
+   "mercado": "Total de tiros a puerta por parte de Toulouse (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.3,
+   "esperado": 4.71,
+   "prob": 0.823,
+   "cuota_minima": 1.26,
+   "ventaja": 0.069,
+   "kelly": 0.231,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 13.4,
-     "tiros_contra": 12.6,
+     "tiros_puerta": 4.5,
+     "tiros_puerta_contra": 4.6,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 16.6,
-     "tiros_contra": 12.9,
+     "tiros_puerta": 6.3,
+     "tiros_puerta_contra": 5.1,
      "n": 10
     }
    }
@@ -756,33 +756,6 @@
      "corners": 3.43,
      "corners_contra": 6.57,
      "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-04 14:45",
-   "liga": "Ligue 1",
-   "partido": "Toulouse - PSG",
-   "mercado": "Total de tiros a puerta por parte de Toulouse (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.29,
-   "esperado": 4.71,
-   "prob": 0.823,
-   "cuota_minima": 1.26,
-   "ventaja": 0.061,
-   "kelly": 0.211,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.5,
-     "tiros_puerta_contra": 4.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.3,
-     "tiros_puerta_contra": 5.1,
-     "n": 10
     }
    }
   },
@@ -895,6 +868,33 @@
    }
   },
   {
+   "inicio": "2026-12-04 18:00",
+   "liga": "Paraguay",
+   "partido": "Club Guaraní - Sportivo Trinidense",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.94,
+   "esperado": 9.35,
+   "prob": 0.546,
+   "cuota_minima": 1.9,
+   "ventaja": 0.06,
+   "kelly": 0.064,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.57,
+     "corners_contra": 4.43,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.14,
+     "corners_contra": 4.86,
+     "n": 7
+    }
+   }
+  },
+  {
    "inicio": "2026-12-04 14:00",
    "liga": "Eredivisie",
    "partido": "SC Telstar - FC Groningen",
@@ -917,6 +917,60 @@
     "visita_fuera": {
      "corners": 4.0,
      "corners_contra": 6.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-04 18:00",
+   "liga": "Paraguay",
+   "partido": "Club Guaraní - Sportivo Trinidense",
+   "mercado": "Total de Tiros de Esquina a favor de Sportivo Trinidense",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.46,
+   "esperado": 4.23,
+   "prob": 0.725,
+   "cuota_minima": 1.43,
+   "ventaja": 0.059,
+   "kelly": 0.128,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.57,
+     "corners_contra": 4.43,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.14,
+     "corners_contra": 4.86,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-04 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - FC Groningen",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 2.07,
+   "esperado": 10.75,
+   "prob": 0.511,
+   "cuota_minima": 2.04,
+   "ventaja": 0.057,
+   "kelly": 0.053,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.1,
+     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
@@ -972,60 +1026,6 @@
      "corners": 3.9,
      "corners_contra": 4.9,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-04 14:00",
-   "liga": "Eredivisie",
-   "partido": "SC Telstar - FC Groningen",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 2.06,
-   "esperado": 10.75,
-   "prob": 0.511,
-   "cuota_minima": 2.04,
-   "ventaja": 0.052,
-   "kelly": 0.049,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 5.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.1,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-03 22:00",
-   "liga": "México",
-   "partido": "CF Monterrey - Chivas Guadalajara",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 8.5",
-   "cuota": 1.46,
-   "esperado": 10.73,
-   "prob": 0.72,
-   "cuota_minima": 1.45,
-   "ventaja": 0.051,
-   "kelly": 0.11,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.11,
-     "corners_contra": 4.0,
-     "n": 9
-    },
-    "visita_fuera": {
-     "corners": 5.11,
-     "corners_contra": 4.89,
-     "n": 9
     }
    }
   }
