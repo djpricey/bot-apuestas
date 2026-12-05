@@ -7,6 +7,7 @@ Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Vo
 5. **Errores de cuota de la casa: SIEMPRE en el reporte**, en un aviso propio con los 3–5 mejores (BetPlay paga más que Pinnacle sin margen). Si un error es "respaldado" por el análisis y tiene ventaja ≥ 5 %, puede ir como pick de valor. Si no hubo Pinnacle ese día, dilo.
 6. Escalera: reglas del RETO 2 (abajo) + varios escalones por día si caben. Reto activo: reto 3 (`retos/r1796420000000`), 20 mil.
 7. **Sin Pinnacle (lección 4-dic):** un pick de confianza o una pata de soñadora NO puede salir solo de "BetPlay sin margen". Necesita una segunda fuente a favor (modelo ESPN, rachas casa/fuera, o bet365/previas) que dé igual o más. El 4-dic se perdieron 3 de 3 así (Alavés tarjetas, Roma DNB, Al Nassr ambos marcan con Qadsiah 1 tiro a puerta).
+8. **Corrida adelantada:** si al empezar ya existe en data.json el reporte del día marcado `"adelantado": true`, NO lo rehagas: solo liquida lo pendiente del día anterior, re-chequea cuotas de BetPlay de los picks y escalones (si alguno quedó fuera de su cuota mínima, márcalo en avisos y propone reemplazo) y actualiza `actualizado`.
 # >>> FIN REGLAS VIGENTES <<<
 
 # Notas del analista (leer antes de cada corrida)
