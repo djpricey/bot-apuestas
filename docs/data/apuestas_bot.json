@@ -321,6 +321,65 @@
    "resultado": "1-1",
    "ganancia": -1.0,
    "creada": "2026-12-02T17:05-05:00"
+  },
+  {
+   "id": "2026-12-05|Premier League|Bournemouth|Hull|Menos de 2.5",
+   "fecha": "2026-12-05",
+   "inicio": "2026-12-05T10:00-05:00",
+   "liga": "Premier League",
+   "local": "Bournemouth",
+   "visita": "Hull",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.25,
+   "prob": 0.469,
+   "ev": 0.056,
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-05T00:55-05:00"
+  },
+  {
+   "id": "2026-12-05|Premier League|Brentford|Man City|Local",
+   "fecha": "2026-12-05",
+   "inicio": "2026-12-05T15:00-05:00",
+   "liga": "Premier League",
+   "local": "Brentford",
+   "visita": "Man City",
+   "seleccion": "Local",
+   "cuota": 3.45,
+   "prob": 0.312,
+   "ev": 0.076,
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-05T00:55-05:00"
+  },
+  {
+   "id": "2026-12-06|México|Cruz Azul|Toluca|ERR|X2",
+   "origen": "error_precio",
+   "fecha": "2026-12-06",
+   "inicio": "2026-12-05T22:00-05:00",
+   "liga": "México",
+   "local": "Cruz Azul",
+   "visita": "Toluca",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "X2",
+   "clave": [
+    "dc",
+    "OT_CROSS_OR_TWO",
+    null
+   ],
+   "cuota": 2.6,
+   "prob": 0.417,
+   "ev": 0.084,
+   "veredicto_detector": "respaldado",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-05T00:55-05:00"
   }
  ],
  "resumen": {
@@ -329,23 +388,23 @@
   "roi": -0.1815,
   "cerradas": 17,
   "ganadas": 5,
-  "pendientes": 0,
+  "pendientes": 3,
   "por_origen": {
    "modelo": {
     "ganancia": -0.9,
     "roi": -0.0391,
     "cerradas": 13,
     "ganadas": 5,
-    "pendientes": 0
+    "pendientes": 2
    },
    "error_precio": {
     "ganancia": -4.0,
     "roi": -1.0,
     "cerradas": 4,
     "ganadas": 0,
-    "pendientes": 0
+    "pendientes": 1
    }
   }
  },
- "actualizado": "2026-12-04T22:14-05:00"
+ "actualizado": "2026-12-05T00:55-05:00"
 }
