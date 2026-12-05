@@ -162,3 +162,11 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 4-dic: el modelo de remates/tiros a puerta (w·equipo + (1−w)·liga) ENCOGE DEMASIADO a los equipos extremos: dio "PSG menos de 5.5 tiros a puerta" a +19 % cuando PSG fuera tiró 5+ a puerta en 6 de 8. Antes de publicar un "menos" de un equipo top, mira su lista partido a partido.
 - 4-dic: medias de 6–7 partidos se inflan con un atípico (Telstar 30 remates contra ADO): contar cuántos partidos pasan la línea (X de N) en vez de usar la media.
 - 4-dic: para "no empate" (12) no te fíes del Poisson (subestima empates); mira la tasa real de empates de local en casa y visitante fuera.
+
+## 5-dic (corrida adelantada del 4-dic, 11:40 p. m.)
+- Liquidado 4-dic: Alavés menos de 6.5 tarjetas ❌ (6 amarillas + 1 roja), Roma DNB ❌ (Bologna 1-0), escalón 2 del reto 2 ❌ (2-2), soñadora vie ❌ (Al Nassr 1-0). Sombra: Molde–Viking ambos marcan ✅, Telstar–Groningen sin empate ❌. Escalera sombra 18 de 22. Picks sombra del 4-dic en picks_sombra.csv (Bologna 13 remates ✅, PSG 5 a puerta ✅ en menos de 5.5).
+- Reporte del 5-dic publicado con "adelantado": true. Reto 3, escalón A Charlton–Birmingham menos de 3.5 @1.29 (10:00), B Santa Clara–Porto menos de 3.5 @1.27 (1:00 p. m.), C Braga–Arouca menos de 3.5 @1.32 (3:30 p. m.). Pendiente liquidar también: confianza Wolves–Southampton u3.5, Rayo–Levante u3.5, Villarreal 1X; valor Forest–Brighton menos de 4.5 tarjetas, Charlton más de 4.5 córners; soñadora B (incluye Lazio–Atalanta y Schalke–Dortmund del domingo 6).
+- 5-dic: Pinnacle no trajo nada para el sábado (hoy.json sin c1/cx/c2 ni pinnacle); errores.json vacío. Las rutas "todo:ruta:pais/liga|*" sí traen el domingo: usarlas para la soñadora de varios días.
+- 5-dic: la calibración marca el tramo 1.25–1.60 en 50 % real contra 74 % prometido (n = 14). Si llega a n ≥ 20 con esa brecha, recortar 8–10 puntos en ese tramo salvo goles "menos" con dos fuentes.
+- 5-dic: el árbitro cambia las tarjetas por equipo más que la racha: Derby fuera 7 de 9 con ≤2 amarillas, pero con Tim Robinson (5.3 por partido) quedó en 48 %. Buscar el árbitro ANTES de proponer tarjetas.
+- 5-dic: script de props reutilizable: emparejar grupo de Kambi con la liga de estadisticas_espn.json (no por nombre suelto: el difflib emparejó "Linfield" con "Banfield").
