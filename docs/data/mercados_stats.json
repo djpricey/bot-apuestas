@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-06T00:56-05:00",
- "revisados": 37,
+ "actualizado": "2026-12-06T01:09-05:00",
+ "revisados": 36,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -166,6 +166,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 16:00",
+   "liga": "Chile",
+   "partido": "Cobresal - Colo Colo",
+   "mercado": "Total de Tiros de Esquina a favor de Colo Colo",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.53,
+   "esperado": 8.42,
+   "prob": 0.866,
+   "cuota_minima": 1.2,
+   "ventaja": 0.325,
+   "kelly": 0.612,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.57,
+     "corners_contra": 6.43,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 7.71,
+     "corners_contra": 3.57,
+     "n": 7
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 14:00",
    "liga": "Brasil",
    "partido": "Grêmio-RS - Palmeiras-SP",
@@ -189,33 +216,6 @@
      "tiros": 16.3,
      "tiros_contra": 14.3,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 16:00",
-   "liga": "Chile",
-   "partido": "Cobresal - Colo Colo",
-   "mercado": "Total de Tiros de Esquina a favor de Colo Colo",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.53,
-   "esperado": 8.41,
-   "prob": 0.865,
-   "cuota_minima": 1.2,
-   "ventaja": 0.323,
-   "kelly": 0.61,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.57,
-     "corners_contra": 6.43,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 7.71,
-     "corners_contra": 3.57,
-     "n": 7
     }
    }
   },
@@ -247,27 +247,27 @@
    }
   },
   {
-   "inicio": "2026-12-06 14:00",
-   "liga": "Brasil",
-   "partido": "Grêmio-RS - Palmeiras-SP",
-   "mercado": "Total de Tiros de Esquina a favor de Grêmio-RS",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.43,
-   "esperado": 5.86,
-   "prob": 0.878,
-   "cuota_minima": 1.18,
-   "ventaja": 0.255,
-   "kelly": 0.593,
+   "inicio": "2026-12-06 12:30",
+   "liga": "LaLiga 2",
+   "partido": "AD Ceuta FC - Albacete Balompié",
+   "mercado": "Total de Tiros de Esquina a favor de AD Ceuta FC",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.7,
+   "esperado": 6.79,
+   "prob": 0.739,
+   "cuota_minima": 1.41,
+   "ventaja": 0.256,
+   "kelly": 0.366,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 5.6,
+     "corners": 6.8,
+     "corners_contra": 2.9,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.7,
+     "corners": 5.2,
      "corners_contra": 5.8,
      "n": 10
     }
@@ -355,29 +355,56 @@
    }
   },
   {
-   "inicio": "2026-12-06 11:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Arsenal",
-   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.4,
-   "esperado": 3.11,
-   "prob": 0.872,
-   "cuota_minima": 1.19,
-   "ventaja": 0.221,
-   "kelly": 0.553,
+   "inicio": "2026-12-06 14:00",
+   "liga": "Brasil",
+   "partido": "Grêmio-RS - Palmeiras-SP",
+   "mercado": "Total de Tiros de Esquina a favor de Grêmio-RS",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.43,
+   "esperado": 5.61,
+   "prob": 0.86,
+   "cuota_minima": 1.21,
+   "ventaja": 0.23,
+   "kelly": 0.535,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.8,
+     "corners_contra": 5.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 5.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 06:15",
+   "liga": "Eredivisie",
+   "partido": "SC Heerenveen - Cambuur Leeuwarden",
+   "mercado": "Total de tiros a puerta por parte de Cambuur Leeuwarden (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.65,
+   "esperado": 5.19,
+   "prob": 0.735,
+   "cuota_minima": 1.42,
+   "ventaja": 0.213,
+   "kelly": 0.327,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.4,
-     "tiros_puerta_contra": 2.8,
+     "tiros_puerta": 6.3,
+     "tiros_puerta_contra": 4.3,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.7,
-     "tiros_puerta_contra": 2.8,
-     "n": 10
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 5.5,
+     "n": 6
     }
    }
   },
@@ -404,6 +431,33 @@
     "visita_fuera": {
      "tiros": 11.9,
      "tiros_contra": 12.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 09:00",
+   "liga": "Ligue 1",
+   "partido": "Troyes - Lyon",
+   "mercado": "Total de tiros a puerta por parte de Lyon (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.42,
+   "esperado": 3.44,
+   "prob": 0.849,
+   "cuota_minima": 1.23,
+   "ventaja": 0.205,
+   "kelly": 0.488,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.17,
+     "tiros_puerta_contra": 3.5,
+     "n": 6
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.6,
+     "tiros_puerta_contra": 5.1,
      "n": 10
     }
    }
@@ -578,10 +632,10 @@
    "seleccion": "Menos de 6.5",
    "cuota": 1.46,
    "esperado": 4.3,
-   "prob": 0.815,
+   "prob": 0.814,
    "cuota_minima": 1.28,
    "ventaja": 0.189,
-   "kelly": 0.412,
+   "kelly": 0.411,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -598,56 +652,29 @@
    }
   },
   {
-   "inicio": "2026-12-06 12:30",
-   "liga": "LaLiga 2",
-   "partido": "AD Ceuta FC - Albacete Balompié",
-   "mercado": "Total de Tiros de Esquina a favor de AD Ceuta FC",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.7,
-   "esperado": 6.41,
-   "prob": 0.699,
-   "cuota_minima": 1.49,
-   "ventaja": 0.189,
-   "kelly": 0.27,
+   "inicio": "2026-12-06 16:00",
+   "liga": "Chile",
+   "partido": "O'Higgins - Coquimbo Unido",
+   "mercado": "Total de Tiros de Esquina a favor de O'Higgins",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.78,
+   "esperado": 4.66,
+   "prob": 0.667,
+   "cuota_minima": 1.56,
+   "ventaja": 0.187,
+   "kelly": 0.239,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.8,
-     "corners_contra": 2.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.2,
-     "corners_contra": 5.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Ligue 1",
-   "partido": "Troyes - Lyon",
-   "mercado": "Total de tiros a puerta por parte de Lyon (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.42,
-   "esperado": 3.44,
-   "prob": 0.835,
-   "cuota_minima": 1.24,
-   "ventaja": 0.186,
-   "kelly": 0.444,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.17,
-     "tiros_puerta_contra": 3.5,
+     "corners": 4.33,
+     "corners_contra": 6.17,
      "n": 6
     },
     "visita_fuera": {
-     "tiros_puerta": 3.6,
-     "tiros_puerta_contra": 5.1,
-     "n": 10
+     "corners": 3.67,
+     "corners_contra": 5.33,
+     "n": 6
     }
    }
   },
@@ -675,33 +702,6 @@
      "tiros_puerta": 3.6,
      "tiros_puerta_contra": 5.1,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 06:15",
-   "liga": "Eredivisie",
-   "partido": "SC Heerenveen - Cambuur Leeuwarden",
-   "mercado": "Total de tiros a puerta por parte de Cambuur Leeuwarden (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.65,
-   "esperado": 5.19,
-   "prob": 0.713,
-   "cuota_minima": 1.46,
-   "ventaja": 0.176,
-   "kelly": 0.27,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.3,
-     "tiros_puerta_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 5.5,
-     "n": 6
     }
    }
   },
@@ -760,6 +760,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 08:30",
+   "liga": "Eredivisie",
+   "partido": "Go Ahead Eagles - FC Twente",
+   "mercado": "Total de tiros a puerta por parte de FC Twente (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.35,
+   "esperado": 4.85,
+   "prob": 0.863,
+   "cuota_minima": 1.21,
+   "ventaja": 0.165,
+   "kelly": 0.471,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 7.0,
+     "tiros_puerta_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.3,
+     "tiros_puerta_contra": 3.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 10:45",
    "liga": "Eredivisie",
    "partido": "ADO Den Haag - Excelsior Rotterdam",
@@ -793,11 +820,11 @@
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 5.5",
    "cuota": 1.38,
-   "esperado": 3.62,
-   "prob": 0.841,
+   "esperado": 3.63,
+   "prob": 0.84,
    "cuota_minima": 1.24,
    "ventaja": 0.16,
-   "kelly": 0.421,
+   "kelly": 0.42,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -841,6 +868,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 14:45",
+   "liga": "Serie A",
+   "partido": "AC Milán - Parma",
+   "mercado": "Total de tiros a puerta por parte de Parma (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.35,
+   "esperado": 3.6,
+   "prob": 0.85,
+   "cuota_minima": 1.22,
+   "ventaja": 0.147,
+   "kelly": 0.42,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.7,
+     "tiros_puerta_contra": 5.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 20:00",
    "liga": "Argentina",
    "partido": "Rosario Central - Boca Juniors",
@@ -868,44 +922,17 @@
    }
   },
   {
-   "inicio": "2026-12-06 08:30",
-   "liga": "Eredivisie",
-   "partido": "Go Ahead Eagles - FC Twente",
-   "mercado": "Total de tiros a puerta por parte de FC Twente (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.35,
-   "esperado": 4.85,
-   "prob": 0.848,
-   "cuota_minima": 1.23,
-   "ventaja": 0.145,
-   "kelly": 0.415,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 7.0,
-     "tiros_puerta_contra": 3.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.3,
-     "tiros_puerta_contra": 3.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 15:30",
    "liga": "MLS",
    "partido": "FC Dallas - St. Louis City SC",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 4.5",
    "cuota": 1.58,
-   "esperado": 3.5,
-   "prob": 0.725,
+   "esperado": 3.51,
+   "prob": 0.724,
    "cuota_minima": 1.44,
-   "ventaja": 0.145,
-   "kelly": 0.25,
+   "ventaja": 0.144,
+   "kelly": 0.249,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -976,55 +1003,28 @@
    }
   },
   {
-   "inicio": "2026-12-06 16:00",
-   "liga": "Chile",
-   "partido": "O'Higgins - Coquimbo Unido",
-   "mercado": "Total de Tiros de Esquina a favor de O'Higgins",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.78,
-   "esperado": 4.85,
-   "prob": 0.64,
-   "cuota_minima": 1.63,
-   "ventaja": 0.139,
-   "kelly": 0.178,
+   "inicio": "2026-12-06 09:00",
+   "liga": "Ligue 1",
+   "partido": "Troyes - Lyon",
+   "mercado": "Total de Tiros de Esquina a favor de Troyes",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.24,
+   "esperado": 6.53,
+   "prob": 0.915,
+   "cuota_minima": 1.14,
+   "ventaja": 0.135,
+   "kelly": 0.561,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.33,
-     "corners_contra": 6.17,
+     "corners": 6.67,
+     "corners_contra": 1.83,
      "n": 6
     },
     "visita_fuera": {
-     "corners": 3.67,
-     "corners_contra": 5.33,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 06:30",
-   "liga": "Serie A",
-   "partido": "Genoa - Torino",
-   "mercado": "Total de tiros a puerta por parte de Torino (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.9,
-   "esperado": 3.36,
-   "prob": 0.392,
-   "cuota_minima": 2.65,
-   "ventaja": 0.138,
-   "kelly": 0.073,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 4.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.6,
-     "tiros_puerta_contra": 5.7,
+     "corners": 5.3,
+     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -1084,6 +1084,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 16:00",
+   "liga": "Chile",
+   "partido": "Cobresal - Colo Colo",
+   "mercado": "Total de Tiros de Esquina a favor de Cobresal",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.57,
+   "esperado": 4.28,
+   "prob": 0.719,
+   "cuota_minima": 1.45,
+   "ventaja": 0.128,
+   "kelly": 0.225,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.57,
+     "corners_contra": 6.43,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 7.71,
+     "corners_contra": 3.57,
+     "n": 7
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 11:15",
    "liga": "Ligue 1",
    "partido": "Rennes - Brest",
@@ -1111,28 +1138,28 @@
    }
   },
   {
-   "inicio": "2026-12-06 21:07",
-   "liga": "México",
-   "partido": "Chivas Guadalajara - CF Monterrey",
-   "mercado": "Total de tiros a puerta por parte de CF Monterrey (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.63,
-   "esperado": 4.36,
-   "prob": 0.429,
-   "cuota_minima": 2.42,
-   "ventaja": 0.128,
-   "kelly": 0.079,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "inicio": "2026-12-06 11:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Arsenal",
+   "mercado": "Total de Tiros de Esquina a favor de Tottenham",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.19,
+   "esperado": 7.38,
+   "prob": 0.947,
+   "cuota_minima": 1.1,
+   "ventaja": 0.127,
+   "kelly": 0.67,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 4.4,
+     "corners": 8.8,
+     "corners_contra": 3.4,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.1,
+     "corners": 4.0,
+     "corners_contra": 5.0,
      "n": 10
     }
    }
@@ -1246,33 +1273,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 18:30",
-   "liga": "MLS",
-   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
-   "mercado": "Total de tarjetas - Vancouver Whitecaps",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.2,
-   "esperado": 1.65,
-   "prob": 0.509,
-   "cuota_minima": 2.04,
-   "ventaja": 0.12,
-   "kelly": 0.1,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 2.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 1.6,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 17:00",
    "liga": "Argentina",
    "partido": "River Plate - Independiente",
@@ -1300,55 +1300,82 @@
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Sunderland",
-   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.88,
-   "esperado": 4.12,
-   "prob": 0.389,
-   "cuota_minima": 2.68,
-   "ventaja": 0.119,
-   "kelly": 0.063,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "inicio": "2026-12-06 18:30",
+   "liga": "MLS",
+   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
+   "mercado": "Total de tarjetas - Vancouver Whitecaps",
+   "seleccion": "Menos de 1.5",
+   "cuota": 2.2,
+   "esperado": 1.65,
+   "prob": 0.508,
+   "cuota_minima": 2.05,
+   "ventaja": 0.118,
+   "kelly": 0.098,
+   "clave": "tarjetas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 3.8,
-     "tiros_puerta_contra": 4.6,
+     "tarjetas": 1.5,
+     "tarjetas_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.5,
-     "tiros_puerta_contra": 5.3,
+     "tarjetas": 1.7,
+     "tarjetas_contra": 1.6,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Ligue 1",
-   "partido": "Troyes - Lyon",
-   "mercado": "Total de Tiros de Esquina a favor de Troyes",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.24,
-   "esperado": 6.24,
-   "prob": 0.9,
-   "cuota_minima": 1.16,
-   "ventaja": 0.116,
-   "kelly": 0.485,
-   "clave": "corners",
-   "lado": "l",
+   "inicio": "2026-12-06 10:45",
+   "liga": "Eredivisie",
+   "partido": "ADO Den Haag - Excelsior Rotterdam",
+   "mercado": "Total de tiros a puerta por parte de Excelsior Rotterdam (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.46,
+   "esperado": 5.44,
+   "prob": 0.765,
+   "cuota_minima": 1.36,
+   "ventaja": 0.117,
+   "kelly": 0.254,
+   "clave": "tiros_puerta",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 6.67,
-     "corners_contra": 1.83,
-     "n": 6
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 6.0,
+     "n": 7
     },
     "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 5.7,
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 11:15",
+   "liga": "Ligue 1",
+   "partido": "Rennes - Brest",
+   "mercado": "Total de tiros a puerta por parte de Brest (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.61,
+   "esperado": 3.64,
+   "prob": 0.694,
+   "cuota_minima": 1.5,
+   "ventaja": 0.117,
+   "kelly": 0.192,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.3,
+     "tiros_puerta_contra": 4.8,
      "n": 10
     }
    }
@@ -1381,33 +1408,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 14:45",
-   "liga": "Serie A",
-   "partido": "AC Milán - Parma",
-   "mercado": "Total de tiros a puerta por parte de Parma (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.35,
-   "esperado": 3.6,
-   "prob": 0.827,
-   "cuota_minima": 1.26,
-   "ventaja": 0.116,
-   "kelly": 0.332,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 5.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.7,
-     "tiros_puerta_contra": 5.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 09:00",
    "liga": "Premier League",
    "partido": "Everton - Fulham",
@@ -1430,33 +1430,6 @@
     "visita_fuera": {
      "corners": 5.0,
      "corners_contra": 4.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 11:15",
-   "liga": "Ligue 1",
-   "partido": "Rennes - Brest",
-   "mercado": "Total de tiros a puerta por parte de Brest (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.61,
-   "esperado": 3.64,
-   "prob": 0.691,
-   "cuota_minima": 1.51,
-   "ventaja": 0.112,
-   "kelly": 0.184,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 4.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.3,
-     "tiros_puerta_contra": 4.8,
      "n": 10
     }
    }
@@ -1489,33 +1462,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 20:00",
-   "liga": "Argentina",
-   "partido": "Rosario Central - Boca Juniors",
-   "mercado": "Total de tiros a puerta por parte de Boca Juniors (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.71,
-   "esperado": 3.89,
-   "prob": 0.65,
-   "cuota_minima": 1.6,
-   "ventaja": 0.111,
-   "kelly": 0.156,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.9,
-     "tiros_puerta_contra": 3.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.12,
-     "tiros_puerta_contra": 4.5,
-     "n": 8
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 14:45",
    "liga": "Serie A",
    "partido": "AC Milán - Parma",
@@ -1543,6 +1489,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 11:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Arsenal",
+   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.17,
+   "esperado": 3.11,
+   "prob": 0.945,
+   "cuota_minima": 1.1,
+   "ventaja": 0.106,
+   "kelly": 0.623,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.4,
+     "tiros_puerta_contra": 2.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.7,
+     "tiros_puerta_contra": 2.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 14:00",
    "liga": "Brasil",
    "partido": "Grêmio-RS - Palmeiras-SP",
@@ -1565,33 +1538,6 @@
     "visita_fuera": {
      "tiros_puerta": 5.3,
      "tiros_puerta_contra": 5.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 11:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Arsenal",
-   "mercado": "Total de Tiros de Esquina a favor de Tottenham",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.19,
-   "esperado": 6.86,
-   "prob": 0.929,
-   "cuota_minima": 1.12,
-   "ventaja": 0.106,
-   "kelly": 0.556,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 8.8,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 5.0,
      "n": 10
     }
    }
@@ -1678,28 +1624,28 @@
    }
   },
   {
-   "inicio": "2026-12-06 11:15",
-   "liga": "Ligue 1",
-   "partido": "Rennes - Brest",
-   "mercado": "Total de Tiros de Esquina a favor de Rennes",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.44,
-   "esperado": 7.08,
-   "prob": 0.766,
-   "cuota_minima": 1.36,
+   "inicio": "2026-12-06 08:30",
+   "liga": "Eredivisie",
+   "partido": "Ajax - FC Utrecht",
+   "mercado": "Total de Tiros de Esquina a favor de Ajax",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.19,
+   "esperado": 5.06,
+   "prob": 0.927,
+   "cuota_minima": 1.12,
    "ventaja": 0.103,
-   "kelly": 0.235,
+   "kelly": 0.541,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.5,
-     "corners_contra": 4.7,
+     "corners": 5.6,
+     "corners_contra": 3.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.1,
-     "corners_contra": 7.2,
+     "corners": 4.2,
+     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -1715,7 +1661,7 @@
    "prob": 0.726,
    "cuota_minima": 1.43,
    "ventaja": 0.103,
-   "kelly": 0.198,
+   "kelly": 0.199,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -1727,6 +1673,33 @@
     "visita_fuera": {
      "tarjetas": 2.1,
      "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 08:30",
+   "liga": "Eredivisie",
+   "partido": "Ajax - FC Utrecht",
+   "mercado": "Total de tiros a puerta por parte de FC Utrecht (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.37,
+   "esperado": 4.54,
+   "prob": 0.804,
+   "cuota_minima": 1.29,
+   "ventaja": 0.102,
+   "kelly": 0.275,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.9,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 7.1,
      "n": 10
     }
    }
@@ -1754,33 +1727,6 @@
     "visita_fuera": {
      "tarjetas": 1.4,
      "tarjetas_contra": 2.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 17:00",
-   "liga": "Argentina",
-   "partido": "River Plate - Independiente",
-   "mercado": "Total de tiros a puerta por parte de Independiente (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.85,
-   "esperado": 3.39,
-   "prob": 0.386,
-   "cuota_minima": 2.69,
-   "ventaja": 0.101,
-   "kelly": 0.055,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.44,
-     "tiros_puerta_contra": 2.78,
-     "n": 9
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 4.4,
      "n": 10
     }
    }
@@ -1867,82 +1813,28 @@
    }
   },
   {
-   "inicio": "2026-12-06 10:00",
-   "liga": "Chile",
-   "partido": "Universidad de Concepción - Universidad Católica (CHI)",
-   "mercado": "Total de Tiros de Esquina a favor de Universidad de Concepción",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.98,
-   "esperado": 5.24,
-   "prob": 0.553,
-   "cuota_minima": 1.88,
-   "ventaja": 0.095,
-   "kelly": 0.096,
+   "inicio": "2026-12-06 10:45",
+   "liga": "Eredivisie",
+   "partido": "NAC Breda - FC Volendam",
+   "mercado": "Total de Tiros de Esquina a favor de NAC Breda",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.43,
+   "esperado": 8.29,
+   "prob": 0.767,
+   "cuota_minima": 1.36,
+   "ventaja": 0.097,
+   "kelly": 0.225,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.29,
-     "corners_contra": 4.29,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 4.5,
-     "corners_contra": 5.17,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 15:30",
-   "liga": "MLS",
-   "partido": "FC Dallas - St. Louis City SC",
-   "mercado": "Total de tarjetas - FC Dallas",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.2,
-   "esperado": 1.69,
-   "prob": 0.498,
-   "cuota_minima": 2.09,
-   "ventaja": 0.095,
-   "kelly": 0.079,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.44,
-     "tarjetas_contra": 1.44,
-     "n": 9
-    },
-    "visita_fuera": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 1.8,
+     "corners": 7.0,
+     "corners_contra": 3.8,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 07:00",
-   "liga": "Championship",
-   "partido": "Burnley - Preston North End",
-   "mercado": "Total de tiros a puerta por parte de Preston North End (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.85,
-   "esperado": 3.41,
-   "prob": 0.384,
-   "cuota_minima": 2.71,
-   "ventaja": 0.095,
-   "kelly": 0.051,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.67,
-     "tiros_puerta_contra": 4.22,
-     "n": 9
     },
     "visita_fuera": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 5.0,
+     "corners": 2.9,
+     "corners_contra": 7.9,
      "n": 10
     }
    }
@@ -2002,28 +1894,55 @@
    }
   },
   {
-   "inicio": "2026-12-06 08:30",
-   "liga": "Eredivisie",
-   "partido": "Ajax - FC Utrecht",
-   "mercado": "Total de Tiros de Esquina a favor de Ajax",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.19,
-   "esperado": 5.21,
-   "prob": 0.919,
-   "cuota_minima": 1.13,
-   "ventaja": 0.093,
-   "kelly": 0.491,
-   "clave": "corners",
+   "inicio": "2026-12-06 15:30",
+   "liga": "MLS",
+   "partido": "FC Dallas - St. Louis City SC",
+   "mercado": "Total de tarjetas - FC Dallas",
+   "seleccion": "Menos de 1.5",
+   "cuota": 2.2,
+   "esperado": 1.69,
+   "prob": 0.497,
+   "cuota_minima": 2.09,
+   "ventaja": 0.092,
+   "kelly": 0.077,
+   "clave": "tarjetas",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 3.3,
+     "tarjetas": 1.44,
+     "tarjetas_contra": 1.44,
+     "n": 9
+    },
+    "visita_fuera": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 21:07",
+   "liga": "México",
+   "partido": "Chivas Guadalajara - CF Monterrey",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.6,
+   "esperado": 7.05,
+   "prob": 0.682,
+   "cuota_minima": 1.52,
+   "ventaja": 0.091,
+   "kelly": 0.152,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.4,
+     "atajadas_contra": 4.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 4.8,
+     "atajadas": 3.4,
+     "atajadas_contra": 2.7,
      "n": 10
     }
    }
@@ -2083,33 +2002,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 18:30",
-   "liga": "MLS",
-   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.02,
-   "esperado": 7.02,
-   "prob": 0.54,
-   "cuota_minima": 1.93,
-   "ventaja": 0.091,
-   "kelly": 0.089,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.0,
-     "atajadas_contra": 4.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.5,
-     "atajadas_contra": 2.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 10:45",
    "liga": "Eredivisie",
    "partido": "ADO Den Haag - Excelsior Rotterdam",
@@ -2132,6 +2024,33 @@
     "visita_fuera": {
      "atajadas": 2.8,
      "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 18:30",
+   "liga": "MLS",
+   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.02,
+   "esperado": 7.02,
+   "prob": 0.54,
+   "cuota_minima": 1.93,
+   "ventaja": 0.09,
+   "kelly": 0.088,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.0,
+     "atajadas_contra": 4.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 4.5,
+     "atajadas_contra": 2.0,
      "n": 10
     }
    }
@@ -2164,6 +2083,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 18:30",
+   "liga": "MLS",
+   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
+   "mercado": "Total de tiros a puerta por parte de Vancouver Whitecaps (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 1.98,
+   "esperado": 7.09,
+   "prob": 0.55,
+   "cuota_minima": 1.89,
+   "ventaja": 0.088,
+   "kelly": 0.09,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.9,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.2,
+     "tiros_puerta_contra": 6.4,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 09:00",
    "liga": "Premier League",
    "partido": "Newcastle United - Sunderland",
@@ -2191,28 +2137,55 @@
    }
   },
   {
-   "inicio": "2026-12-06 21:07",
-   "liga": "México",
-   "partido": "Chivas Guadalajara - CF Monterrey",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "inicio": "2026-12-06 15:30",
+   "liga": "MLS",
+   "partido": "FC Dallas - St. Louis City SC",
+   "mercado": "Total de tiros a puerta por parte de FC Dallas (Resuelta usando Opta Data)",
    "seleccion": "Más de 5.5",
-   "cuota": 1.6,
-   "esperado": 7.03,
-   "prob": 0.679,
-   "cuota_minima": 1.53,
+   "cuota": 2.28,
+   "esperado": 5.59,
+   "prob": 0.477,
+   "cuota_minima": 2.18,
    "ventaja": 0.087,
-   "kelly": 0.145,
-   "clave": "atajadas",
-   "lado": "t",
+   "kelly": 0.068,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "atajadas": 3.4,
-     "atajadas_contra": 4.2,
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 4.11,
+     "n": 9
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 14:45",
+   "liga": "Serie A",
+   "partido": "AC Milán - Parma",
+   "mercado": "Total de Tiros de Esquina a favor de AC Milán",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.15,
+   "esperado": 4.67,
+   "prob": 0.945,
+   "cuota_minima": 1.1,
+   "ventaja": 0.086,
+   "kelly": 0.576,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 2.5,
+     "corners_contra": 4.4,
      "n": 10
     },
     "visita_fuera": {
-     "atajadas": 3.4,
-     "atajadas_contra": 2.7,
+     "corners": 3.1,
+     "corners_contra": 9.0,
      "n": 10
     }
    }
@@ -2272,82 +2245,82 @@
    }
   },
   {
-   "inicio": "2026-12-06 18:30",
-   "liga": "MLS",
-   "partido": "Vancouver Whitecaps - San Jose Earthquakes",
-   "mercado": "Total de tiros a puerta por parte de Vancouver Whitecaps (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 1.98,
-   "esperado": 7.08,
-   "prob": 0.548,
-   "cuota_minima": 1.9,
-   "ventaja": 0.086,
-   "kelly": 0.088,
-   "clave": "tiros_puerta",
+   "inicio": "2026-12-06 11:15",
+   "liga": "Ligue 1",
+   "partido": "Rennes - Brest",
+   "mercado": "Total de Tiros de Esquina a favor de Rennes",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.21,
+   "esperado": 7.62,
+   "prob": 0.896,
+   "cuota_minima": 1.16,
+   "ventaja": 0.085,
+   "kelly": 0.403,
+   "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 6.9,
-     "tiros_puerta_contra": 4.5,
+     "corners": 6.5,
+     "corners_contra": 4.7,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.2,
-     "tiros_puerta_contra": 6.4,
+     "corners": 3.1,
+     "corners_contra": 7.2,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Premier League",
-   "partido": "Everton - Fulham",
-   "mercado": "Total de tiros a puerta por parte de Fulham (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.91,
-   "esperado": 3.43,
-   "prob": 0.568,
-   "cuota_minima": 1.83,
+   "inicio": "2026-12-06 10:15",
+   "liga": "LaLiga 2",
+   "partido": "CD Castellón - Almeria",
+   "mercado": "Total de Tiros de Esquina a favor de CD Castellón",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.71,
+   "esperado": 6.95,
+   "prob": 0.634,
+   "cuota_minima": 1.64,
    "ventaja": 0.085,
-   "kelly": 0.094,
+   "kelly": 0.119,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.9,
+     "corners_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 6.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 21:07",
+   "liga": "México",
+   "partido": "Chivas Guadalajara - CF Monterrey",
+   "mercado": "Total de tiros a puerta por parte de CF Monterrey (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.77,
+   "esperado": 4.37,
+   "prob": 0.613,
+   "cuota_minima": 1.7,
+   "ventaja": 0.085,
+   "kelly": 0.11,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 4.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 3.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 15:30",
-   "liga": "MLS",
-   "partido": "FC Dallas - St. Louis City SC",
-   "mercado": "Total de tiros a puerta por parte de FC Dallas (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.28,
-   "esperado": 5.58,
-   "prob": 0.476,
-   "cuota_minima": 2.19,
-   "ventaja": 0.085,
-   "kelly": 0.066,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
      "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 4.11,
-     "n": 9
+     "tiros_puerta_contra": 4.4,
+     "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 5.2,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 5.1,
      "n": 10
     }
    }
@@ -2380,33 +2353,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 10:45",
-   "liga": "Eredivisie",
-   "partido": "ADO Den Haag - Excelsior Rotterdam",
-   "mercado": "Total de tiros a puerta por parte de Excelsior Rotterdam (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.46,
-   "esperado": 5.44,
-   "prob": 0.742,
-   "cuota_minima": 1.4,
-   "ventaja": 0.084,
-   "kelly": 0.182,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 6.0,
-     "n": 7
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 4.5,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 14:00",
    "liga": "Brasil",
    "partido": "Grêmio-RS - Palmeiras-SP",
@@ -2434,28 +2380,28 @@
    }
   },
   {
-   "inicio": "2026-12-06 14:45",
-   "liga": "Serie A",
-   "partido": "AC Milán - Parma",
-   "mercado": "Total de Tiros de Esquina a favor de AC Milán",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.15,
-   "esperado": 4.75,
-   "prob": 0.941,
-   "cuota_minima": 1.1,
+   "inicio": "2026-12-06 15:30",
+   "liga": "MLS",
+   "partido": "FC Dallas - St. Louis City SC",
+   "mercado": "Total de Tiros de Esquina a favor de FC Dallas",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.57,
+   "esperado": 6.32,
+   "prob": 0.69,
+   "cuota_minima": 1.51,
    "ventaja": 0.083,
-   "kelly": 0.55,
+   "kelly": 0.145,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 2.5,
-     "corners_contra": 4.4,
-     "n": 10
+     "corners": 6.11,
+     "corners_contra": 4.89,
+     "n": 9
     },
     "visita_fuera": {
-     "corners": 3.1,
-     "corners_contra": 9.0,
+     "corners": 4.0,
+     "corners_contra": 6.1,
      "n": 10
     }
    }
@@ -2606,7 +2552,7 @@
    "prob": 0.675,
    "cuota_minima": 1.54,
    "ventaja": 0.08,
-   "kelly": 0.134,
+   "kelly": 0.133,
    "clave": "tiros_puerta",
    "lado": "t",
    "datos": {
@@ -2623,28 +2569,109 @@
    }
   },
   {
-   "inicio": "2026-12-06 08:30",
-   "liga": "Eredivisie",
-   "partido": "Go Ahead Eagles - FC Twente",
-   "mercado": "Total de Tiros de Esquina a favor de Go Ahead Eagles",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.28,
-   "esperado": 5.38,
-   "prob": 0.842,
-   "cuota_minima": 1.23,
-   "ventaja": 0.078,
-   "kelly": 0.28,
+   "inicio": "2026-12-06 13:30",
+   "liga": "Serie B",
+   "partido": "Virtus Entella - Empoli",
+   "mercado": "Total de Tiros de Esquina a favor de Virtus Entella",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.64,
+   "esperado": 4.72,
+   "prob": 0.658,
+   "cuota_minima": 1.58,
+   "ventaja": 0.079,
+   "kelly": 0.124,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.7,
-     "corners_contra": 4.5,
+     "corners": 4.5,
+     "corners_contra": 3.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.8,
-     "corners_contra": 4.3,
+     "corners": 5.5,
+     "corners_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 06:30",
+   "liga": "Serie A",
+   "partido": "Genoa - Torino",
+   "mercado": "Total de tiros a puerta por parte de Torino (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.9,
+   "esperado": 3.36,
+   "prob": 0.372,
+   "cuota_minima": 2.8,
+   "ventaja": 0.079,
+   "kelly": 0.041,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.4,
+     "tiros_puerta_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.6,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 06:30",
+   "liga": "Serie A",
+   "partido": "Genoa - Torino",
+   "mercado": "Total de Tiros de Esquina a favor de Genoa",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.85,
+   "esperado": 4.32,
+   "prob": 0.583,
+   "cuota_minima": 1.78,
+   "ventaja": 0.078,
+   "kelly": 0.092,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.3,
+     "corners_contra": 5.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 4.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 09:00",
+   "liga": "Premier League",
+   "partido": "Everton - Fulham",
+   "mercado": "Total de Tiros de Esquina a favor de Everton",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.19,
+   "esperado": 4.03,
+   "prob": 0.904,
+   "cuota_minima": 1.15,
+   "ventaja": 0.075,
+   "kelly": 0.397,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.6,
+     "corners_contra": 5.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.0,
+     "corners_contra": 4.9,
      "n": 10
     }
    }
@@ -2704,29 +2731,29 @@
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Serie A",
-   "partido": "Lazio - Atalanta",
-   "mercado": "Total de tiros a puerta por parte de Atalanta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 2.48,
-   "esperado": 4.19,
-   "prob": 0.434,
-   "cuota_minima": 2.4,
+   "inicio": "2026-12-06 10:00",
+   "liga": "Chile",
+   "partido": "Universidad de Concepción - Universidad Católica (CHI)",
+   "mercado": "Total de Tiros de Esquina a favor de Universidad de Concepción",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.98,
+   "esperado": 5.17,
+   "prob": 0.543,
+   "cuota_minima": 1.92,
    "ventaja": 0.075,
-   "kelly": 0.051,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "kelly": 0.076,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 4.1,
-     "n": 10
+     "corners": 5.29,
+     "corners_contra": 4.29,
+     "n": 7
     },
     "visita_fuera": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 6.6,
-     "n": 10
+     "corners": 4.5,
+     "corners_contra": 5.17,
+     "n": 6
     }
    }
   },
@@ -2780,6 +2807,33 @@
     "visita_fuera": {
      "tiros_puerta": 4.4,
      "tiros_puerta_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 12:30",
+   "liga": "LaLiga 2",
+   "partido": "Sporting de Gijón - Granada",
+   "mercado": "Total de Tiros de Esquina a favor de Sporting de Gijón",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.47,
+   "esperado": 4.19,
+   "prob": 0.73,
+   "cuota_minima": 1.42,
+   "ventaja": 0.073,
+   "kelly": 0.156,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.4,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.3,
+     "corners_contra": 4.3,
      "n": 10
     }
    }
@@ -2866,6 +2920,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 09:00",
+   "liga": "Premier League",
+   "partido": "Newcastle United - Sunderland",
+   "mercado": "Total de Faltas Cometidas por Newcastle United (Resuelta usando Opta Data)",
+   "seleccion": "Más de 13.5",
+   "cuota": 1.75,
+   "esperado": 14.75,
+   "prob": 0.612,
+   "cuota_minima": 1.7,
+   "ventaja": 0.072,
+   "kelly": 0.095,
+   "clave": "faltas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "faltas": 13.0,
+     "faltas_contra": 11.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "faltas": 11.2,
+     "faltas_contra": 13.4,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 07:00",
    "liga": "Championship",
    "partido": "Burnley - Preston North End",
@@ -2920,55 +3001,55 @@
    }
   },
   {
-   "inicio": "2026-12-06 08:30",
-   "liga": "Eredivisie",
-   "partido": "Ajax - FC Utrecht",
-   "mercado": "Total de tiros a puerta por parte de FC Utrecht (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.37,
-   "esperado": 4.54,
-   "prob": 0.781,
-   "cuota_minima": 1.33,
-   "ventaja": 0.07,
-   "kelly": 0.189,
+   "inicio": "2026-12-06 09:00",
+   "liga": "Premier League",
+   "partido": "Newcastle United - Sunderland",
+   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.88,
+   "esperado": 4.12,
+   "prob": 0.57,
+   "cuota_minima": 1.83,
+   "ventaja": 0.071,
+   "kelly": 0.081,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.9,
-     "tiros_puerta_contra": 4.2,
+     "tiros_puerta": 3.8,
+     "tiros_puerta_contra": 4.6,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 7.1,
+     "tiros_puerta": 3.5,
+     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-06 15:30",
-   "liga": "MLS",
-   "partido": "FC Dallas - St. Louis City SC",
-   "mercado": "Total de Tiros de Esquina a favor de FC Dallas",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.0,
-   "esperado": 6.13,
-   "prob": 0.535,
-   "cuota_minima": 1.94,
+   "inicio": "2026-12-06 09:00",
+   "liga": "Premier League",
+   "partido": "Everton - Fulham",
+   "mercado": "Total de tiros a puerta por parte de Fulham (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.91,
+   "esperado": 3.43,
+   "prob": 0.56,
+   "cuota_minima": 1.86,
    "ventaja": 0.07,
-   "kelly": 0.07,
-   "clave": "corners",
-   "lado": "l",
+   "kelly": 0.077,
+   "clave": "tiros_puerta",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 6.11,
-     "corners_contra": 4.89,
-     "n": 9
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
     },
     "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 6.1,
+     "tiros_puerta": 2.9,
+     "tiros_puerta_contra": 3.7,
      "n": 10
     }
    }
@@ -3028,109 +3109,55 @@
    }
   },
   {
-   "inicio": "2026-12-06 16:00",
-   "liga": "Chile",
-   "partido": "Cobresal - Colo Colo",
-   "mercado": "Total de Tiros de Esquina a favor de Cobresal",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.57,
-   "esperado": 4.56,
-   "prob": 0.68,
-   "cuota_minima": 1.53,
+   "inicio": "2026-12-06 08:30",
+   "liga": "Eredivisie",
+   "partido": "Go Ahead Eagles - FC Twente",
+   "mercado": "Total de Tiros de Esquina a favor de Go Ahead Eagles",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.28,
+   "esperado": 5.28,
+   "prob": 0.834,
+   "cuota_minima": 1.25,
    "ventaja": 0.068,
-   "kelly": 0.118,
+   "kelly": 0.241,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.57,
-     "corners_contra": 6.43,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 7.71,
-     "corners_contra": 3.57,
-     "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 21:07",
-   "liga": "México",
-   "partido": "Chivas Guadalajara - CF Monterrey",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 8.5",
-   "cuota": 1.46,
-   "esperado": 10.85,
-   "prob": 0.731,
-   "cuota_minima": 1.42,
-   "ventaja": 0.067,
-   "kelly": 0.145,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 8.1,
-     "corners_contra": 4.4,
+     "corners": 6.7,
+     "corners_contra": 4.5,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.3,
+     "corners": 5.8,
      "corners_contra": 4.3,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-06 15:30",
-   "liga": "MLS",
-   "partido": "FC Dallas - St. Louis City SC",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.02,
-   "esperado": 6.93,
-   "prob": 0.528,
-   "cuota_minima": 1.97,
+   "inicio": "2026-12-06 09:00",
+   "liga": "Premier League",
+   "partido": "Newcastle United - Sunderland",
+   "mercado": "Total de Tiros de Esquina a favor de Newcastle United",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.16,
+   "esperado": 4.5,
+   "prob": 0.919,
+   "cuota_minima": 1.13,
    "ventaja": 0.066,
-   "kelly": 0.065,
-   "clave": "atajadas",
-   "lado": "t",
+   "kelly": 0.411,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "atajadas": 3.33,
-     "atajadas_contra": 4.11,
-     "n": 9
-    },
-    "visita_fuera": {
-     "atajadas": 3.3,
-     "atajadas_contra": 2.9,
+     "corners": 4.1,
+     "corners_contra": 4.6,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 12:00",
-   "liga": "MLS",
-   "partido": "Charlotte FC - FC Cincinnati",
-   "mercado": "Total de tiros a puerta por parte de FC Cincinnati (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 3.0,
-   "esperado": 4.7,
-   "prob": 0.355,
-   "cuota_minima": 2.93,
-   "ventaja": 0.066,
-   "kelly": 0.033,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 5.11,
-     "n": 9
     },
     "visita_fuera": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 5.1,
+     "corners": 3.4,
+     "corners_contra": 5.2,
      "n": 10
     }
    }
@@ -3190,27 +3217,54 @@
    }
   },
   {
-   "inicio": "2026-12-06 12:30",
-   "liga": "LaLiga 2",
-   "partido": "Sporting de Gijón - Granada",
-   "mercado": "Total de Tiros de Esquina a favor de Sporting de Gijón",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.87,
-   "esperado": 4.41,
-   "prob": 0.569,
-   "cuota_minima": 1.83,
-   "ventaja": 0.064,
-   "kelly": 0.074,
-   "clave": "corners",
-   "lado": "l",
+   "inicio": "2026-12-06 15:30",
+   "liga": "MLS",
+   "partido": "FC Dallas - St. Louis City SC",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.02,
+   "esperado": 6.93,
+   "prob": 0.527,
+   "cuota_minima": 1.97,
+   "ventaja": 0.065,
+   "kelly": 0.063,
+   "clave": "atajadas",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 4.4,
-     "corners_contra": 4.8,
+     "atajadas": 3.33,
+     "atajadas_contra": 4.11,
+     "n": 9
+    },
+    "visita_fuera": {
+     "atajadas": 3.3,
+     "atajadas_contra": 2.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 21:07",
+   "liga": "México",
+   "partido": "Chivas Guadalajara - CF Monterrey",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.46,
+   "esperado": 10.83,
+   "prob": 0.729,
+   "cuota_minima": 1.43,
+   "ventaja": 0.064,
+   "kelly": 0.14,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 8.1,
+     "corners_contra": 4.4,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.3,
+     "corners": 5.3,
      "corners_contra": 4.3,
      "n": 10
     }
@@ -3266,60 +3320,6 @@
     "visita_fuera": {
      "tiros": 12.2,
      "tiros_contra": 17.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 13:30",
-   "liga": "Serie B",
-   "partido": "Virtus Entella - Empoli",
-   "mercado": "Total de Tiros de Esquina a favor de Virtus Entella",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.64,
-   "esperado": 4.8,
-   "prob": 0.647,
-   "cuota_minima": 1.61,
-   "ventaja": 0.062,
-   "kelly": 0.096,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.5,
-     "corners_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.5,
-     "corners_contra": 5.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 12:00",
-   "liga": "MLS",
-   "partido": "Charlotte FC - FC Cincinnati",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.36,
-   "esperado": 4.03,
-   "prob": 0.78,
-   "cuota_minima": 1.33,
-   "ventaja": 0.061,
-   "kelly": 0.169,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.44,
-     "tarjetas_contra": 2.11,
-     "n": 9
-    },
-    "visita_fuera": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 1.5,
      "n": 10
     }
    }
@@ -3460,6 +3460,33 @@
    }
   },
   {
+   "inicio": "2026-12-06 12:00",
+   "liga": "MLS",
+   "partido": "Charlotte FC - FC Cincinnati",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.36,
+   "esperado": 4.04,
+   "prob": 0.78,
+   "cuota_minima": 1.33,
+   "ventaja": 0.06,
+   "kelly": 0.168,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.44,
+     "tarjetas_contra": 2.11,
+     "n": 9
+    },
+    "visita_fuera": {
+     "tarjetas": 2.3,
+     "tarjetas_contra": 1.5,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-06 09:00",
    "liga": "Premier League",
    "partido": "Everton - Fulham",
@@ -3494,10 +3521,10 @@
    "seleccion": "Más de 5.5",
    "cuota": 2.2,
    "esperado": 5.62,
-   "prob": 0.482,
+   "prob": 0.481,
    "cuota_minima": 2.16,
-   "ventaja": 0.06,
-   "kelly": 0.05,
+   "ventaja": 0.059,
+   "kelly": 0.049,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
@@ -3595,28 +3622,55 @@
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Sunderland",
-   "mercado": "Total de Tiros de Esquina a favor de Newcastle United",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.16,
-   "esperado": 4.64,
-   "prob": 0.91,
-   "cuota_minima": 1.14,
+   "inicio": "2026-12-06 20:00",
+   "liga": "Argentina",
+   "partido": "Rosario Central - Boca Juniors",
+   "mercado": "Total de tiros a puerta por parte de Boca Juniors (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.34,
+   "esperado": 3.89,
+   "prob": 0.788,
+   "cuota_minima": 1.32,
    "ventaja": 0.056,
-   "kelly": 0.349,
+   "kelly": 0.166,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.9,
+     "tiros_puerta_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.12,
+     "tiros_puerta_contra": 4.5,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-06 18:30",
+   "liga": "Colombia",
+   "partido": "Once Caldas Manizales - Independiente Santa Fe",
+   "mercado": "Total de Tiros de Esquina a favor de Once Caldas Manizales",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.47,
+   "esperado": 6.59,
+   "prob": 0.719,
+   "cuota_minima": 1.45,
+   "ventaja": 0.056,
+   "kelly": 0.12,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.1,
-     "corners_contra": 4.6,
+     "corners": 6.7,
+     "corners_contra": 3.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 5.2,
+     "corners": 4.3,
+     "corners_contra": 5.7,
      "n": 10
     }
    }
@@ -3703,33 +3757,6 @@
    }
   },
   {
-   "inicio": "2026-12-06 09:00",
-   "liga": "Premier League",
-   "partido": "Everton - Fulham",
-   "mercado": "Total de Tiros de Esquina a favor de Everton",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.19,
-   "esperado": 4.28,
-   "prob": 0.885,
-   "cuota_minima": 1.17,
-   "ventaja": 0.053,
-   "kelly": 0.281,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 3.6,
-     "corners_contra": 5.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.0,
-     "corners_contra": 4.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-06 08:30",
    "liga": "Eredivisie",
    "partido": "Ajax - FC Utrecht",
@@ -3793,8 +3820,8 @@
    "esperado": 4.39,
    "prob": 0.572,
    "cuota_minima": 1.82,
-   "ventaja": 0.052,
-   "kelly": 0.062,
+   "ventaja": 0.053,
+   "kelly": 0.063,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -3806,60 +3833,6 @@
     "visita_fuera": {
      "corners": 4.0,
      "corners_contra": 6.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 12:00",
-   "liga": "Serie A",
-   "partido": "Juventus - Udinese",
-   "mercado": "Total de Tiros de Esquina a favor de Juventus",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.82,
-   "esperado": 6.25,
-   "prob": 0.578,
-   "cuota_minima": 1.8,
-   "ventaja": 0.051,
-   "kelly": 0.063,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.5,
-     "corners_contra": 3.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 5.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-06 06:30",
-   "liga": "Serie A",
-   "partido": "Genoa - Torino",
-   "mercado": "Total de Tiros de Esquina a favor de Genoa",
-   "seleccion": "Menos de 3.5",
-   "cuota": 2.6,
-   "esperado": 4.48,
-   "prob": 0.404,
-   "cuota_minima": 2.57,
-   "ventaja": 0.051,
-   "kelly": 0.032,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.3,
-     "corners_contra": 5.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.6,
      "n": 10
     }
    }
