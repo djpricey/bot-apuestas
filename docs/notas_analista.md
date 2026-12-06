@@ -15,6 +15,7 @@ Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Vo
    - Para variar el riesgo: si el día tiene 2–3 escalones, que no sean todos del mismo tipo de mercado.
    - Cuando un menos de 3.5 está justo en 75 %, compáralo con su versión más segura (menos de 4.5, doble oportunidad) y con la mejor opción de córners; quédate con la mejor relación prob/cuota.
    - Escribe la condición de alineación del escalón ("solo si juega X / si no rota").
+11. **Escalón de cuota alta (6-dic, pedido del usuario):** además del rango 1.25–1.60, se permite un escalón con cuota hasta 1.90 SOLO si es un error de precio: Pinnacle (o, sin Pinnacle, bet365 + rachas) da ≥ 72 % y BetPlay paga por encima de lo justo. Revisa siempre errores.json para esto. NO se permite cuota alta solo porque el análisis propio lo ve "seguro" y el mercado no (diferencias > 15 puntos con el mercado casi siempre son datos que no vemos: rotaciones, bajas, motivación). Prioridad del día: el escalón con mejor probabilidad; si hay uno de cuota alta que cumple, muéstralo como opción B o C.
 # >>> FIN REGLAS VIGENTES <<<
 
 # Notas del analista (leer antes de cada corrida)
