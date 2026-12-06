@@ -9,6 +9,12 @@ Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Vo
 7. **Sin Pinnacle (lección 4-dic):** un pick de confianza o una pata de soñadora NO puede salir solo de "BetPlay sin margen". Necesita una segunda fuente a favor (modelo ESPN, rachas casa/fuera, o bet365/previas) que dé igual o más. El 4-dic se perdieron 3 de 3 así (Alavés tarjetas, Roma DNB, Al Nassr ambos marcan con Qadsiah 1 tiro a puerta).
 8. **Corrida adelantada:** si al empezar ya existe en data.json el reporte del día marcado `"adelantado": true`, NO lo rehagas: solo liquida lo pendiente del día anterior, re-chequea cuotas de BetPlay de los picks y escalones (si alguno quedó fuera de su cuota mínima, márcalo en avisos y propone reemplazo) y actualiza `actualizado`.
 9. **Revisión pendiente (6-dic, hacer en la próxima corrida):** el reto 3 cayó en el escalón 4 (Juventus–Udinese menos de 3.5, Pinnacle 75.9 %). Con Alavés 2-2 y Wolves 4-1, ya van varios "menos de 3.5 al 75 %" perdidos. Junta TODOS los escalones (retos 1–3 + escalera sombra) y picks de confianza con cuota 1.25–1.60, compara probabilidad prometida vs acierto real y escribe el resultado en avisos. Si el acierto real queda 8+ puntos por debajo con n ≥ 25, sube la exigencia del escalón (prob ≥ 80 % o preferir menos de 4.5 / doble oportunidad) y díselo al usuario. Reto activo: ninguno hasta que el usuario diga (sugerido 20 mil).
+10. **La escalera NO es solo de goles (6-dic, el usuario lo aclaró: nunca se dijo eso).** Revisa en CADA partido todos los mercados para el escalón: córners (totales y por equipo), tarjetas, remates, tiros a puerta, goles por equipo, doble oportunidad, empate no apuesta, 1X2. Elige el de mayor probabilidad real con cuota 1.25–1.60, sin preferir goles.
+   - Córners/remates/tiros a puerta sin Pinnacle cuentan como "dos fuentes" si: modelo calibrado ESPN ≥ 78 % Y rachas casa/fuera de los dos equipos lo cumplen en ≥ 7 de 10 (o BetPlay sin margen ≥ 70 %).
+   - Tarjetas: solo con árbitro conocido y su promedio a favor, y nunca en derbi/clásico/partido decisivo.
+   - Para variar el riesgo: si el día tiene 2–3 escalones, que no sean todos del mismo tipo de mercado.
+   - Cuando un menos de 3.5 está justo en 75 %, compáralo con su versión más segura (menos de 4.5, doble oportunidad) y con la mejor opción de córners; quédate con la mejor relación prob/cuota.
+   - Escribe la condición de alineación del escalón ("solo si juega X / si no rota").
 # >>> FIN REGLAS VIGENTES <<<
 
 # Notas del analista (leer antes de cada corrida)
