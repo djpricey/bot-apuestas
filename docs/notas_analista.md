@@ -173,3 +173,14 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - 5-dic: el sábado arranca temprano: buscar el escalón A entre los partidos de las 7:30 a. m. (Championship) antes que en los de las 10:00.
 - 5-dic 1 a. m. (re-chequeo): llegó Pinnacle del sábado y en los "menos de 3.5" de la Championship estaba 5–10 puntos por debajo de BetPlay sin margen (Charlton–Birmingham 67 % vs 75 %; Watford 69 % vs 77 %). Regla: un escalón o pick armado sin Pinnacle se re-chequea apenas llegue Pinnacle, con tope de +5 puntos. Escalera nueva: A Watford (1.33, 74 %) → B Santa Clara (1:00 p. m., 26.6 mil) → C Braga (3:30 p. m., 33.8 mil). Charlton u3.5 @1.30 a la escalera sombra.
 - 5-dic: errores de precio con Pinnacle: Cruz Azul–Toluca (vuelta de semifinal, 10 p. m.) X2 @2.60 vs 41.7 % (+8.4 %, detector "respaldado"). No publicado como pick: no confirmé el marcador de la ida. Liquidarlo como sombra.
+
+## 6-dic (corrida de la 1 a. m.)
+- Liquidado 5-dic: confianza 2/3 (Wolves–Southampton u3.5 ❌ 4-1), valor 2/2 (Forest tarjetas ✅, Charlton córners ✅). Reto 3: escalón A Watford ✅ y el usuario jugó Estrasburgo–Lorient u3.5 ✅ (no Santa Clara). Escalones B/C propuestos (Santa Clara 2-2, Braga 3-2) habrían perdido. Escalón 3 = 34.126 mil.
+- Regla nueva: en la escalera, si la prob. propia está +5 sobre Pinnacle, la cuota mínima se calcula con la de Pinnacle (los dos que perdieron el 5-dic estaban así).
+- Regla nueva: no sumar puntos sobre Pinnacle en "menos goles" cuando juegan dos equipos de arriba que se juegan el ascenso/título (Wolves–Southampton).
+- El detector emparejó Gençlerbirliği–Eyüpspor con el Sub-19 ("Sub19 Ligi", sin guion): +29 % falso y apuesta de prueba del bot anulada. Arreglado: EXCLUIR_KAMBI ahora incluye sub19/sub-19/sub-20/sub-18/sub-17.
+- Calibración: tramo 1.25–1.60 en n = 17, 53 % real contra 73 % prometido. A los 20 casos, si sigue así, recortar 8–10 puntos en ese tramo (salvo "menos goles" con Pinnacle).
+- Escalera sombra 22 de 27. Bucaramanga–Millonarios (descarte por motivación) ganó: motivación va 1 de 4.
+- Sombra pendiente para el 7-dic: alternativa A Osasuna–Elche u3.5 1.27 (si no se usó); Chivas–Monterrey u3.5 1.33 (motivación); Medellín–Nacional u3.5 1.30 (motivación).
+- Kambi nombra "Marsella - Niza" (no Marseille–Nice): el emparejador por nombre falla; buscar por hora + liga.
+- El escáner ESPN de tarjetas da "menos tarjetas" con +15–35 % en derbis y partidos calientes (River, Newcastle–Sunderland, Schalke–Dortmund): es sesgo, no publicar sin árbitro y sin datos partido a partido.

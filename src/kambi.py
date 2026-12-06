@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
 BASE = "https://us.offering-api.kambicdn.com/offering/v2018/betplay"
-EXCLUIR_KAMBI = ("u21", "u-21", "sub-21", "sub 21", "u23", "u-23", "sub-23", "u20", "u19", "u18", "u17",
+EXCLUIR_KAMBI = ("u21", "u-21", "sub-21", "sub 21", "u23", "u-23", "sub-23", "u20", "u19", "u18", "u17", "sub-20", "sub20", "sub-19", "sub19", "sub 19", "sub-18", "sub18", "sub-17", "sub17",
                  "femenil", "femenino", "women", "(f)", "liga f", "frauen", "féminine", "feminine", "reserves", "reservas",
                  "esports", "cyber", "(2x4", "esoccer")
 PARAMS = "lang=es_CO&market=CO&client_id=200&channel_id=1&useCombined=true"
