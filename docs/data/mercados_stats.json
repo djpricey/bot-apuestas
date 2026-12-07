@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-07T00:56-05:00",
- "revisados": 8,
+ "actualizado": "2026-12-07T06:52-05:00",
+ "revisados": 9,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -26,6 +26,33 @@
     "visita_fuera": {
      "tiros": 12.9,
      "tiros_contra": 18.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-07 14:45",
+   "liga": "Serie A",
+   "partido": "Fiorentina - Cagliari",
+   "mercado": "Total de tiros a puerta por parte de Cagliari (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.93,
+   "esperado": 4.71,
+   "prob": 0.647,
+   "cuota_minima": 1.61,
+   "ventaja": 0.249,
+   "kelly": 0.268,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 4.7,
      "n": 10
     }
    }
@@ -58,6 +85,33 @@
    }
   },
   {
+   "inicio": "2026-12-08 06:30",
+   "liga": "Serie B",
+   "partido": "Benevento - Padova",
+   "mercado": "Total de Tiros de Esquina a favor de Padova",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.92,
+   "esperado": 4.56,
+   "prob": 0.608,
+   "cuota_minima": 1.71,
+   "ventaja": 0.166,
+   "kelly": 0.181,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 4.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 7.4,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-07 10:15",
    "liga": "LaLiga 2",
    "partido": "Burgos - Cadiz",
@@ -85,28 +139,28 @@
    }
   },
   {
-   "inicio": "2026-12-07 14:45",
+   "inicio": "2026-12-07 12:30",
    "liga": "Serie A",
-   "partido": "Fiorentina - Cagliari",
-   "mercado": "Total de tiros a puerta por parte de Fiorentina (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.38,
-   "esperado": 4.4,
-   "prob": 0.826,
-   "cuota_minima": 1.26,
-   "ventaja": 0.14,
-   "kelly": 0.368,
+   "partido": "Venezia - Sassuolo",
+   "mercado": "Total de tiros a puerta por parte de Sassuolo (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.57,
+   "esperado": 5.35,
+   "prob": 0.731,
+   "cuota_minima": 1.42,
+   "ventaja": 0.148,
+   "kelly": 0.26,
    "clave": "tiros_puerta",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
+     "tiros_puerta": 4.71,
+     "tiros_puerta_contra": 5.71,
+     "n": 7
     },
     "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.7,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 6.2,
      "n": 10
     }
    }
@@ -134,60 +188,6 @@
     "visita_fuera": {
      "corners": 6.4,
      "corners_contra": 5.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-07 12:30",
-   "liga": "Serie A",
-   "partido": "Venezia - Sassuolo",
-   "mercado": "Paradas del Portero - Venezia (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.71,
-   "esperado": 3.7,
-   "prob": 0.665,
-   "cuota_minima": 1.56,
-   "ventaja": 0.137,
-   "kelly": 0.194,
-   "clave": "atajadas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "atajadas": 4.14,
-     "atajadas_contra": null,
-     "n": 7
-    },
-    "visita_fuera": {
-     "atajadas": 4.2,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-07 14:45",
-   "liga": "Serie A",
-   "partido": "Fiorentina - Cagliari",
-   "mercado": "Total de tiros a puerta por parte de Cagliari (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.37,
-   "esperado": 4.71,
-   "prob": 0.823,
-   "cuota_minima": 1.26,
-   "ventaja": 0.128,
-   "kelly": 0.346,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.7,
      "n": 10
     }
    }
@@ -328,6 +328,60 @@
    }
   },
   {
+   "inicio": "2026-12-07 14:45",
+   "liga": "Serie A",
+   "partido": "Fiorentina - Cagliari",
+   "mercado": "Paradas del Portero - Fiorentina (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.34,
+   "esperado": 3.5,
+   "prob": 0.816,
+   "cuota_minima": 1.28,
+   "ventaja": 0.093,
+   "kelly": 0.273,
+   "clave": "atajadas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.6,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.0,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-07 14:45",
+   "liga": "Serie A",
+   "partido": "Fiorentina - Cagliari",
+   "mercado": "Total de tiros a puerta por parte de Fiorentina (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.18,
+   "esperado": 4.4,
+   "prob": 0.921,
+   "cuota_minima": 1.13,
+   "ventaja": 0.087,
+   "kelly": 0.483,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-07 12:30",
    "liga": "Serie A",
    "partido": "Venezia - Sassuolo",
@@ -436,55 +490,28 @@
    }
   },
   {
-   "inicio": "2026-12-07 15:00",
-   "liga": "Escocia",
-   "partido": "Hibernian - Rangers FC",
-   "mercado": "Total de tiros a puerta por parte de Rangers FC (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.1,
-   "esperado": 6.83,
-   "prob": 0.514,
-   "cuota_minima": 2.02,
-   "ventaja": 0.079,
-   "kelly": 0.072,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 5.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.8,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-07 12:30",
    "liga": "Serie A",
    "partido": "Venezia - Sassuolo",
-   "mercado": "Total de tiros a puerta por parte de Sassuolo (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.22,
-   "esperado": 5.35,
-   "prob": 0.88,
-   "cuota_minima": 1.18,
+   "mercado": "Paradas del Portero - Venezia (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.24,
+   "esperado": 3.99,
+   "prob": 0.866,
+   "cuota_minima": 1.2,
    "ventaja": 0.073,
-   "kelly": 0.332,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "kelly": 0.306,
+   "clave": "atajadas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.71,
-     "tiros_puerta_contra": 5.71,
+     "atajadas": 4.14,
+     "atajadas_contra": null,
      "n": 7
     },
     "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 6.2,
+     "atajadas": 4.2,
+     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -547,16 +574,16 @@
    "inicio": "2026-12-07 12:30",
    "liga": "Serie A",
    "partido": "Venezia - Sassuolo",
-   "mercado": "Total de tiros a puerta por parte de Venezia (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.68,
-   "esperado": 5.61,
-   "prob": 0.637,
-   "cuota_minima": 1.63,
-   "ventaja": 0.07,
-   "kelly": 0.103,
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 7.5",
+   "cuota": 1.35,
+   "esperado": 10.09,
+   "prob": 0.788,
+   "cuota_minima": 1.32,
+   "ventaja": 0.063,
+   "kelly": 0.181,
    "clave": "tiros_puerta",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
      "tiros_puerta": 4.71,
@@ -571,28 +598,55 @@
    }
   },
   {
-   "inicio": "2026-12-07 14:45",
-   "liga": "Serie A",
-   "partido": "Fiorentina - Cagliari",
-   "mercado": "Paradas del Portero - Fiorentina (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.34,
-   "esperado": 3.35,
-   "prob": 0.798,
-   "cuota_minima": 1.3,
-   "ventaja": 0.069,
-   "kelly": 0.203,
-   "clave": "atajadas",
-   "lado": "l",
+   "inicio": "2026-12-07 15:00",
+   "liga": "Escocia",
+   "partido": "Hibernian - Rangers FC",
+   "mercado": "Total de tiros a puerta por parte de Rangers FC (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.1,
+   "esperado": 6.83,
+   "prob": 0.504,
+   "cuota_minima": 2.06,
+   "ventaja": 0.059,
+   "kelly": 0.053,
+   "clave": "tiros_puerta",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "atajadas": 3.6,
-     "atajadas_contra": null,
+     "tiros_puerta": 3.4,
+     "tiros_puerta_contra": 5.4,
      "n": 10
     },
     "visita_fuera": {
-     "atajadas": 3.0,
-     "atajadas_contra": null,
+     "tiros_puerta": 6.8,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-08 06:30",
+   "liga": "Serie B",
+   "partido": "Benevento - Padova",
+   "mercado": "Total de Tiros de Esquina a favor de Benevento",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.58,
+   "esperado": 7.24,
+   "prob": 0.667,
+   "cuota_minima": 1.56,
+   "ventaja": 0.054,
+   "kelly": 0.093,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 4.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 7.4,
      "n": 10
     }
    }
@@ -601,16 +655,16 @@
    "inicio": "2026-12-07 12:30",
    "liga": "Serie A",
    "partido": "Venezia - Sassuolo",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.35,
-   "esperado": 10.09,
-   "prob": 0.788,
-   "cuota_minima": 1.32,
-   "ventaja": 0.063,
-   "kelly": 0.181,
+   "mercado": "Total de tiros a puerta por parte de Venezia (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.3,
+   "esperado": 5.61,
+   "prob": 0.81,
+   "cuota_minima": 1.28,
+   "ventaja": 0.053,
+   "kelly": 0.177,
    "clave": "tiros_puerta",
-   "lado": "t",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "tiros_puerta": 4.71,
