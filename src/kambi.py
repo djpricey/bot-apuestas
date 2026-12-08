@@ -423,8 +423,8 @@ def _medias_liga(est_liga):
     """Promedios de la liga: lo que hace un local en casa y un visitante fuera, por estadística."""
     med = {}
     for c in ("corners", "tarjetas", "tiros", "tiros_puerta", "faltas", "goles", "atajadas"):
-        h = [v["casa"].get(c) for v in est_liga.values() if v["casa"].get(c) is not None]
-        a = [v["fuera"].get(c) for v in est_liga.values() if v["fuera"].get(c) is not None]
+        h = [v.get("casa", {}).get(c) for v in est_liga.values() if v.get("casa", {}).get(c) is not None]
+        a = [v.get("fuera", {}).get(c) for v in est_liga.values() if v.get("fuera", {}).get(c) is not None]
         med[c + "_casa"] = sum(h) / len(h) if h else None
         med[c + "_fuera"] = sum(a) / len(a) if a else None
     return med
@@ -468,6 +468,9 @@ def _tipo_stat(en, local_bp, visita_bp):
     return None
 
 
+COPAS_ESPN = ("Champions League", "Europa League", "Conference League", "Libertadores", "Sudamericana")
+
+
 def escanear_estadisticas(ahora, est, horas=40, max_eventos=180, ev_min=0.05):
     """Recorre los partidos de BetPlay de las próximas `horas` con equipos en `est` y compara cada línea de
     córners, tarjetas, tiros, tiros a puerta, atajadas y faltas con lo esperado por las estadísticas."""
@@ -484,11 +487,22 @@ def escanear_estadisticas(ahora, est, horas=40, max_eventos=180, ev_min=0.05):
         ini = datetime.fromisoformat(e["inicio"].replace("Z", "+00:00"))
         if ini <= ahora or ini > fin:
             continue
-        el, ev = _buscar_equipo(e["local"], est), _buscar_equipo(e["visita"], est)
+        txt = " ".join([e.get("grupo") or ""] + (e.get("ruta") or [])).lower()
+        copa = next((c for c in COPAS_ESPN if c.lower() in txt), None)
+        if copa:
+            # copas: usar los partidos de esa misma copa (fase de liga), no la liga local de cada uno
+            if copa not in est:
+                continue
+            el, ev = _buscar_equipo(e["local"], est, copa), _buscar_equipo(e["visita"], est, copa)
+            minimo, cond_l, cond_v = 4, "todos", "todos"
+        else:
+            dom = {k: v for k, v in est.items() if k not in COPAS_ESPN}
+            el, ev = _buscar_equipo(e["local"], dom), _buscar_equipo(e["visita"], dom)
+            minimo, cond_l, cond_v = 4, "casa", "fuera"
         if not el or not ev or el[0] != ev[0]:
             continue
-        sl, sv = est[el[0]][el[1]]["casa"], est[ev[0]][ev[1]]["fuera"]
-        if sl.get("n", 0) < 4 or sv.get("n", 0) < 4:
+        sl, sv = est[el[0]][el[1]].get(cond_l, {}), est[ev[0]][ev[1]].get(cond_v, {})
+        if sl.get("n", 0) < minimo or sv.get("n", 0) < minimo:
             continue
         try:
             time.sleep(0.3)

@@ -143,8 +143,8 @@ def promedios(datos):
     """Promedios casa/fuera de los últimos N partidos de liga de cada equipo: a favor y en contra."""
     por_equipo = {}
     for p in sorted(datos["partidos"].values(), key=lambda x: x["fecha"]):
-        if p["liga"] in COPAS or not valido(p):
-            continue  # copas aparte: mezclan niveles de liga
+        if not valido(p):
+            continue  # las copas quedan como su propia "liga" (Champions League, etc.): no se mezclan con la liga local
         for yo, rival, cond in (("local", "visita", "casa"), ("visita", "local", "fuera")):
             clave = (p["liga"], p[yo])
             fila = {"fecha": p["fecha"]}
@@ -157,6 +157,8 @@ def promedios(datos):
     salida = {}
     for (liga, eq), conds in por_equipo.items():
         e = {}
+        if liga in COPAS:  # en copas hay pocos partidos por condición: también el total sin separar casa/fuera
+            conds = dict(conds, todos=sorted(conds["casa"] + conds["fuera"], key=lambda f: f["fecha"]))
         for cond, filas in conds.items():
             ult = filas[-N_ULTIMOS:]
             if not ult:
@@ -211,7 +213,7 @@ def complementar(est_eq, ruta=RUTA_STATS):
         con_datos = any((v.get("casa") or {}).get("tiros") is not None for v in actual.values())
         if con_datos:
             continue
-        est_eq[liga] = {eq: {c: _a_formato_bot(e[c]) for c in ("casa", "fuera") if c in e}
+        est_eq[liga] = {eq: {c: _a_formato_bot(e[c]) for c in ("casa", "fuera", "todos") if c in e}
                         for eq, e in equipos.items()}
         for v in est_eq[liga].values():
             v.setdefault("casa", {"n": 0})
