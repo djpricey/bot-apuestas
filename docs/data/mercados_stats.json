@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-08T12:40-05:00",
- "revisados": 16,
+ "actualizado": "2026-12-08T12:49-05:00",
+ "revisados": 18,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -27,6 +27,33 @@
      "tarjetas": 2.4,
      "tarjetas_contra": 2.4,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:30",
+   "liga": "Sudáfrica",
+   "partido": "Amazulu FC - Milford FC",
+   "mercado": "Total de Tiros de Esquina a favor de Amazulu FC",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.45,
+   "esperado": 2.84,
+   "prob": 0.888,
+   "cuota_minima": 1.17,
+   "ventaja": 0.287,
+   "kelly": 0.639,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.25,
+     "corners_contra": 5.25,
+     "n": 4
+    },
+    "visita_fuera": {
+     "corners": 3.8,
+     "corners_contra": 2.6,
+     "n": 5
     }
    }
   },
@@ -139,6 +166,33 @@
    }
   },
   {
+   "inicio": "2026-12-08 13:15",
+   "liga": "Arabia Saudita",
+   "partido": "Al Ahli Jeddah - Shabab Al Ahli Dubai",
+   "mercado": "Total de Tiros de Esquina a favor de Al Ahli Jeddah",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.55,
+   "esperado": 4.5,
+   "prob": 0.793,
+   "cuota_minima": 1.31,
+   "ventaja": 0.229,
+   "kelly": 0.416,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.57,
+     "corners_contra": 4.0,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 3.57,
+     "corners_contra": 3.86,
+     "n": 7
+    }
+   }
+  },
+  {
    "inicio": "2026-12-08 14:45",
    "liga": "Championship",
    "partido": "Millwall - Sheffield United",
@@ -189,6 +243,33 @@
      "tarjetas": 1.3,
      "tarjetas_contra": 1.9,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-08 14:45",
+   "liga": "Championship",
+   "partido": "West Bromwich - Cardiff City",
+   "mercado": "Total de Tiros de Esquina a favor de Cardiff City",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.6,
+   "esperado": 5.4,
+   "prob": 0.718,
+   "cuota_minima": 1.45,
+   "ventaja": 0.149,
+   "kelly": 0.248,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.7,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.78,
+     "corners_contra": 6.78,
+     "n": 9
     }
    }
   },
@@ -247,33 +328,6 @@
    }
   },
   {
-   "inicio": "2026-12-08 14:45",
-   "liga": "Championship",
-   "partido": "West Bromwich - Cardiff City",
-   "mercado": "Total de Tiros de Esquina a favor de Cardiff City",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.57,
-   "esperado": 5.4,
-   "prob": 0.718,
-   "cuota_minima": 1.45,
-   "ventaja": 0.127,
-   "kelly": 0.224,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.7,
-     "corners_contra": 4.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.78,
-     "corners_contra": 6.78,
-     "n": 9
-    }
-   }
-  },
-  {
    "inicio": "2026-12-08 15:00",
    "liga": "Championship",
    "partido": "West Ham - Middlesbrough",
@@ -297,6 +351,33 @@
      "tarjetas": 1.3,
      "tarjetas_contra": 1.9,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-08 14:45",
+   "liga": "Championship",
+   "partido": "West Bromwich - Cardiff City",
+   "mercado": "Total de tiros a puerta por parte de West Bromwich (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.67,
+   "esperado": 5.61,
+   "prob": 0.663,
+   "cuota_minima": 1.57,
+   "ventaja": 0.108,
+   "kelly": 0.161,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 2.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.78,
+     "tiros_puerta_contra": 6.22,
+     "n": 9
     }
    }
   },
@@ -573,33 +654,6 @@
   {
    "inicio": "2026-12-08 14:45",
    "liga": "Championship",
-   "partido": "West Bromwich - Cardiff City",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.49,
-   "esperado": 8.82,
-   "prob": 0.727,
-   "cuota_minima": 1.43,
-   "ventaja": 0.083,
-   "kelly": 0.17,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 2.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.78,
-     "tiros_puerta_contra": 6.22,
-     "n": 9
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-08 14:45",
-   "liga": "Championship",
    "partido": "Swansea City - Bolton",
    "mercado": "Total de Tiros de Esquina a favor de Swansea City",
    "seleccion": "Menos de 7.5",
@@ -674,33 +728,6 @@
     "visita_fuera": {
      "tiros_puerta": 4.56,
      "tiros_puerta_contra": 4.33,
-     "n": 9
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-08 14:45",
-   "liga": "Championship",
-   "partido": "West Bromwich - Cardiff City",
-   "mercado": "Total de tiros a puerta por parte de West Bromwich (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 2.08,
-   "esperado": 5.61,
-   "prob": 0.519,
-   "cuota_minima": 2.0,
-   "ventaja": 0.08,
-   "kelly": 0.074,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 2.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.78,
-     "tiros_puerta_contra": 6.22,
      "n": 9
     }
    }
@@ -816,6 +843,33 @@
   {
    "inicio": "2026-12-08 14:45",
    "liga": "Championship",
+   "partido": "West Bromwich - Cardiff City",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.3,
+   "esperado": 8.82,
+   "prob": 0.82,
+   "cuota_minima": 1.27,
+   "ventaja": 0.066,
+   "kelly": 0.22,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 2.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.78,
+     "tiros_puerta_contra": 6.22,
+     "n": 9
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-08 14:45",
+   "liga": "Championship",
    "partido": "Wrexham - Charlton Athletic",
    "mercado": "Total de Tiros de Esquina a favor de Wrexham",
    "seleccion": "Menos de 7.5",
@@ -918,6 +972,33 @@
      "corners": 3.0,
      "corners_contra": 5.6,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:30",
+   "liga": "Sudáfrica",
+   "partido": "Amazulu FC - Milford FC",
+   "mercado": "Total de Tiros de Esquina a favor de Milford FC",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.73,
+   "esperado": 4.58,
+   "prob": 0.611,
+   "cuota_minima": 1.7,
+   "ventaja": 0.056,
+   "kelly": 0.077,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 3.25,
+     "corners_contra": 5.25,
+     "n": 4
+    },
+    "visita_fuera": {
+     "corners": 3.8,
+     "corners_contra": 2.6,
+     "n": 5
     }
    }
   },
