@@ -30,6 +30,10 @@ LIGAS = {
     "mex.1": "México", "bra.1": "Brasil", "arg.1": "Argentina", "usa.1": "MLS",
     "chi.1": "Chile", "ecu.1": "Ecuador", "per.1": "Perú", "uru.1": "Uruguay", "par.1": "Paraguay",
     "bol.1": "Bolivia", "bra.2": "Brasil Serie B",
+    "ksa.1": "Arabia Saudita", "eng.3": "League One", "eng.4": "League Two", "fra.2": "Ligue 2",
+    "sco.2": "Escocia Championship", "aus.1": "A-League", "den.1": "Dinamarca", "esp.2": "LaLiga 2",
+    "ger.2": "2. Bundesliga", "gre.1": "Grecia", "ita.2": "Serie B", "jpn.1": "Japón J1",
+    "ned.2": "Eerste Divisie", "rsa.1": "Sudáfrica",
     "conmebol.libertadores": "Libertadores", "conmebol.sudamericana": "Sudamericana",
     "uefa.champions": "Champions League", "uefa.europa": "Europa League", "uefa.europa.conf": "Conference League",
 }
