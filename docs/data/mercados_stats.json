@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-09T00:56-05:00",
- "revisados": 29,
+ "actualizado": "2026-12-09T07:29-05:00",
+ "revisados": 22,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -10,11 +10,11 @@
    "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
    "seleccion": "Más de 13.5",
    "cuota": 1.65,
-   "esperado": 22.68,
-   "prob": 0.927,
-   "cuota_minima": 1.12,
-   "ventaja": 0.53,
-   "kelly": 0.816,
+   "esperado": 22.27,
+   "prob": 0.919,
+   "cuota_minima": 1.13,
+   "ventaja": 0.516,
+   "kelly": 0.793,
    "clave": "tiros",
    "lado": "v",
    "datos": {
@@ -36,12 +36,12 @@
    "partido": "Slovan Bratislava - Shakhtar Donetsk",
    "mercado": "Número total de tiros por parte de Slovan Bratislava (Resuelta usando Opta Data)",
    "seleccion": "Menos de 11.5",
-   "cuota": 1.6,
-   "esperado": 6.55,
-   "prob": 0.914,
+   "cuota": 1.63,
+   "esperado": 6.52,
+   "prob": 0.915,
    "cuota_minima": 1.14,
-   "ventaja": 0.462,
-   "kelly": 0.77,
+   "ventaja": 0.491,
+   "kelly": 0.78,
    "clave": "tiros",
    "lado": "l",
    "datos": {
@@ -58,44 +58,17 @@
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "VfB Stuttgart - Lille",
-   "mercado": "Número total de tiros por parte de VfB Stuttgart (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 16.5",
-   "cuota": 1.64,
-   "esperado": 11.84,
-   "prob": 0.846,
-   "cuota_minima": 1.23,
-   "ventaja": 0.387,
-   "kelly": 0.605,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.4,
-     "tiros_contra": 13.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 12.4,
-     "n": 5
-    }
-   }
-  },
-  {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
    "partido": "Slovan Bratislava - Shakhtar Donetsk",
    "mercado": "Número total de tiros por parte de Shakhtar Donetsk (Resuelta usando Opta Data)",
    "seleccion": "Más de 13.5",
-   "cuota": 1.58,
-   "esperado": 20.49,
-   "prob": 0.869,
-   "cuota_minima": 1.2,
-   "ventaja": 0.373,
-   "kelly": 0.644,
+   "cuota": 1.55,
+   "esperado": 20.12,
+   "prob": 0.856,
+   "cuota_minima": 1.21,
+   "ventaja": 0.327,
+   "kelly": 0.595,
    "clave": "tiros",
    "lado": "v",
    "datos": {
@@ -117,12 +90,12 @@
    "partido": "LASK - Fenerbahçe",
    "mercado": "Total de Faltas Cometidas por LASK (Resuelta usando Opta Data)",
    "seleccion": "Más de 11.5",
-   "cuota": 1.61,
-   "esperado": 15.3,
-   "prob": 0.834,
-   "cuota_minima": 1.25,
-   "ventaja": 0.343,
-   "kelly": 0.562,
+   "cuota": 1.6,
+   "esperado": 15.13,
+   "prob": 0.824,
+   "cuota_minima": 1.26,
+   "ventaja": 0.318,
+   "kelly": 0.53,
    "clave": "faltas",
    "lado": "l",
    "datos": {
@@ -139,6 +112,33 @@
    }
   },
   {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
+   "mercado": "Número total de tiros por parte de VfB Stuttgart (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 16.5",
+   "cuota": 1.53,
+   "esperado": 11.8,
+   "prob": 0.848,
+   "cuota_minima": 1.23,
+   "ventaja": 0.298,
+   "kelly": 0.562,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.4,
+     "tiros_contra": 13.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 9.8,
+     "tiros_contra": 12.4,
+     "n": 5
+    }
+   }
+  },
+  {
    "inicio": "2026-12-09 12:30",
    "liga": "Sudáfrica",
    "partido": "Amazulu FC - Milford FC",
@@ -146,10 +146,10 @@
    "seleccion": "Menos de 5.5",
    "cuota": 1.45,
    "esperado": 2.84,
-   "prob": 0.888,
+   "prob": 0.889,
    "cuota_minima": 1.17,
-   "ventaja": 0.287,
-   "kelly": 0.639,
+   "ventaja": 0.289,
+   "kelly": 0.641,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -162,60 +162,6 @@
      "corners": 3.8,
      "corners_contra": 2.6,
      "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Número total de tiros por parte de Real Madrid (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.65,
-   "esperado": 15.9,
-   "prob": 0.773,
-   "cuota_minima": 1.34,
-   "ventaja": 0.276,
-   "kelly": 0.425,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 19.6,
-     "tiros_contra": 10.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 19.6,
-     "tiros_contra": 13.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de tiros a puerta por parte de Bristol City (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.66,
-   "esperado": 5.56,
-   "prob": 0.755,
-   "cuota_minima": 1.38,
-   "ventaja": 0.254,
-   "kelly": 0.385,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.6,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.1,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
     }
    }
   },
@@ -281,10 +227,10 @@
    "seleccion": "Menos de 3.5",
    "cuota": 1.81,
    "esperado": 2.83,
-   "prob": 0.685,
+   "prob": 0.684,
    "cuota_minima": 1.52,
-   "ventaja": 0.239,
-   "kelly": 0.295,
+   "ventaja": 0.238,
+   "kelly": 0.294,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -301,17 +247,44 @@
    }
   },
   {
+   "inicio": "2026-12-10 07:30",
+   "liga": "Arabia Saudita",
+   "partido": "Abha - Al Riyadh",
+   "mercado": "Total de tiros a puerta por parte de Al Riyadh (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.46,
+   "esperado": 2.62,
+   "prob": 0.845,
+   "cuota_minima": 1.23,
+   "ventaja": 0.234,
+   "kelly": 0.508,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.14,
+     "tiros_puerta_contra": 2.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.83,
+     "tiros_puerta_contra": 6.33,
+     "n": 6
+    }
+   }
+  },
+  {
    "inicio": "2026-12-09 14:45",
    "liga": "Championship",
    "partido": "Lincoln City - Stoke City",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 5.5",
-   "cuota": 1.5,
+   "cuota": 1.49,
    "esperado": 3.76,
    "prob": 0.821,
    "cuota_minima": 1.27,
-   "ventaja": 0.232,
-   "kelly": 0.463,
+   "ventaja": 0.224,
+   "kelly": 0.456,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -334,11 +307,11 @@
    "mercado": "Total de tarjetas - Independiente Santa Fe",
    "seleccion": "Menos de 3.5",
    "cuota": 1.53,
-   "esperado": 2.31,
-   "prob": 0.797,
+   "esperado": 2.3,
+   "prob": 0.799,
    "cuota_minima": 1.3,
-   "ventaja": 0.219,
-   "kelly": 0.414,
+   "ventaja": 0.222,
+   "kelly": 0.418,
    "clave": "tarjetas",
    "lado": "l",
    "datos": {
@@ -355,17 +328,44 @@
    }
   },
   {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Real Betis - Como",
+   "mercado": "Total de Faltas Cometidas por Como (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.7,
+   "esperado": 13.91,
+   "prob": 0.709,
+   "cuota_minima": 1.47,
+   "ventaja": 0.206,
+   "kelly": 0.294,
+   "clave": "faltas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "faltas": 10.8,
+     "faltas_contra": 12.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "faltas": 12.6,
+     "faltas_contra": 13.8,
+     "n": 5
+    }
+   }
+  },
+  {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "Borussia Dortmund - Inter",
    "mercado": "Total de Tiros (Resuelta usando Opta Data)",
    "seleccion": "Más de 26.5",
-   "cuota": 1.48,
-   "esperado": 32.62,
-   "prob": 0.816,
-   "cuota_minima": 1.27,
-   "ventaja": 0.208,
-   "kelly": 0.433,
+   "cuota": 1.47,
+   "esperado": 32.54,
+   "prob": 0.813,
+   "cuota_minima": 1.28,
+   "ventaja": 0.195,
+   "kelly": 0.415,
    "clave": "tiros",
    "lado": "t",
    "datos": {
@@ -382,82 +382,109 @@
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "VfB Stuttgart - Lille",
-   "mercado": "Total de tiros a puerta por parte de Lille (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.71,
-   "esperado": 2.72,
-   "prob": 0.702,
-   "cuota_minima": 1.48,
-   "ventaja": 0.2,
-   "kelly": 0.282,
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de tiros a puerta por parte de Bristol City (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.57,
+   "esperado": 5.56,
+   "prob": 0.755,
+   "cuota_minima": 1.38,
+   "ventaja": 0.186,
+   "kelly": 0.326,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 3.2,
-     "n": 5
+     "tiros_puerta": 3.6,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 2.4,
-     "tiros_puerta_contra": 5.6,
-     "n": 5
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-09 12:45",
+   "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de Faltas Cometidas por Como (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.68,
-   "esperado": 13.94,
-   "prob": 0.712,
-   "cuota_minima": 1.46,
-   "ventaja": 0.196,
-   "kelly": 0.289,
-   "clave": "faltas",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de tiros a puerta por parte de Real Madrid (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.78,
+   "esperado": 5.95,
+   "prob": 0.664,
+   "cuota_minima": 1.57,
+   "ventaja": 0.182,
+   "kelly": 0.233,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "faltas": 10.8,
-     "faltas_contra": 12.6,
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 3.6,
      "n": 5
     },
     "visita_fuera": {
-     "faltas": 12.6,
-     "faltas_contra": 13.8,
+     "tiros_puerta": 8.8,
+     "tiros_puerta_contra": 5.2,
      "n": 5
     }
    }
   },
   {
-   "inicio": "2026-12-09 12:45",
+   "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de Faltas Cometidas (Resuelta usando Opta Data)",
-   "seleccion": "Más de 23.5",
-   "cuota": 1.68,
-   "esperado": 26.69,
-   "prob": 0.704,
-   "cuota_minima": 1.48,
-   "ventaja": 0.182,
-   "kelly": 0.268,
-   "clave": "faltas",
-   "lado": "t",
+   "partido": "Lens - Bodø/Glimt",
+   "mercado": "Número total de tiros por parte de Bodø/Glimt (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.5,
+   "esperado": 9.34,
+   "prob": 0.785,
+   "cuota_minima": 1.32,
+   "ventaja": 0.178,
+   "kelly": 0.356,
+   "clave": "tiros",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "faltas": 10.8,
-     "faltas_contra": 12.6,
+     "tiros": 17.6,
+     "tiros_contra": 14.8,
      "n": 5
     },
     "visita_fuera": {
-     "faltas": 12.6,
-     "faltas_contra": 13.8,
+     "tiros": 8.4,
+     "tiros_contra": 13.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
+   "mercado": "Número total de tiros por parte de Lille (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.57,
+   "esperado": 9.87,
+   "prob": 0.748,
+   "cuota_minima": 1.39,
+   "ventaja": 0.175,
+   "kelly": 0.306,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.4,
+     "tiros_contra": 13.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 9.8,
+     "tiros_contra": 12.4,
      "n": 5
     }
    }
@@ -492,107 +519,26 @@
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Lens - Bodø/Glimt",
-   "mercado": "Número total de tiros por parte de Bodø/Glimt (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.5,
-   "esperado": 9.51,
-   "prob": 0.774,
-   "cuota_minima": 1.34,
-   "ventaja": 0.16,
-   "kelly": 0.321,
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Número total de tiros por parte de Real Madrid (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.53,
+   "esperado": 15.61,
+   "prob": 0.758,
+   "cuota_minima": 1.37,
+   "ventaja": 0.159,
+   "kelly": 0.3,
    "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 17.6,
-     "tiros_contra": 14.8,
+     "tiros": 19.6,
+     "tiros_contra": 10.6,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 8.4,
+     "tiros": 19.6,
      "tiros_contra": 13.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de tiros a puerta por parte de Real Madrid (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.45,
-   "esperado": 5.96,
-   "prob": 0.797,
-   "cuota_minima": 1.3,
-   "ventaja": 0.156,
-   "kelly": 0.347,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 3.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.8,
-     "tiros_puerta_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de Tiros de Esquina a favor de Inter",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.22,
-   "esperado": 7.29,
-   "prob": 0.944,
-   "cuota_minima": 1.1,
-   "ventaja": 0.152,
-   "kelly": 0.692,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 5.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 7.0,
-     "corners_contra": 4.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "VfB Stuttgart - Lille",
-   "mercado": "Total de Faltas Cometidas por VfB Stuttgart (Resuelta usando Opta Data)",
-   "seleccion": "Más de 12.5",
-   "cuota": 1.72,
-   "esperado": 14.29,
-   "prob": 0.669,
-   "cuota_minima": 1.55,
-   "ventaja": 0.151,
-   "kelly": 0.209,
-   "clave": "faltas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "faltas": 13.8,
-     "faltas_contra": 10.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "faltas": 7.8,
-     "faltas_contra": 11.8,
      "n": 5
     }
    }
@@ -601,16 +547,16 @@
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
    "partido": "Real Betis - Como",
-   "mercado": "Total de Faltas Cometidas por Real Betis (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.71,
-   "esperado": 13.26,
-   "prob": 0.672,
-   "cuota_minima": 1.55,
-   "ventaja": 0.15,
-   "kelly": 0.211,
+   "mercado": "Total de Faltas Cometidas (Resuelta usando Opta Data)",
+   "seleccion": "Más de 22.5",
+   "cuota": 1.52,
+   "esperado": 26.53,
+   "prob": 0.756,
+   "cuota_minima": 1.38,
+   "ventaja": 0.149,
+   "kelly": 0.287,
    "clave": "faltas",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
      "faltas": 10.8,
@@ -620,33 +566,6 @@
     "visita_fuera": {
      "faltas": 12.6,
      "faltas_contra": 13.8,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Liverpool - FC Porto",
-   "mercado": "Número total de tiros por parte de FC Porto (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.67,
-   "esperado": 12.25,
-   "prob": 0.687,
-   "cuota_minima": 1.51,
-   "ventaja": 0.147,
-   "kelly": 0.219,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 19.4,
-     "tiros_contra": 13.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 11.6,
-     "tiros_contra": 17.4,
      "n": 5
     }
    }
@@ -662,7 +581,7 @@
    "prob": 0.963,
    "cuota_minima": 1.08,
    "ventaja": 0.146,
-   "kelly": 0.766,
+   "kelly": 0.767,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -679,55 +598,82 @@
    }
   },
   {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Preston North End - Portsmouth",
-   "mercado": "Total de tiros a puerta por parte de Portsmouth (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.62,
-   "esperado": 3.54,
-   "prob": 0.707,
-   "cuota_minima": 1.47,
-   "ventaja": 0.145,
-   "kelly": 0.233,
-   "clave": "tiros_puerta",
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Borussia Dortmund - Inter",
+   "mercado": "Total de Tiros de Esquina a favor de Inter",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.21,
+   "esperado": 7.26,
+   "prob": 0.944,
+   "cuota_minima": 1.1,
+   "ventaja": 0.142,
+   "kelly": 0.675,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
+     "corners": 7.0,
+     "corners_contra": 5.6,
+     "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 2.6,
-     "tiros_puerta_contra": 3.1,
-     "n": 10
+     "corners": 7.0,
+     "corners_contra": 4.6,
+     "n": 5
     }
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
+   "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
-   "partido": "Liverpool - FC Porto",
-   "mercado": "Total de tiros a puerta por parte de FC Porto (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.75,
-   "esperado": 4.28,
-   "prob": 0.415,
-   "cuota_minima": 2.51,
-   "ventaja": 0.141,
-   "kelly": 0.081,
-   "clave": "tiros_puerta",
+   "partido": "Real Betis - Como",
+   "mercado": "Número total de tiros por parte de Como (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 15.5",
+   "cuota": 1.5,
+   "esperado": 12.29,
+   "prob": 0.761,
+   "cuota_minima": 1.37,
+   "ventaja": 0.142,
+   "kelly": 0.283,
+   "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 6.2,
-     "tiros_puerta_contra": 4.8,
+     "tiros": 17.8,
+     "tiros_contra": 11.2,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 6.6,
+     "tiros": 14.6,
+     "tiros_contra": 11.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de Tiros de Esquina a favor de Slovan Bratislava",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.23,
+   "esperado": 2.38,
+   "prob": 0.927,
+   "cuota_minima": 1.12,
+   "ventaja": 0.14,
+   "kelly": 0.611,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 1.4,
+     "corners_contra": 7.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 4.4,
+     "corners_contra": 3.4,
      "n": 5
     }
    }
@@ -740,10 +686,10 @@
    "seleccion": "Menos de 5.5",
    "cuota": 1.81,
    "esperado": 4.92,
-   "prob": 0.629,
+   "prob": 0.63,
    "cuota_minima": 1.65,
-   "ventaja": 0.138,
-   "kelly": 0.171,
+   "ventaja": 0.14,
+   "kelly": 0.172,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -762,54 +708,81 @@
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 23.5",
-   "cuota": 1.32,
-   "esperado": 30.45,
-   "prob": 0.859,
-   "cuota_minima": 1.21,
-   "ventaja": 0.133,
-   "kelly": 0.417,
-   "clave": "tiros",
-   "lado": "t",
+   "partido": "Liverpool - FC Porto",
+   "mercado": "Total de tiros a puerta por parte de FC Porto (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.75,
+   "esperado": 4.27,
+   "prob": 0.415,
+   "cuota_minima": 2.51,
+   "ventaja": 0.14,
+   "kelly": 0.08,
+   "clave": "tiros_puerta",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 19.6,
-     "tiros_contra": 10.6,
+     "tiros_puerta": 6.2,
+     "tiros_puerta_contra": 4.8,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 19.6,
-     "tiros_contra": 13.0,
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 6.6,
      "n": 5
     }
    }
   },
   {
-   "inicio": "2026-12-09 19:30",
-   "liga": "Colombia",
-   "partido": "Independiente Santa Fe - Independiente Medellín",
-   "mercado": "Total de Tiros de Esquina a favor de Independiente Medellín",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.68,
-   "esperado": 5.04,
-   "prob": 0.674,
-   "cuota_minima": 1.54,
-   "ventaja": 0.132,
-   "kelly": 0.194,
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Borussia Dortmund - Inter",
+   "mercado": "Total de Tiros de Esquina a favor de Borussia Dortmund",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.77,
+   "esperado": 5.91,
+   "prob": 0.641,
+   "cuota_minima": 1.62,
+   "ventaja": 0.134,
+   "kelly": 0.174,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 4.0,
-     "n": 10
+     "corners": 7.0,
+     "corners_contra": 5.6,
+     "n": 5
     },
     "visita_fuera": {
-     "corners": 5.7,
-     "corners_contra": 4.5,
-     "n": 10
+     "corners": 7.0,
+     "corners_contra": 4.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "LASK - Fenerbahçe",
+   "mercado": "Número total de tiros por parte de LASK (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 14.5",
+   "cuota": 1.6,
+   "esperado": 12.26,
+   "prob": 0.708,
+   "cuota_minima": 1.47,
+   "ventaja": 0.133,
+   "kelly": 0.222,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 13.6,
+     "tiros_contra": 15.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 14.2,
+     "tiros_contra": 14.6,
+     "n": 5
     }
    }
   },
@@ -837,6 +810,60 @@
      "corners": 5.43,
      "corners_contra": 3.57,
      "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de tarjetas - Bristol City",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.55,
+   "esperado": 1.8,
+   "prob": 0.73,
+   "cuota_minima": 1.43,
+   "ventaja": 0.131,
+   "kelly": 0.238,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 19:30",
+   "liga": "Colombia",
+   "partido": "Independiente Santa Fe - Independiente Medellín",
+   "mercado": "Total de Tiros de Esquina a favor de Independiente Medellín",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.68,
+   "esperado": 5.04,
+   "prob": 0.673,
+   "cuota_minima": 1.54,
+   "ventaja": 0.131,
+   "kelly": 0.193,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.6,
+     "corners_contra": 4.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.7,
+     "corners_contra": 4.5,
+     "n": 10
     }
    }
   },
@@ -871,25 +898,52 @@
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
    "partido": "Real Betis - Como",
-   "mercado": "Número total de tiros por parte de Real Betis (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 15.5",
-   "cuota": 1.53,
-   "esperado": 12.81,
-   "prob": 0.734,
-   "cuota_minima": 1.42,
-   "ventaja": 0.123,
-   "kelly": 0.232,
-   "clave": "tiros",
-   "lado": "l",
+   "mercado": "Total de Tiros de Esquina a favor de Como",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.17,
+   "esperado": 2.32,
+   "prob": 0.965,
+   "cuota_minima": 1.08,
+   "ventaja": 0.129,
+   "kelly": 0.76,
+   "clave": "corners",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 17.8,
-     "tiros_contra": 11.2,
+     "corners": 4.6,
+     "corners_contra": 2.6,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 14.6,
-     "tiros_contra": 11.6,
+     "corners": 2.0,
+     "corners_contra": 4.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
+   "mercado": "Total de tiros a puerta por parte de Lille (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.35,
+   "esperado": 2.72,
+   "prob": 0.831,
+   "cuota_minima": 1.25,
+   "ventaja": 0.121,
+   "kelly": 0.347,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 3.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.4,
+     "tiros_puerta_contra": 5.6,
      "n": 5
     }
    }
@@ -898,79 +952,25 @@
    "inicio": "2026-12-09 14:45",
    "liga": "Championship",
    "partido": "Preston North End - Portsmouth",
-   "mercado": "Total de tiros a puerta por parte de Preston North End (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.37,
-   "esperado": 2.89,
-   "prob": 0.819,
-   "cuota_minima": 1.27,
-   "ventaja": 0.122,
-   "kelly": 0.329,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.6,
-     "tiros_puerta_contra": 3.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "LASK - Fenerbahçe",
-   "mercado": "Número total de tiros por parte de LASK (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 15.5",
-   "cuota": 1.46,
-   "esperado": 12.31,
-   "prob": 0.767,
-   "cuota_minima": 1.36,
-   "ventaja": 0.12,
-   "kelly": 0.261,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.6,
-     "tiros_contra": 15.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 14.2,
-     "tiros_contra": 14.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de tarjetas - Bristol City",
+   "mercado": "Total de tarjetas - Portsmouth",
    "seleccion": "Menos de 2.5",
-   "cuota": 1.53,
-   "esperado": 1.8,
-   "prob": 0.73,
-   "cuota_minima": 1.43,
-   "ventaja": 0.116,
-   "kelly": 0.219,
+   "cuota": 1.5,
+   "esperado": 1.74,
+   "prob": 0.747,
+   "cuota_minima": 1.39,
+   "ventaja": 0.121,
+   "kelly": 0.242,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 2.2,
+     "tarjetas": 2.5,
+     "tarjetas_contra": 1.4,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.7,
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.2,
      "n": 10
     }
    }
@@ -978,26 +978,53 @@
   {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de tarjetas - Shakhtar Donetsk",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.43,
-   "esperado": 1.62,
-   "prob": 0.779,
-   "cuota_minima": 1.33,
-   "ventaja": 0.114,
-   "kelly": 0.266,
-   "clave": "tarjetas",
-   "lado": "v",
+   "partido": "Real Betis - Como",
+   "mercado": "Total de Faltas Cometidas por Real Betis (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.7,
+   "esperado": 13.12,
+   "prob": 0.659,
+   "cuota_minima": 1.58,
+   "ventaja": 0.12,
+   "kelly": 0.172,
+   "clave": "faltas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 0.8,
+     "faltas": 10.8,
+     "faltas_contra": 12.6,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 2.4,
+     "faltas": 12.6,
+     "faltas_contra": 13.8,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 2.07,
+   "esperado": 11.09,
+   "prob": 0.54,
+   "cuota_minima": 1.93,
+   "ventaja": 0.117,
+   "kelly": 0.109,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 3.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 8.8,
+     "tiros_puerta_contra": 5.2,
      "n": 5
     }
    }
@@ -1033,52 +1060,25 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "VfB Stuttgart - Lille",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 29.5",
-   "cuota": 1.47,
-   "esperado": 25.54,
-   "prob": 0.755,
-   "cuota_minima": 1.38,
-   "ventaja": 0.11,
-   "kelly": 0.234,
-   "clave": "tiros",
-   "lado": "t",
+   "mercado": "Total de Faltas Cometidas por VfB Stuttgart (Resuelta usando Opta Data)",
+   "seleccion": "Más de 12.5",
+   "cuota": 1.7,
+   "esperado": 14.13,
+   "prob": 0.655,
+   "cuota_minima": 1.59,
+   "ventaja": 0.113,
+   "kelly": 0.161,
+   "clave": "faltas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 15.4,
-     "tiros_contra": 13.4,
+     "faltas": 13.8,
+     "faltas_contra": 10.6,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 12.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Número total de tiros por parte de Como (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.8,
-   "esperado": 12.51,
-   "prob": 0.616,
-   "cuota_minima": 1.69,
-   "ventaja": 0.108,
-   "kelly": 0.135,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 17.8,
-     "tiros_contra": 11.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 14.6,
-     "tiros_contra": 11.6,
+     "faltas": 7.8,
+     "faltas_contra": 11.8,
      "n": 5
     }
    }
@@ -1087,26 +1087,53 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "Liverpool - FC Porto",
-   "mercado": "Total de tarjetas - FC Porto",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.2,
-   "esperado": 1.59,
-   "prob": 0.922,
-   "cuota_minima": 1.13,
-   "ventaja": 0.106,
-   "kelly": 0.532,
-   "clave": "tarjetas",
-   "lado": "v",
+   "mercado": "Total de Tiros de Esquina a favor de Liverpool",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.4,
+   "esperado": 7.38,
+   "prob": 0.793,
+   "cuota_minima": 1.31,
+   "ventaja": 0.11,
+   "kelly": 0.274,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 0.4,
-     "tarjetas_contra": 1.0,
+     "corners": 8.4,
+     "corners_contra": 4.4,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 3.2,
+     "corners": 3.0,
+     "corners_contra": 5.2,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Preston North End - Portsmouth",
+   "mercado": "Total de tiros a puerta por parte de Portsmouth (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.57,
+   "esperado": 3.54,
+   "prob": 0.707,
+   "cuota_minima": 1.47,
+   "ventaja": 0.109,
+   "kelly": 0.192,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 2.9,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.6,
+     "tiros_puerta_contra": 3.1,
+     "n": 10
     }
    }
   },
@@ -1114,53 +1141,26 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.28,
-   "esperado": 11.1,
-   "prob": 0.863,
-   "cuota_minima": 1.2,
-   "ventaja": 0.105,
-   "kelly": 0.375,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 3.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.8,
-     "tiros_puerta_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "LaLiga 2",
-   "partido": "CD Castellón - Eibar",
-   "mercado": "Total de Tiros de Esquina a favor de Eibar",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.66,
-   "esperado": 2.92,
-   "prob": 0.665,
-   "cuota_minima": 1.56,
-   "ventaja": 0.105,
-   "kelly": 0.159,
+   "mercado": "Total de Tiros de Esquina a favor de Arsenal",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.37,
+   "esperado": 4.36,
+   "prob": 0.808,
+   "cuota_minima": 1.29,
+   "ventaja": 0.107,
+   "kelly": 0.288,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.7,
-     "corners_contra": 3.6,
-     "n": 10
+     "corners": 5.6,
+     "corners_contra": 2.4,
+     "n": 5
     },
     "visita_fuera": {
-     "corners": 2.6,
-     "corners_contra": 7.6,
-     "n": 10
+     "corners": 6.2,
+     "corners_contra": 3.6,
+     "n": 5
     }
    }
   },
@@ -1170,12 +1170,12 @@
    "partido": "CD Castellón - Eibar",
    "mercado": "Total de Tiros de Esquina a favor de CD Castellón",
    "seleccion": "Más de 5.5",
-   "cuota": 1.65,
+   "cuota": 1.66,
    "esperado": 7.24,
    "prob": 0.667,
    "cuota_minima": 1.56,
-   "ventaja": 0.101,
-   "kelly": 0.155,
+   "ventaja": 0.107,
+   "kelly": 0.163,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -1192,17 +1192,260 @@
    }
   },
   {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Real Betis - Como",
+   "mercado": "Número total de tiros por parte de Real Betis (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 15.5",
+   "cuota": 1.5,
+   "esperado": 12.75,
+   "prob": 0.737,
+   "cuota_minima": 1.41,
+   "ventaja": 0.106,
+   "kelly": 0.212,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.8,
+     "tiros_contra": 11.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 14.6,
+     "tiros_contra": 11.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de Tiros de Esquina a favor de Real Madrid",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.64,
+   "esperado": 3.73,
+   "prob": 0.675,
+   "cuota_minima": 1.54,
+   "ventaja": 0.106,
+   "kelly": 0.166,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.6,
+     "corners_contra": 2.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 6.2,
+     "corners_contra": 3.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Liverpool - FC Porto",
+   "mercado": "Número total de tiros por parte de FC Porto (Resuelta usando Opta Data)",
+   "seleccion": "Más de 9.5",
+   "cuota": 1.65,
+   "esperado": 12.03,
+   "prob": 0.67,
+   "cuota_minima": 1.55,
+   "ventaja": 0.106,
+   "kelly": 0.163,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.4,
+     "tiros_contra": 13.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 11.6,
+     "tiros_contra": 17.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Preston North End - Portsmouth",
+   "mercado": "Total de tiros a puerta por parte de Preston North End (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.35,
+   "esperado": 2.89,
+   "prob": 0.819,
+   "cuota_minima": 1.27,
+   "ventaja": 0.105,
+   "kelly": 0.301,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 2.9,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.6,
+     "tiros_puerta_contra": 3.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Liverpool - FC Porto",
+   "mercado": "Total de tarjetas - FC Porto",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.2,
+   "esperado": 1.63,
+   "prob": 0.917,
+   "cuota_minima": 1.13,
+   "ventaja": 0.101,
+   "kelly": 0.503,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.4,
+     "tarjetas_contra": 1.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 3.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.6,
+   "esperado": 3.69,
+   "prob": 0.688,
+   "cuota_minima": 1.51,
+   "ventaja": 0.101,
+   "kelly": 0.169,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 25.5",
+   "cuota": 1.43,
+   "esperado": 30.42,
+   "prob": 0.769,
+   "cuota_minima": 1.35,
+   "ventaja": 0.1,
+   "kelly": 0.232,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.6,
+     "tiros_contra": 10.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 19.6,
+     "tiros_contra": 13.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 2.14,
+   "esperado": 8.84,
+   "prob": 0.513,
+   "cuota_minima": 2.03,
+   "ventaja": 0.098,
+   "kelly": 0.086,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.6,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Borussia Dortmund - Inter",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.54,
+   "esperado": 10.65,
+   "prob": 0.712,
+   "cuota_minima": 1.46,
+   "ventaja": 0.097,
+   "kelly": 0.18,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.0,
+     "corners_contra": 5.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 7.0,
+     "corners_contra": 4.6,
+     "n": 5
+    }
+   }
+  },
+  {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "LASK - Fenerbahçe",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 6.5",
    "cuota": 1.15,
-   "esperado": 3.22,
-   "prob": 0.954,
+   "esperado": 3.26,
+   "prob": 0.951,
    "cuota_minima": 1.09,
-   "ventaja": 0.097,
-   "kelly": 0.647,
+   "ventaja": 0.094,
+   "kelly": 0.627,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -1221,188 +1464,107 @@
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de Tiros de Esquina a favor de Arsenal",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.36,
-   "esperado": 4.37,
-   "prob": 0.807,
-   "cuota_minima": 1.29,
-   "ventaja": 0.097,
-   "kelly": 0.269,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.2,
-     "corners_contra": 3.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de Tiros de Esquina a favor de Borussia Dortmund",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.7,
-   "esperado": 5.94,
-   "prob": 0.645,
-   "cuota_minima": 1.61,
-   "ventaja": 0.096,
-   "kelly": 0.137,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 5.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 7.0,
-     "corners_contra": 4.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
    "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de Tiros de Esquina a favor de Atlético Madrid",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.21,
-   "esperado": 4.01,
-   "prob": 0.905,
-   "cuota_minima": 1.15,
-   "ventaja": 0.095,
-   "kelly": 0.453,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 4.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "VfB Stuttgart - Lille",
-   "mercado": "Número total de tiros por parte de Lille (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.49,
-   "esperado": 10.05,
-   "prob": 0.735,
-   "cuota_minima": 1.42,
-   "ventaja": 0.095,
-   "kelly": 0.193,
+   "mercado": "Número total de tiros por parte de Atlético Madrid (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 13.5",
+   "cuota": 1.97,
+   "esperado": 13.3,
+   "prob": 0.554,
+   "cuota_minima": 1.88,
+   "ventaja": 0.092,
+   "kelly": 0.095,
    "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 15.4,
-     "tiros_contra": 13.4,
+     "tiros": 15.2,
+     "tiros_contra": 15.0,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 12.4,
+     "tiros": 11.8,
+     "tiros_contra": 13.8,
      "n": 5
     }
    }
   },
   {
    "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "VfB Stuttgart - Lille",
-   "mercado": "Total de tarjetas - Lille",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.48,
-   "esperado": 1.77,
-   "prob": 0.738,
-   "cuota_minima": 1.41,
-   "ventaja": 0.092,
-   "kelly": 0.191,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 2.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 1.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de Tiros de Esquina a favor de Real Madrid",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.62,
-   "esperado": 3.73,
-   "prob": 0.674,
-   "cuota_minima": 1.54,
-   "ventaja": 0.092,
-   "kelly": 0.148,
+   "liga": "LaLiga 2",
+   "partido": "CD Castellón - Eibar",
+   "mercado": "Total de Tiros de Esquina a favor de Eibar",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.64,
+   "esperado": 2.92,
+   "prob": 0.665,
+   "cuota_minima": 1.56,
+   "ventaja": 0.091,
+   "kelly": 0.143,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.2,
+     "corners": 5.7,
      "corners_contra": 3.6,
-     "n": 5
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.6,
+     "corners_contra": 7.6,
+     "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Número total de tiros por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Más de 13.5",
-   "cuota": 1.7,
-   "esperado": 15.8,
-   "prob": 0.642,
-   "cuota_minima": 1.62,
-   "ventaja": 0.092,
-   "kelly": 0.132,
-   "clave": "tiros",
+   "inicio": "2026-12-10 07:30",
+   "liga": "Arabia Saudita",
+   "partido": "Abha - Al Riyadh",
+   "mercado": "Total de Tiros de Esquina a favor de Abha",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.81,
+   "esperado": 5.61,
+   "prob": 0.603,
+   "cuota_minima": 1.73,
+   "ventaja": 0.091,
+   "kelly": 0.112,
+   "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 19.6,
-     "tiros_contra": 10.6,
+     "corners": 4.57,
+     "corners_contra": 4.86,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.33,
+     "corners_contra": 6.67,
+     "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Real Betis - Como",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 29.5",
+   "cuota": 1.66,
+   "esperado": 27.27,
+   "prob": 0.657,
+   "cuota_minima": 1.58,
+   "ventaja": 0.09,
+   "kelly": 0.136,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.8,
+     "tiros_contra": 11.2,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 19.6,
-     "tiros_contra": 13.0,
+     "tiros": 14.6,
+     "tiros_contra": 11.6,
      "n": 5
     }
    }
@@ -1412,13 +1574,13 @@
    "liga": "Champions League",
    "partido": "VfB Stuttgart - Lille",
    "mercado": "Total de tiros a puerta por parte de VfB Stuttgart (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.27,
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.43,
    "esperado": 4.91,
-   "prob": 0.857,
-   "cuota_minima": 1.21,
+   "prob": 0.761,
+   "cuota_minima": 1.37,
    "ventaja": 0.089,
-   "kelly": 0.329,
+   "kelly": 0.206,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
@@ -1435,109 +1597,55 @@
    }
   },
   {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de tiros a puerta por parte de Derby County (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.53,
-   "esperado": 3.54,
-   "prob": 0.711,
-   "cuota_minima": 1.46,
-   "ventaja": 0.088,
-   "kelly": 0.166,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.6,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.1,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de tarjetas - Como",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.58,
-   "esperado": 1.96,
-   "prob": 0.688,
-   "cuota_minima": 1.51,
-   "ventaja": 0.087,
-   "kelly": 0.149,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de Tiros de Esquina a favor de Derby County",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.62,
-   "esperado": 6.16,
-   "prob": 0.671,
-   "cuota_minima": 1.55,
-   "ventaja": 0.087,
-   "kelly": 0.14,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 5.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.7,
-     "corners_contra": 6.2,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
    "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.75,
-   "esperado": 6.57,
-   "prob": 0.621,
-   "cuota_minima": 1.68,
-   "ventaja": 0.086,
-   "kelly": 0.115,
-   "clave": "atajadas",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.78,
+   "esperado": 9.67,
+   "prob": 0.61,
+   "cuota_minima": 1.7,
+   "ventaja": 0.087,
+   "kelly": 0.111,
+   "clave": "tiros_puerta",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "atajadas": 5.8,
-     "atajadas_contra": 2.2,
+     "tiros_puerta": 2.4,
+     "tiros_puerta_contra": 9.6,
      "n": 5
     },
     "visita_fuera": {
-     "atajadas": 2.4,
-     "atajadas_contra": 2.2,
+     "tiros_puerta": 3.2,
+     "tiros_puerta_contra": 3.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 29.5",
+   "cuota": 1.44,
+   "esperado": 25.58,
+   "prob": 0.753,
+   "cuota_minima": 1.38,
+   "ventaja": 0.084,
+   "kelly": 0.192,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.4,
+     "tiros_contra": 13.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 9.8,
+     "tiros_contra": 12.4,
      "n": 5
     }
    }
@@ -1570,287 +1678,17 @@
    }
   },
   {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de tiros a puerta por parte de Slovan Bratislava (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.45,
-   "esperado": 3.01,
-   "prob": 0.442,
-   "cuota_minima": 2.35,
-   "ventaja": 0.083,
-   "kelly": 0.057,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 2.4,
-     "tiros_puerta_contra": 9.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.2,
-     "tiros_puerta_contra": 3.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de tarjetas - Atlético Madrid",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.4,
-   "esperado": 1.64,
-   "prob": 0.772,
-   "cuota_minima": 1.35,
-   "ventaja": 0.081,
-   "kelly": 0.201,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 0.8,
-     "tarjetas_contra": 1.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.57,
-   "esperado": 3.69,
-   "prob": 0.688,
-   "cuota_minima": 1.51,
-   "ventaja": 0.081,
-   "kelly": 0.142,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de tarjetas - Real Betis",
-   "seleccion": "Más de 2.5",
-   "cuota": 2.3,
-   "esperado": 2.55,
-   "prob": 0.47,
-   "cuota_minima": 2.21,
-   "ventaja": 0.08,
-   "kelly": 0.061,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de Tiros de Esquina a favor de PSV Eindhoven",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.47,
-   "esperado": 5.54,
-   "prob": 0.733,
-   "cuota_minima": 1.42,
-   "ventaja": 0.078,
-   "kelly": 0.166,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 4.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 8.5",
-   "cuota": 1.52,
-   "esperado": 10.6,
-   "prob": 0.708,
-   "cuota_minima": 1.47,
-   "ventaja": 0.076,
-   "kelly": 0.145,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 5.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 7.0,
-     "corners_contra": 4.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 23.5",
-   "cuota": 1.41,
-   "esperado": 28.12,
-   "prob": 0.763,
-   "cuota_minima": 1.36,
-   "ventaja": 0.075,
-   "kelly": 0.184,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 8.8,
-     "tiros_contra": 24.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 10.8,
-     "tiros_contra": 12.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Preston North End - Portsmouth",
-   "mercado": "Total de tarjetas - Portsmouth",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.23,
-   "esperado": 1.74,
-   "prob": 0.482,
-   "cuota_minima": 2.16,
-   "ventaja": 0.074,
-   "kelly": 0.061,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.5,
-     "tarjetas_contra": 1.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Lens - Bodø/Glimt",
-   "mercado": "Total de tarjetas - Bodø/Glimt",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.28,
-   "esperado": 1.38,
-   "prob": 0.838,
-   "cuota_minima": 1.24,
-   "ventaja": 0.073,
-   "kelly": 0.261,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 0.6,
-     "tarjetas_contra": 1.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Lens - Bodø/Glimt",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.18,
-   "esperado": 3.07,
-   "prob": 0.908,
-   "cuota_minima": 1.14,
-   "ventaja": 0.072,
-   "kelly": 0.4,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 0.6,
-     "tarjetas_contra": 1.4,
-     "n": 5
-    }
-   }
-  },
-  {
    "inicio": "2026-12-09 14:45",
    "liga": "Championship",
    "partido": "Preston North End - Portsmouth",
    "mercado": "Total de Tiros de Esquina a favor de Portsmouth",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.43,
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.7,
    "esperado": 4.87,
-   "prob": 0.75,
-   "cuota_minima": 1.39,
-   "ventaja": 0.072,
-   "kelly": 0.168,
+   "prob": 0.637,
+   "cuota_minima": 1.63,
+   "ventaja": 0.083,
+   "kelly": 0.119,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -1869,26 +1707,323 @@
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Lens - Bodø/Glimt",
-   "mercado": "Número total de tiros por parte de Lens (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 16.5",
-   "cuota": 1.53,
-   "esperado": 14.19,
-   "prob": 0.7,
-   "cuota_minima": 1.48,
-   "ventaja": 0.072,
-   "kelly": 0.135,
-   "clave": "tiros",
-   "lado": "l",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de tarjetas - Real Madrid",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.16,
+   "esperado": 1.51,
+   "prob": 0.933,
+   "cuota_minima": 1.11,
+   "ventaja": 0.082,
+   "kelly": 0.514,
+   "clave": "tarjetas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 17.6,
-     "tiros_contra": 14.8,
+     "tarjetas": 1.4,
+     "tarjetas_contra": 0.8,
      "n": 5
     },
     "visita_fuera": {
-     "tiros": 8.4,
-     "tiros_contra": 13.0,
+     "tarjetas": 1.4,
+     "tarjetas_contra": 2.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "PSV Eindhoven - Atlético Madrid",
+   "mercado": "Total de Tiros de Esquina a favor de Atlético Madrid",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.19,
+   "esperado": 4.01,
+   "prob": 0.905,
+   "cuota_minima": 1.15,
+   "ventaja": 0.078,
+   "kelly": 0.408,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.6,
+     "corners_contra": 4.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 4.2,
+     "corners_contra": 5.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de tiros a puerta por parte de Slovan Bratislava (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.43,
+   "esperado": 3.0,
+   "prob": 0.443,
+   "cuota_minima": 2.35,
+   "ventaja": 0.077,
+   "kelly": 0.054,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 2.4,
+     "tiros_puerta_contra": 9.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.2,
+     "tiros_puerta_contra": 3.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "LASK - Fenerbahçe",
+   "mercado": "Total de tarjetas - LASK",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.15,
+   "esperado": 1.49,
+   "prob": 0.935,
+   "cuota_minima": 1.11,
+   "ventaja": 0.076,
+   "kelly": 0.505,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.2,
+     "tarjetas_contra": 1.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Lens - Bodø/Glimt",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.19,
+   "esperado": 3.12,
+   "prob": 0.903,
+   "cuota_minima": 1.15,
+   "ventaja": 0.075,
+   "kelly": 0.394,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.2,
+     "tarjetas_contra": 1.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 0.6,
+     "tarjetas_contra": 1.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.15,
+   "esperado": 3.52,
+   "prob": 0.933,
+   "cuota_minima": 1.11,
+   "ventaja": 0.073,
+   "kelly": 0.486,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 0.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.4,
+     "tarjetas_contra": 2.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-10 07:30",
+   "liga": "Arabia Saudita",
+   "partido": "Abha - Al Riyadh",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.66,
+   "esperado": 9.99,
+   "prob": 0.646,
+   "cuota_minima": 1.61,
+   "ventaja": 0.072,
+   "kelly": 0.109,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.57,
+     "corners_contra": 4.86,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 4.33,
+     "corners_contra": 6.67,
+     "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 24.5",
+   "cuota": 1.52,
+   "esperado": 28.07,
+   "prob": 0.705,
+   "cuota_minima": 1.48,
+   "ventaja": 0.071,
+   "kelly": 0.136,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 8.8,
+     "tiros_contra": 24.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros": 10.8,
+     "tiros_contra": 12.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "PSV Eindhoven - Atlético Madrid",
+   "mercado": "Total de tarjetas - Atlético Madrid",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.4,
+   "esperado": 1.68,
+   "prob": 0.763,
+   "cuota_minima": 1.36,
+   "ventaja": 0.069,
+   "kelly": 0.172,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Lens - Bodø/Glimt",
+   "mercado": "Total de tarjetas - Lens",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.41,
+   "esperado": 1.7,
+   "prob": 0.757,
+   "cuota_minima": 1.37,
+   "ventaja": 0.068,
+   "kelly": 0.165,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.2,
+     "tarjetas_contra": 1.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 0.6,
+     "tarjetas_contra": 1.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Borussia Dortmund - Inter",
+   "mercado": "Total de tarjetas - Borussia Dortmund",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.35,
+   "esperado": 1.57,
+   "prob": 0.79,
+   "cuota_minima": 1.32,
+   "ventaja": 0.067,
+   "kelly": 0.191,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.4,
+     "tarjetas_contra": 2.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.4,
+     "tarjetas_contra": 1.8,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "PSV Eindhoven - Atlético Madrid",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.12,
+   "esperado": 3.26,
+   "prob": 0.952,
+   "cuota_minima": 1.09,
+   "ventaja": 0.066,
+   "kelly": 0.549,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.6,
      "n": 5
     }
    }
@@ -1900,11 +2035,11 @@
    "mercado": "Total de tarjetas - Fenerbahçe",
    "seleccion": "Menos de 3.5",
    "cuota": 1.19,
-   "esperado": 1.74,
-   "prob": 0.9,
+   "esperado": 1.77,
+   "prob": 0.896,
    "cuota_minima": 1.16,
-   "ventaja": 0.071,
-   "kelly": 0.374,
+   "ventaja": 0.066,
+   "kelly": 0.346,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -1924,14 +2059,95 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "VfB Stuttgart - Lille",
+   "mercado": "Total de Tiros de Esquina a favor de VfB Stuttgart",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.34,
+   "esperado": 5.27,
+   "prob": 0.796,
+   "cuota_minima": 1.31,
+   "ventaja": 0.066,
+   "kelly": 0.195,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 5.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 3.0,
+     "corners_contra": 4.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de Tiros de Esquina a favor de Derby County",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.34,
+   "esperado": 6.16,
+   "prob": 0.795,
+   "cuota_minima": 1.31,
+   "ventaja": 0.066,
+   "kelly": 0.193,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.9,
+     "corners_contra": 5.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 6.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de tarjetas - Slovan Bratislava",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.5,
+   "esperado": 1.87,
+   "prob": 0.711,
+   "cuota_minima": 1.46,
+   "ventaja": 0.066,
+   "kelly": 0.133,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 0.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.4,
+     "tarjetas_contra": 2.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 5.5",
    "cuota": 1.23,
-   "esperado": 3.4,
-   "prob": 0.87,
-   "cuota_minima": 1.19,
-   "ventaja": 0.071,
-   "kelly": 0.307,
+   "esperado": 3.44,
+   "prob": 0.866,
+   "cuota_minima": 1.2,
+   "ventaja": 0.065,
+   "kelly": 0.282,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -1948,163 +2164,28 @@
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de tarjetas - Borussia Dortmund",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.35,
-   "esperado": 1.56,
-   "prob": 0.793,
-   "cuota_minima": 1.31,
-   "ventaja": 0.07,
-   "kelly": 0.201,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 2.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 1.8,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "LASK - Fenerbahçe",
-   "mercado": "Número total de tiros por parte de Fenerbahçe (Resuelta usando Opta Data)",
-   "seleccion": "Más de 14.5",
-   "cuota": 1.76,
-   "esperado": 16.52,
-   "prob": 0.608,
-   "cuota_minima": 1.71,
-   "ventaja": 0.07,
-   "kelly": 0.092,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.6,
-     "tiros_contra": 15.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 14.2,
-     "tiros_contra": 14.6,
-     "n": 5
-    }
-   }
-  },
-  {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de Tiros de Esquina a favor de Slovan Bratislava",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.11,
-   "esperado": 2.37,
-   "prob": 0.963,
-   "cuota_minima": 1.08,
-   "ventaja": 0.069,
-   "kelly": 0.627,
+   "partido": "Real Betis - Como",
+   "mercado": "Total de Tiros de Esquina a favor de Real Betis",
+   "seleccion": "Menos de 3.5",
+   "cuota": 2.33,
+   "esperado": 4.13,
+   "prob": 0.457,
+   "cuota_minima": 2.27,
+   "ventaja": 0.065,
+   "kelly": 0.049,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 1.4,
-     "corners_contra": 7.0,
+     "corners": 4.6,
+     "corners_contra": 2.6,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 4.4,
-     "corners_contra": 3.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.12,
-   "esperado": 3.22,
-   "prob": 0.954,
-   "cuota_minima": 1.09,
-   "ventaja": 0.069,
-   "kelly": 0.574,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 0.8,
-     "tarjetas_contra": 1.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "LASK - Fenerbahçe",
-   "mercado": "Total de tarjetas - LASK",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.14,
-   "esperado": 1.48,
-   "prob": 0.937,
-   "cuota_minima": 1.11,
-   "ventaja": 0.068,
-   "kelly": 0.487,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Liverpool - FC Porto",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.15,
-   "esperado": 2.87,
-   "prob": 0.929,
-   "cuota_minima": 1.12,
-   "ventaja": 0.068,
-   "kelly": 0.454,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 0.4,
-     "tarjetas_contra": 1.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 3.2,
+     "corners": 2.0,
+     "corners_contra": 4.0,
      "n": 5
     }
    }
@@ -2114,13 +2195,13 @@
    "liga": "Champions League",
    "partido": "PSV Eindhoven - Atlético Madrid",
    "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.66,
-   "esperado": 9.47,
-   "prob": 0.644,
-   "cuota_minima": 1.62,
-   "ventaja": 0.068,
-   "kelly": 0.103,
+   "seleccion": "Menos de 8.5",
+   "cuota": 2.63,
+   "esperado": 9.53,
+   "prob": 0.405,
+   "cuota_minima": 2.57,
+   "ventaja": 0.065,
+   "kelly": 0.04,
    "clave": "corners",
    "lado": "t",
    "datos": {
@@ -2137,136 +2218,82 @@
    }
   },
   {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.11,
-   "esperado": 3.1,
-   "prob": 0.961,
-   "cuota_minima": 1.08,
-   "ventaja": 0.067,
-   "kelly": 0.608,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 0.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 2.0,
-     "n": 5
-    }
-   }
-  },
-  {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.14,
-   "esperado": 3.49,
-   "prob": 0.936,
-   "cuota_minima": 1.11,
-   "ventaja": 0.067,
-   "kelly": 0.477,
+   "partido": "Real Betis - Como",
+   "mercado": "Total de tarjetas - Como",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.56,
+   "esperado": 1.98,
+   "prob": 0.682,
+   "cuota_minima": 1.53,
+   "ventaja": 0.064,
+   "kelly": 0.114,
    "clave": "tarjetas",
-   "lado": "t",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 0.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.4,
+     "tarjetas": 2.6,
      "tarjetas_contra": 2.4,
      "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Liverpool - FC Porto",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.15,
+   "esperado": 2.92,
+   "prob": 0.924,
+   "cuota_minima": 1.13,
+   "ventaja": 0.063,
+   "kelly": 0.417,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.4,
+     "tarjetas_contra": 1.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 3.2,
+     "n": 5
     }
    }
   },
   {
    "inicio": "2026-12-09 12:45",
    "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de tarjetas - Slovan Bratislava",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.5,
-   "esperado": 1.87,
-   "prob": 0.712,
-   "cuota_minima": 1.46,
-   "ventaja": 0.067,
-   "kelly": 0.135,
+   "partido": "Real Betis - Como",
+   "mercado": "Total de tarjetas - Real Betis",
+   "seleccion": "Más de 2.5",
+   "cuota": 2.28,
+   "esperado": 2.54,
+   "prob": 0.466,
+   "cuota_minima": 2.23,
+   "ventaja": 0.062,
+   "kelly": 0.049,
    "clave": "tarjetas",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 0.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.4,
+     "tarjetas": 2.6,
      "tarjetas_contra": 2.4,
      "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.23,
-   "esperado": 5.65,
-   "prob": 0.478,
-   "cuota_minima": 2.17,
-   "ventaja": 0.067,
-   "kelly": 0.054,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.2,
-     "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 7.0,
-     "tiros_puerta_contra": 4.8,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Slovan Bratislava - Shakhtar Donetsk",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.42,
-   "esperado": 9.68,
-   "prob": 0.75,
-   "cuota_minima": 1.39,
-   "ventaja": 0.065,
-   "kelly": 0.154,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 2.4,
-     "tiros_puerta_contra": 9.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.2,
-     "tiros_puerta_contra": 3.6,
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.6,
      "n": 5
     }
    }
@@ -2276,13 +2303,13 @@
    "liga": "Champions League",
    "partido": "Borussia Dortmund - Inter",
    "mercado": "Paradas del Portero - Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.52,
-   "esperado": 3.77,
-   "prob": 0.7,
-   "cuota_minima": 1.49,
-   "ventaja": 0.065,
-   "kelly": 0.124,
+   "seleccion": "Más de 3.5",
+   "cuota": 2.1,
+   "esperado": 3.76,
+   "prob": 0.505,
+   "cuota_minima": 2.06,
+   "ventaja": 0.06,
+   "kelly": 0.055,
    "clave": "atajadas",
    "lado": "v",
    "datos": {
@@ -2299,17 +2326,71 @@
    }
   },
   {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "VfB Stuttgart - Lille",
+   "mercado": "Total de tarjetas - Lille",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.45,
+   "esperado": 1.8,
+   "prob": 0.73,
+   "cuota_minima": 1.42,
+   "ventaja": 0.059,
+   "kelly": 0.131,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.0,
+     "tarjetas_contra": 2.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.4,
+     "tarjetas_contra": 1.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "PSV Eindhoven - Atlético Madrid",
+   "mercado": "Total de Tiros de Esquina a favor de PSV Eindhoven",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.45,
+   "esperado": 5.51,
+   "prob": 0.73,
+   "cuota_minima": 1.42,
+   "ventaja": 0.059,
+   "kelly": 0.131,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.6,
+     "corners_contra": 4.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 4.2,
+     "corners_contra": 5.2,
+     "n": 5
+    }
+   }
+  },
+  {
    "inicio": "2026-12-09 14:45",
    "liga": "Championship",
    "partido": "Lincoln City - Stoke City",
    "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.73,
+   "seleccion": "Más de 8.5",
+   "cuota": 2.25,
    "esperado": 8.5,
-   "prob": 0.615,
-   "cuota_minima": 1.69,
-   "ventaja": 0.063,
-   "kelly": 0.087,
+   "prob": 0.471,
+   "cuota_minima": 2.21,
+   "ventaja": 0.059,
+   "kelly": 0.047,
    "clave": "tiros_puerta",
    "lado": "t",
    "datos": {
@@ -2329,25 +2410,25 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "Lens - Bodø/Glimt",
-   "mercado": "Total de tarjetas - Lens",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.4,
-   "esperado": 1.69,
-   "prob": 0.759,
-   "cuota_minima": 1.37,
-   "ventaja": 0.062,
-   "kelly": 0.156,
-   "clave": "tarjetas",
+   "mercado": "Número total de tiros por parte de Lens (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 15.5",
+   "cuota": 1.66,
+   "esperado": 14.13,
+   "prob": 0.637,
+   "cuota_minima": 1.63,
+   "ventaja": 0.058,
+   "kelly": 0.087,
+   "clave": "tiros",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.0,
+     "tiros": 17.6,
+     "tiros_contra": 14.8,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 0.6,
-     "tarjetas_contra": 1.4,
+     "tiros": 8.4,
+     "tiros_contra": 13.0,
      "n": 5
     }
    }
@@ -2355,135 +2436,27 @@
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de tarjetas - Real Madrid",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.08,
-   "esperado": 1.47,
-   "prob": 0.983,
-   "cuota_minima": 1.06,
-   "ventaja": 0.061,
-   "kelly": 0.766,
-   "clave": "tarjetas",
+   "partido": "LASK - Fenerbahçe",
+   "mercado": "Número total de tiros por parte de Fenerbahçe (Resuelta usando Opta Data)",
+   "seleccion": "Más de 14.5",
+   "cuota": 1.8,
+   "esperado": 16.22,
+   "prob": 0.587,
+   "cuota_minima": 1.77,
+   "ventaja": 0.057,
+   "kelly": 0.071,
+   "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 0.8,
+     "tiros": 13.6,
+     "tiros_contra": 15.2,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 2.0,
+     "tiros": 14.2,
+     "tiros_contra": 14.6,
      "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.53,
-   "esperado": 9.03,
-   "prob": 0.693,
-   "cuota_minima": 1.5,
-   "ventaja": 0.061,
-   "kelly": 0.114,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.2,
-     "corners_contra": 3.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Paradas del Portero - Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.6,
-   "esperado": 3.68,
-   "prob": 0.663,
-   "cuota_minima": 1.57,
-   "ventaja": 0.061,
-   "kelly": 0.102,
-   "clave": "atajadas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.6,
-     "atajadas_contra": 4.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "atajadas": 3.8,
-     "atajadas_contra": 5.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.28,
-   "esperado": 5.51,
-   "prob": 0.465,
-   "cuota_minima": 2.23,
-   "ventaja": 0.061,
-   "kelly": 0.048,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.0,
-     "tiros_puerta_contra": 3.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.8,
-     "tiros_puerta_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Preston North End - Portsmouth",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.57,
-   "esperado": 7.4,
-   "prob": 0.675,
-   "cuota_minima": 1.54,
-   "ventaja": 0.06,
-   "kelly": 0.105,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 2.9,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.6,
-     "tiros_puerta_contra": 3.1,
-     "n": 10
     }
    }
   },
@@ -2515,109 +2488,82 @@
    }
   },
   {
-   "inicio": "2026-12-09 12:30",
-   "liga": "Sudáfrica",
-   "partido": "Amazulu FC - Milford FC",
-   "mercado": "Total de Tiros de Esquina a favor de Milford FC",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.73,
-   "esperado": 4.58,
-   "prob": 0.611,
-   "cuota_minima": 1.7,
+   "inicio": "2026-12-09 15:00",
+   "liga": "Champions League",
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.54,
+   "esperado": 9.09,
+   "prob": 0.686,
+   "cuota_minima": 1.52,
    "ventaja": 0.056,
-   "kelly": 0.077,
+   "kelly": 0.104,
    "clave": "corners",
-   "lado": "v",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 3.25,
-     "corners_contra": 5.25,
-     "n": 4
+     "corners": 5.6,
+     "corners_contra": 2.4,
+     "n": 5
     },
     "visita_fuera": {
-     "corners": 3.8,
-     "corners_contra": 2.6,
+     "corners": 6.2,
+     "corners_contra": 3.6,
      "n": 5
     }
    }
   },
   {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de Tiros de Esquina a favor de Real Betis",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.73,
-   "esperado": 4.14,
-   "prob": 0.61,
-   "cuota_minima": 1.7,
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Preston North End - Portsmouth",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.94,
+   "esperado": 7.4,
+   "prob": 0.544,
+   "cuota_minima": 1.91,
    "ventaja": 0.056,
-   "kelly": 0.077,
-   "clave": "corners",
-   "lado": "l",
+   "kelly": 0.059,
+   "clave": "tiros_puerta",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 4.6,
-     "corners_contra": 2.6,
-     "n": 5
+     "tiros_puerta": 2.9,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
     },
     "visita_fuera": {
-     "corners": 2.0,
-     "corners_contra": 4.0,
-     "n": 5
+     "tiros_puerta": 2.6,
+     "tiros_puerta_contra": 3.1,
+     "n": 10
     }
    }
   },
   {
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
-   "partido": "Liverpool - FC Porto",
-   "mercado": "Total de Tiros de Esquina a favor de Liverpool",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.19,
-   "esperado": 7.43,
-   "prob": 0.887,
-   "cuota_minima": 1.17,
-   "ventaja": 0.055,
-   "kelly": 0.29,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 8.4,
-     "corners_contra": 4.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 3.0,
-     "corners_contra": 5.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de tarjetas - PSV Eindhoven",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.14,
-   "esperado": 1.57,
-   "prob": 0.925,
-   "cuota_minima": 1.12,
+   "partido": "Arsenal - Real Madrid",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.17,
+   "esperado": 3.15,
+   "prob": 0.9,
+   "cuota_minima": 1.15,
    "ventaja": 0.054,
-   "kelly": 0.389,
+   "kelly": 0.315,
    "clave": "tarjetas",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.6,
+     "tarjetas": 1.4,
+     "tarjetas_contra": 0.8,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 0.8,
-     "tarjetas_contra": 1.6,
+     "tarjetas": 1.4,
+     "tarjetas_contra": 2.0,
      "n": 5
     }
    }
@@ -2653,160 +2599,25 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "PSV Eindhoven - Atlético Madrid",
-   "mercado": "Total de tiros a puerta por parte de PSV Eindhoven (Resuelta usando Opta Data)",
+   "mercado": "Total de tarjetas - PSV Eindhoven",
    "seleccion": "Menos de 3.5",
-   "cuota": 2.18,
-   "esperado": 3.83,
-   "prob": 0.484,
-   "cuota_minima": 2.15,
-   "ventaja": 0.054,
-   "kelly": 0.046,
-   "clave": "tiros_puerta",
+   "cuota": 1.14,
+   "esperado": 1.58,
+   "prob": 0.924,
+   "cuota_minima": 1.13,
+   "ventaja": 0.053,
+   "kelly": 0.378,
+   "clave": "tarjetas",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.0,
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.6,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 4.8,
-     "tiros_puerta_contra": 4.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Arsenal - Real Madrid",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 2.5,
-   "esperado": 7.15,
-   "prob": 0.422,
-   "cuota_minima": 2.47,
-   "ventaja": 0.054,
-   "kelly": 0.036,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.6,
-     "atajadas_contra": 4.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "atajadas": 3.8,
-     "atajadas_contra": 5.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de Tiros de Esquina a favor de Como",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.07,
-   "esperado": 2.32,
-   "prob": 0.983,
-   "cuota_minima": 1.06,
-   "ventaja": 0.052,
-   "kelly": 0.737,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.6,
-     "corners_contra": 2.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 2.0,
-     "corners_contra": 4.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 12:45",
-   "liga": "Champions League",
-   "partido": "Real Betis - Como",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 29.5",
-   "cuota": 1.6,
-   "esperado": 27.26,
-   "prob": 0.657,
-   "cuota_minima": 1.58,
-   "ventaja": 0.052,
-   "kelly": 0.086,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 17.8,
-     "tiros_contra": 11.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 14.6,
-     "tiros_contra": 11.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 14:45",
-   "liga": "Championship",
-   "partido": "Derby County - Bristol City",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.6,
-   "esperado": 8.84,
-   "prob": 0.657,
-   "cuota_minima": 1.58,
-   "ventaja": 0.052,
-   "kelly": 0.086,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.6,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.1,
-     "tiros_puerta_contra": 3.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-09 15:00",
-   "liga": "Champions League",
-   "partido": "Borussia Dortmund - Inter",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.67,
-   "esperado": 10.73,
-   "prob": 0.63,
-   "cuota_minima": 1.65,
-   "ventaja": 0.052,
-   "kelly": 0.078,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 7.0,
-     "tiros_puerta_contra": 4.8,
+     "tarjetas": 0.8,
+     "tarjetas_contra": 1.6,
      "n": 5
     }
    }
@@ -2815,25 +2626,133 @@
    "inicio": "2026-12-09 15:00",
    "liga": "Champions League",
    "partido": "Lens - Bodø/Glimt",
-   "mercado": "Total de Tiros de Esquina a favor de Lens",
-   "seleccion": "Menos de 4.5",
-   "cuota": 2.23,
-   "esperado": 5.07,
-   "prob": 0.471,
-   "cuota_minima": 2.21,
-   "ventaja": 0.05,
-   "kelly": 0.041,
-   "clave": "corners",
-   "lado": "l",
+   "mercado": "Total de tarjetas - Bodø/Glimt",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.27,
+   "esperado": 1.42,
+   "prob": 0.828,
+   "cuota_minima": 1.26,
+   "ventaja": 0.052,
+   "kelly": 0.193,
+   "clave": "tarjetas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 5.0,
+     "tarjetas": 2.2,
+     "tarjetas_contra": 1.0,
      "n": 5
     },
     "visita_fuera": {
+     "tarjetas": 0.6,
+     "tarjetas_contra": 1.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 14:45",
+   "liga": "Championship",
+   "partido": "Derby County - Bristol City",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 11.5",
+   "cuota": 2.7,
+   "esperado": 10.72,
+   "prob": 0.39,
+   "cuota_minima": 2.67,
+   "ventaja": 0.052,
+   "kelly": 0.031,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.9,
+     "corners_contra": 5.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 6.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Total de tarjetas - Shakhtar Donetsk",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.15,
+   "esperado": 1.65,
+   "prob": 0.914,
+   "cuota_minima": 1.14,
+   "ventaja": 0.051,
+   "kelly": 0.343,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 0.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.4,
+     "tarjetas_contra": 2.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:30",
+   "liga": "Sudáfrica",
+   "partido": "Amazulu FC - Milford FC",
+   "mercado": "Total de Tiros de Esquina a favor de Milford FC",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.73,
+   "esperado": 4.56,
+   "prob": 0.608,
+   "cuota_minima": 1.71,
+   "ventaja": 0.051,
+   "kelly": 0.07,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 3.25,
+     "corners_contra": 5.25,
+     "n": 4
+    },
+    "visita_fuera": {
      "corners": 3.8,
-     "corners_contra": 4.4,
+     "corners_contra": 2.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-09 12:45",
+   "liga": "Champions League",
+   "partido": "Slovan Bratislava - Shakhtar Donetsk",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.38,
+   "esperado": 6.6,
+   "prob": 0.761,
+   "cuota_minima": 1.37,
+   "ventaja": 0.05,
+   "kelly": 0.132,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 5.8,
+     "atajadas_contra": 2.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "atajadas": 2.4,
+     "atajadas_contra": 2.2,
      "n": 5
     }
    }
