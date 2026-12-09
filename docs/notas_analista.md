@@ -211,3 +211,12 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - Pendiente de liquidar el 9-dic: confianza Napoli 1X @1.26, Man United 1X @1.33, Villa–PSG u4.5 @1.28; escalón A Napoli 1X. Sombra: Viking u2.5 goles de Viking @1.38, Millwall +1.5 tarjetas @1.96 (árbitro Webb), Cardiff +4.5 córners @2.33.
 - hoy.json trajo Pinnacle solo de Champions (mar y mié) y la AFC; nada de Championship. Script de esta corrida: ajustar λ con Nelder-Mead a 1X2 + totales de Pinnacle y evaluar todos los mercados de goles/DC/DNB/BTTS del log "todo:ruta:champions_league/all|*". OJO: emparejar "Total Goals by X" con el local por el nombre de Kambi ("Nápoles" vs "Napoli", "Bayern Múnich" vs "Bayern Munich") falló: usar el orden del evento, no el nombre.
 - Previas web traen basura de otras temporadas (planetsport mostró un 0-1 "final" de un partido que no se jugó; kickoff mezcla rivales de años distintos). Solo usar datos con fecha visible.
+
+## 9-dic (corrida de la 1 a. m.)
+- Liquidado 8-dic: confianza 3/3 (Napoli 1X, Man United 1X, Villa–PSG u4.5). El usuario jugó Barcelona–City más de 2.5 @1.30 ✅: reto 5 en 42.9 mil (escalón 4). Sombra: Viking u2.5 ❌ (bien descartado), Millwall +1.5 tarjetas ✅ y Cardiff +4.5 córners ✅ (descartes de props que habrían ganado). Escalera sombra 26/33.
+- Picks 9-dic: confianza Slovan u1.5 @1.32, Lille marca @1.29, Dortmund u2.5 @1.25. Escalón A Betis u2.5 @1.25 (12:45) → B Dortmund u2.5 (menor confianza). Soñadora B de 6 (Atlético, Leverkusen, Milan, RS–Torreense BTTS no, Rennes, Hearts) @29.3. Valor: ninguno.
+- Pendiente liquidar el 10-dic: lo anterior + sombra (Bodø u2.5, Porto u1.5, Burnley +4.5 córners, Lincoln–Stoke u4.5 tarjetas; jueves: Lyon u1.5, Ararat–NEC u3.5, Marsella–Celta o2.5).
+- La ruta "todo:ruta:england/championship|*" FALLA (HTTP error). Para la Championship usar nombres: "todo:Preston,Lincoln City,Derby,Southampton".
+- Al revisor hay que darle las reglas de corte del día (confianza EV ≥ −5 %, escalera EV ≥ −3 %): si no, tumba los de confianza aplicando 1.04/p. Que solo juzgue datos, no el umbral.
+- Colombia grupo A: Medellín 2-0 Nacional (6-dic); Santa Fe–Medellín (9-dic 7:30 p. m.) define la final. Nacional casi eliminado.
+- Script de esta corrida (reutilizable): parse.py (log Kambi, columna de mercado de 55 caracteres + espacio; OJO "Menos" también empieza por "M": comparar con "Más"), modelo.py (λ por Nelder-Mead a 1X2 + o2.5 de Pinnacle → goles por equipo, DC, DNB, BTTS) y props.py (ESPN copa+liga, factores_tiros.json, binomial negativa, promedio con BetPlay sin margen).
