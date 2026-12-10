@@ -472,6 +472,56 @@
    "resultado": "",
    "ganancia": 0.0,
    "creada": "2026-12-07T00:56-05:00"
+  },
+  {
+   "id": "2026-12-10|Copas|AGF Aarhus|FC Twente Enschede|ERR|2",
+   "origen": "error_precio",
+   "fecha": "2026-12-10",
+   "inicio": "2026-12-10T15:00-05:00",
+   "liga": "Copas",
+   "local": "AGF Aarhus",
+   "visita": "FC Twente Enschede",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "cuota": 2.12,
+   "prob": 0.5,
+   "ev": 0.06,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-09T22:38-05:00"
+  },
+  {
+   "id": "2026-12-10|Copas|Riga FC|Atalanta BC|ERR|Menos de 1.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-10",
+   "inicio": "2026-12-10T12:45-05:00",
+   "liga": "Copas",
+   "local": "Riga FC",
+   "visita": "Atalanta BC",
+   "mercado": "Total de goles de Atalanta",
+   "seleccion": "Menos de 1.5",
+   "clave": [
+    "goles_v",
+    "OT_UNDER",
+    1.5
+   ],
+   "cuota": 2.63,
+   "prob": 0.399,
+   "ev": 0.05,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-09T22:38-05:00"
   }
  ],
  "resumen": {
@@ -480,7 +530,7 @@
   "roi": -0.2016,
   "cerradas": 21,
   "ganadas": 6,
-  "pendientes": 2,
+  "pendientes": 4,
   "por_origen": {
    "modelo": {
     "ganancia": -1.15,
@@ -494,9 +544,9 @@
     "roi": -1.0,
     "cerradas": 5,
     "ganadas": 0,
-    "pendientes": 2
+    "pendientes": 4
    }
   }
  },
- "actualizado": "2026-12-09T07:29-05:00"
+ "actualizado": "2026-12-09T22:38-05:00"
 }
