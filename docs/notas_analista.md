@@ -220,3 +220,13 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - Al revisor hay que darle las reglas de corte del día (confianza EV ≥ −5 %, escalera EV ≥ −3 %): si no, tumba los de confianza aplicando 1.04/p. Que solo juzgue datos, no el umbral.
 - Colombia grupo A: Medellín 2-0 Nacional (6-dic); Santa Fe–Medellín (9-dic 7:30 p. m.) define la final. Nacional casi eliminado.
 - Script de esta corrida (reutilizable): parse.py (log Kambi, columna de mercado de 55 caracteres + espacio; OJO "Menos" también empieza por "M": comparar con "Más"), modelo.py (λ por Nelder-Mead a 1X2 + o2.5 de Pinnacle → goles por equipo, DC, DNB, BTTS) y props.py (ESPN copa+liga, factores_tiros.json, binomial negativa, promedio con BetPlay sin margen).
+
+## 10-dic (corrida de la 1 a. m.)
+- Liquidado 9-dic: confianza 3/3 (Dortmund u2.5 ✅ 2-1). Sombra: Bodø u2.5 ✅, Lincoln–Stoke u4.5 tarjetas ✅ (4), Porto u1.5 ❌, Burnley +4.5 córners ❌. Escalera sombra 28/35; picks sombra 13/22.
+- Picks 10-dic: confianza Juventus gana @1.30 (76.6 %), Celje u1.5 @1.27, AGF marca @1.29. Escalera nueva (sin reto activo): A Juve → B Bournemouth gana @1.26. Combinada corta 4 patas @2.75 (Juve, Celje u1.5, Midtjylland, Bournemouth). Valor: ninguno.
+- Pendiente liquidar el 11-dic: todo lo anterior + sombra (OM–Celta o1.5; Midtjylland gana; AGF marca si no se usó; del 9-dic: Lyon u1.5, Ararat–NEC u3.5, Marsella–Celta o2.5).
+- La ruta "todo:ruta:conference_league/all|*" y "europa_conference_league/all" dan HTTP 410: para la Conference usar nombres ("todo:Kairat Almaty,Brann,Riga FC,...", 9 por llamada).
+- hoy.json trajo Pinnacle de TODA la EL/UECL + Cruz Azul–Chivas, y BetPlay embebido (betplay.mercados con en/tipo/op/linea/cuota) para 32 de 37: usar eso antes que parsear logs.
+- Revisor: OM a puerta cerrada y con 4 de 5 partidos de EL con 1 gol → "más de 1.5" de Pinnacle 76.5 % no se sostiene. Regla: en "más goles" mirar la lista partido a partido del equipo en ESA competición (no solo Pinnacle) cuando hay sanción/puerta cerrada o equipo en crisis ofensiva.
+- AGF juega de local europeo en Randers (Cepheus Park), no en Aarhus.
+- Scripts de esta corrida (en el scratchpad, no en el repo): parse.py, modelo.py (Nelder-Mead a 1X2 + totales .5 + btts de Pinnacle), props.py, build.py/armar.py/final.py.
