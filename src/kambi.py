@@ -31,8 +31,9 @@ def _evento(e):
 
 
 def _excluido(e):
-    texto = " ".join([e.get("name") or "", e.get("group") or ""] + [p.get("name") or "" for p in e.get("path", [])]).lower()
-    return any(x in texto for x in EXCLUIR_KAMBI)  # juveniles, femenino, reservas y e-sports: no son el partido de Pinnacle
+    # cada pieza por separado: unidas con espacio, "LaLiga" + "Fútbol" formaban "liga f" y se borraba LaLiga y la Bundesliga
+    piezas = [(x or "").lower() for x in [e.get("name"), e.get("group")] + [p.get("name") for p in e.get("path", [])]]
+    return any(x in pz for pz in piezas for x in EXCLUIR_KAMBI)  # juveniles, femenino, reservas y e-sports: no son el partido de Pinnacle
 
 
 def partidos_futbol():

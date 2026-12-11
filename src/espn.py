@@ -230,7 +230,8 @@ def faltantes_en_betplay(lista_betplay, fecha):
     from .oddspapi import parecido
     def uno(slug):
         j = _get(f"{BASE}/{slug}/scoreboard?dates={fecha}", intentos=1)
-        return [(LIGAS[slug], c["competitions"][0]["competitors"]) for c in j.get("events", [])]
+        return [(LIGAS[slug], c["competitions"][0]["competitors"]) for c in j.get("events", [])
+                if (c.get("status", {}).get("type", {}).get("state") == "pre")]  # solo los que aún no empiezan
     with ThreadPoolExecutor(6) as ex:
         res = [x for xs in ex.map(uno, list(LIGAS)) for x in xs]
     faltan = []
