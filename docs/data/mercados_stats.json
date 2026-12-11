@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-10T22:33-05:00",
- "revisados": 23,
+ "actualizado": "2026-12-11T00:56-05:00",
+ "revisados": 25,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -108,6 +108,33 @@
      "corners": 2.14,
      "corners_contra": 8.29,
      "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 00:00",
+   "liga": "Japón J1",
+   "partido": "Shimizu S-Pulse - Vissel Kobe",
+   "mercado": "Total de Tiros de Esquina a favor de Shimizu S-Pulse",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.58,
+   "esperado": 5.88,
+   "prob": 0.769,
+   "cuota_minima": 1.35,
+   "ventaja": 0.215,
+   "kelly": 0.37,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.22,
+     "corners_contra": 4.67,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 3.62,
+     "corners_contra": 6.0,
+     "n": 8
     }
    }
   },
@@ -247,17 +274,44 @@
    }
   },
   {
+   "inicio": "2026-12-12 00:00",
+   "liga": "Japón J1",
+   "partido": "Shimizu S-Pulse - Vissel Kobe",
+   "mercado": "Total de Tiros de Esquina a favor de Vissel Kobe",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.58,
+   "esperado": 4.01,
+   "prob": 0.754,
+   "cuota_minima": 1.38,
+   "ventaja": 0.192,
+   "kelly": 0.331,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.22,
+     "corners_contra": 4.67,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 3.62,
+     "corners_contra": 6.0,
+     "n": 8
+    }
+   }
+  },
+  {
    "inicio": "2026-12-11 14:00",
    "liga": "Eerste Divisie",
    "partido": "De Graafschap - FC Dordrecht",
    "mercado": "Total de Tiros de Esquina a favor de De Graafschap",
    "seleccion": "Menos de 7.5",
-   "cuota": 1.43,
+   "cuota": 1.41,
    "esperado": 4.89,
    "prob": 0.833,
    "cuota_minima": 1.25,
-   "ventaja": 0.191,
-   "kelly": 0.444,
+   "ventaja": 0.174,
+   "kelly": 0.425,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -301,33 +355,6 @@
    }
   },
   {
-   "inicio": "2026-12-11 14:00",
-   "liga": "Ligue 2",
-   "partido": "Nancy - Clermont",
-   "mercado": "Total de Tiros de Esquina a favor de Nancy",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.5,
-   "esperado": 4.62,
-   "prob": 0.779,
-   "cuota_minima": 1.34,
-   "ventaja": 0.168,
-   "kelly": 0.336,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 3.7,
-     "corners_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-11 09:50",
    "liga": "Arabia Saudita",
    "partido": "Al-Kholood - Al Hilal",
@@ -351,87 +378,6 @@
      "corners": 5.17,
      "corners_contra": 3.67,
      "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-11 14:45",
-   "liga": "Ligue 1",
-   "partido": "Auxerre - Toulouse",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.32,
-   "esperado": 3.39,
-   "prob": 0.872,
-   "cuota_minima": 1.19,
-   "ventaja": 0.151,
-   "kelly": 0.473,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 1.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-11 15:00",
-   "liga": "Championship",
-   "partido": "Bolton - Wrexham",
-   "mercado": "Total de tiros a puerta por parte de Wrexham (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 2.25,
-   "esperado": 3.74,
-   "prob": 0.511,
-   "cuota_minima": 2.04,
-   "ventaja": 0.15,
-   "kelly": 0.12,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 5.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.5,
-     "tiros_puerta_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-11 14:45",
-   "liga": "Ligue 1",
-   "partido": "Auxerre - Toulouse",
-   "mercado": "Total de tarjetas - Auxerre",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.46,
-   "esperado": 1.6,
-   "prob": 0.785,
-   "cuota_minima": 1.33,
-   "ventaja": 0.146,
-   "kelly": 0.316,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 1.3,
-     "n": 10
     }
    }
   },
@@ -490,28 +436,55 @@
    }
   },
   {
-   "inicio": "2026-12-11 15:00",
-   "liga": "Championship",
-   "partido": "Bolton - Wrexham",
-   "mercado": "Número total de tiros por parte de Wrexham (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.78,
-   "esperado": 11.34,
-   "prob": 0.634,
-   "cuota_minima": 1.64,
+   "inicio": "2026-12-11 14:00",
+   "liga": "Ligue 2",
+   "partido": "Nancy - Clermont",
+   "mercado": "Total de Tiros de Esquina a favor de Nancy",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.45,
+   "esperado": 4.62,
+   "prob": 0.779,
+   "cuota_minima": 1.34,
    "ventaja": 0.129,
-   "kelly": 0.165,
-   "clave": "tiros",
-   "lado": "v",
+   "kelly": 0.287,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 15.8,
-     "tiros_contra": 12.3,
+     "corners": 3.7,
+     "corners_contra": 3.6,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 11.3,
-     "tiros_contra": 12.2,
+     "corners": 4.2,
+     "corners_contra": 6.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 14:30",
+   "liga": "LaLiga 2",
+   "partido": "Almeria - Albacete Balompié",
+   "mercado": "Total de Tiros de Esquina a favor de Almeria",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.4,
+   "esperado": 4.44,
+   "prob": 0.799,
+   "cuota_minima": 1.3,
+   "ventaja": 0.119,
+   "kelly": 0.297,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.1,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 5.1,
      "n": 10
     }
    }
@@ -682,16 +655,16 @@
    "inicio": "2026-12-11 14:45",
    "liga": "Ligue 1",
    "partido": "Auxerre - Toulouse",
-   "mercado": "Total de tarjetas - Toulouse",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.5,
-   "esperado": 1.79,
-   "prob": 0.733,
-   "cuota_minima": 1.42,
-   "ventaja": 0.1,
-   "kelly": 0.199,
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.26,
+   "esperado": 3.39,
+   "prob": 0.872,
+   "cuota_minima": 1.19,
+   "ventaja": 0.099,
+   "kelly": 0.381,
    "clave": "tarjetas",
-   "lado": "v",
+   "lado": "t",
    "datos": {
     "local_casa": {
      "tarjetas": 1.7,
@@ -728,33 +701,6 @@
     "visita_fuera": {
      "corners": 2.7,
      "corners_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-11 14:30",
-   "liga": "LaLiga 2",
-   "partido": "Almeria - Albacete Balompié",
-   "mercado": "Total de Tiros de Esquina a favor de Almeria",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.25,
-   "esperado": 4.44,
-   "prob": 0.873,
-   "cuota_minima": 1.19,
-   "ventaja": 0.091,
-   "kelly": 0.364,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.1,
-     "corners_contra": 4.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.7,
-     "corners_contra": 5.1,
      "n": 10
     }
    }
@@ -837,6 +783,60 @@
      "corners": 3.57,
      "corners_contra": 3.86,
      "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Total de tiros a puerta por parte de Bolton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.2,
+   "esperado": 4.7,
+   "prob": 0.493,
+   "cuota_minima": 2.11,
+   "ventaja": 0.085,
+   "kelly": 0.071,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 14:45",
+   "liga": "Ligue 1",
+   "partido": "Auxerre - Toulouse",
+   "mercado": "Total de tarjetas - Auxerre",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.38,
+   "esperado": 1.6,
+   "prob": 0.785,
+   "cuota_minima": 1.33,
+   "ventaja": 0.083,
+   "kelly": 0.218,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 2.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.5,
+     "tarjetas_contra": 1.3,
+     "n": 10
     }
    }
   },
@@ -949,6 +949,33 @@
    }
   },
   {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Paradas del Portero - Wrexham (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.55,
+   "esperado": 3.34,
+   "prob": 0.421,
+   "cuota_minima": 2.47,
+   "ventaja": 0.074,
+   "kelly": 0.047,
+   "clave": "atajadas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.7,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 2.9,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-11 14:00",
    "liga": "Ligue 2",
    "partido": "Guingamp - Dijon",
@@ -972,6 +999,60 @@
      "corners": 3.43,
      "corners_contra": 5.43,
      "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Total de Tiros de Esquina a favor de Wrexham",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.9,
+   "esperado": 5.32,
+   "prob": 0.565,
+   "cuota_minima": 1.84,
+   "ventaja": 0.073,
+   "kelly": 0.081,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Total de tiros a puerta por parte de Wrexham (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 2.1,
+   "esperado": 3.74,
+   "prob": 0.511,
+   "cuota_minima": 2.04,
+   "ventaja": 0.073,
+   "kelly": 0.066,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
     }
    }
   },
@@ -1030,33 +1111,6 @@
    }
   },
   {
-   "inicio": "2026-12-11 15:00",
-   "liga": "Championship",
-   "partido": "Bolton - Wrexham",
-   "mercado": "Total de Tiros de Esquina a favor de Wrexham",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.5,
-   "esperado": 5.32,
-   "prob": 0.426,
-   "cuota_minima": 2.44,
-   "ventaja": 0.065,
-   "kelly": 0.043,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 5.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-11 14:45",
    "liga": "Serie A",
    "partido": "Udinese - Frosinone",
@@ -1111,33 +1165,6 @@
    }
   },
   {
-   "inicio": "2026-12-11 14:30",
-   "liga": "LaLiga 2",
-   "partido": "Almeria - Albacete Balompié",
-   "mercado": "Total de Tiros de Esquina a favor de Albacete Balompié",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.15,
-   "esperado": 4.83,
-   "prob": 0.494,
-   "cuota_minima": 2.11,
-   "ventaja": 0.062,
-   "kelly": 0.054,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.1,
-     "corners_contra": 4.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.7,
-     "corners_contra": 5.1,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-11 14:00",
    "liga": "Eerste Divisie",
    "partido": "Jong Ajax - MVV Maastricht",
@@ -1165,28 +1192,55 @@
    }
   },
   {
-   "inicio": "2026-12-11 14:30",
-   "liga": "LaLiga 2",
-   "partido": "Almeria - Albacete Balompié",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.63,
-   "esperado": 9.43,
-   "prob": 0.648,
-   "cuota_minima": 1.61,
-   "ventaja": 0.056,
-   "kelly": 0.089,
-   "clave": "corners",
-   "lado": "t",
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Número total de tiros por parte de Wrexham (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.67,
+   "esperado": 11.34,
+   "prob": 0.634,
+   "cuota_minima": 1.64,
+   "ventaja": 0.059,
+   "kelly": 0.088,
+   "clave": "tiros",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 4.1,
-     "corners_contra": 4.7,
+     "tiros": 15.8,
+     "tiros_contra": 12.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.7,
-     "corners_contra": 5.1,
+     "tiros": 11.3,
+     "tiros_contra": 12.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 14:45",
+   "liga": "Ligue 1",
+   "partido": "Auxerre - Toulouse",
+   "mercado": "Total de tarjetas - Toulouse",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.44,
+   "esperado": 1.79,
+   "prob": 0.733,
+   "cuota_minima": 1.42,
+   "ventaja": 0.056,
+   "kelly": 0.127,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 2.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.5,
+     "tarjetas_contra": 1.3,
      "n": 10
     }
    }
@@ -1215,6 +1269,33 @@
      "tiros_puerta": 4.57,
      "tiros_puerta_contra": 5.57,
      "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 14:30",
+   "liga": "LaLiga 2",
+   "partido": "Almeria - Albacete Balompié",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.96,
+   "esperado": 9.43,
+   "prob": 0.536,
+   "cuota_minima": 1.94,
+   "ventaja": 0.05,
+   "kelly": 0.053,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.1,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 5.1,
+     "n": 10
     }
    }
   }
