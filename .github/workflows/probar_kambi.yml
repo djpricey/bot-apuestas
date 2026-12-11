@@ -1,22 +1,33 @@
-name: Probar BetPlay (Kambi)
+name: Probar lista Kambi
 on: workflow_dispatch
-permissions:
-  contents: write
 jobs:
-  probar:
+  p:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python -m src.kambi
-      - name: Guardar resultado
-        run: |
-          git config user.name "bot-apuestas"
-          git config user.email "bot-apuestas@users.noreply.github.com"
-          git add docs/data/kambi_probe.json
-          git diff --cached --quiet || git commit -m "Prueba de cuotas de BetPlay (Kambi)"
-          git pull --rebase -X theirs
-          git push
+        with: {python-version: "3.12"}
+      - run: |
+          python - <<'PY'
+          from src import kambi
+          a = kambi._get("/listView/football/all/all/all/matches.json")
+          print("all/all/all:", len(a.get("events", [])), "terms/keys:", list(a.keys())[:8])
+          es = kambi._get("/listView/football/spain/all/all/matches.json")
+          print("spain:", len(es.get("events", [])), [e["event"]["name"] for e in es.get("events", [])][:12])
+          try:
+              g = kambi._get("/group.json")
+              def walk(n, d=0, out=[]):
+                  for c in n.get("groups", []) or []:
+                      out.append((d, c.get("termKey"), c.get("name"), c.get("eventCount")))
+                      walk(c, d+1, out)
+                  return out
+              root = g.get("group", g)
+              fut = [c for c in root.get("groups", []) if c.get("termKey") == "football"]
+              print("football groups:", len(fut))
+              if fut:
+                  paises = fut[0].get("groups", [])
+                  print("paises:", len(paises), sum(1 for p in paises if (p.get("eventCount") or 0) > 0))
+                  print([ (p.get("termKey"), p.get("eventCount")) for p in paises][:80])
+          except Exception as e:
+              print("group.json error", e)
+          PY
