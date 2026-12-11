@@ -15,6 +15,8 @@ jobs:
           evs = kambi.partidos_futbol()
           c = Counter(oddspapi.liga_de_betplay(e) for e in evs)
           print("total", len(evs), dict(c))
-          sin = Counter(" / ".join(e.get("ruta") or []) for e in evs if not oddspapi.liga_de_betplay(e))
-          print("sin liga (top 40):"); [print(" ", n, k) for k, n in sin.most_common(40)]
+          todas = Counter((" / ".join(e.get("ruta") or []), e.get("grupo"), oddspapi.liga_de_betplay(e)) for e in evs)
+          for (r, g, l), n in todas.most_common():
+              if any(x in r for x in ("España", "Bélgica", "Turquía", "Alemania", "Portugal", "Colombia", "México", "Brasil", "Argentina")):
+                  print("RUTA", n, r, "| grupo:", g, "->", l)
           PY
