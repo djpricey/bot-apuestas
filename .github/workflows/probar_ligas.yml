@@ -1,0 +1,20 @@
+name: Probar ligas BetPlay
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests pandas
+      - run: |
+          python - <<'PY'
+          from collections import Counter
+          from src import kambi, oddspapi
+          evs = kambi.partidos_futbol()
+          c = Counter(oddspapi.liga_de_betplay(e) for e in evs)
+          print("total", len(evs), dict(c))
+          sin = Counter(" / ".join(e.get("ruta") or []) for e in evs if not oddspapi.liga_de_betplay(e))
+          print("sin liga (top 40):"); [print(" ", n, k) for k, n in sin.most_common(40)]
+          PY

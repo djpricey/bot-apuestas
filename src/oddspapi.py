@@ -82,6 +82,41 @@ def _escribir(ruta, datos):
         json.dump(datos, fh, ensure_ascii=False, indent=1)
 
 
+# Para cuando no hay lista de partidos del bot (API-Football caída): reconocer la liga de un partido de BetPlay
+_REGLAS_BP = [
+    ("Copas", (("champions league",), ("europa league",), ("conference league",), ("libertadores",), ("sudamericana",))),
+    ("Liga BetPlay", (("colombia", "betplay"), ("colombia", "primera a"))),
+    ("Brasil", (("brasil", "serie a"), ("brasileir",))),
+    ("Argentina", (("argentina", "liga profesional"), ("argentina", "primera división"), ("argentina", "primera division"))),
+    ("México", (("liga mx",),)),
+    ("MLS", (("mls",),)),
+    ("Premier League", (("inglaterra", "premier league"), ("england", "premier league"))),
+    ("Championship", (("inglaterra", "championship"), ("england", "championship"))),
+    ("LaLiga", (("españa", "laliga"), ("españa", "la liga"), ("spain", "laliga"))),
+    ("Serie A", (("italia", "serie a"), ("italy", "serie a"))),
+    ("Bundesliga", (("alemania", "bundesliga"), ("germany", "bundesliga"))),
+    ("Ligue 1", (("ligue 1",),)),
+    ("Eredivisie", (("eredivisie",),)),
+    ("Portugal", (("portugal", "liga portugal"), ("portugal", "primeira"))),
+    ("Bélgica", (("bélgica",), ("belgica",), ("belgium",))),
+    ("Turquía", (("turquía",), ("turquia",), ("super lig",))),
+    ("Escocia", (("escocia", "premiership"), ("scotland", "premiership"))),
+]
+_NO_BP = ("2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women", "copa del rey",
+          "fa cup", "coppa", "dfb", "coupe", "taça", "reserv")
+
+
+def liga_de_betplay(ev):
+    """Liga interna (clave de TORNEOS) de un partido de la lista de BetPlay (kambi.partidos_futbol), o None."""
+    t = " ".join([ev.get("grupo") or ""] + list(ev.get("ruta") or [])).lower()
+    if any(x in t for x in _NO_BP):
+        return None
+    for liga, alternativas in _REGLAS_BP:
+        if any(all(w in t for w in alt) for alt in alternativas):
+            return liga
+    return None
+
+
 class Presupuesto:
     """Lleva la cuenta de consultas del mes y del día (en el repo, para que sobreviva entre corridas)."""
 
@@ -323,7 +358,7 @@ def emparejar(prox_filas, fixtures_op, umbral=0.72):
     return pares
 
 
-def cuotas_pinnacle(prox, ahora, dias=2):
+def cuotas_pinnacle(prox, ahora, dias=2, ligas_betplay=None):
     """Agrega a `prox` (DataFrame del bot) las cuotas de Pinnacle de los próximos `dias` días.
 
     Devuelve un dict {índice de prox: datos Pinnacle}. Nunca rompe la corrida: si algo falla, devuelve {}.
@@ -331,9 +366,11 @@ def cuotas_pinnacle(prox, ahora, dias=2):
     if not _key():
         print("  oddspapi: sin clave (secreto ODDSPAPI_KEY), se omite")
         return {}
-    if prox is None or prox.empty:
-        return {}
     import pandas as pd  # import local: el módulo se puede probar sin pandas
+    if prox is None:
+        prox = pd.DataFrame(columns=["fecha", "home", "away", "liga"])
+    if prox.empty and not ligas_betplay:
+        return {}
     pres = Presupuesto(ahora)
     print(f"  oddspapi: {pres.u['usadas_mes']} consultas usadas este mes; hoy puede usar {pres.hoy_max - pres.usadas_hoy()}")
     cat = _catalogo(pres, ahora)
@@ -341,9 +378,17 @@ def cuotas_pinnacle(prox, ahora, dias=2):
         print("  oddspapi: sin catálogo, se omite")
         return {}
     hoy = pd.Timestamp(ahora.date())
-    cerca = prox[(prox["fecha"] >= hoy) & (prox["fecha"] <= hoy + pd.Timedelta(days=dias))]
-    cuenta = cerca["liga"].value_counts().to_dict()
-    ligas = [l for l in PRIORIDAD if (cuenta.get(l) or l == "Copas") and l in cat["torneos"]]
+    cerca = prox[(prox["fecha"] >= hoy) & (prox["fecha"] <= hoy + pd.Timedelta(days=dias))] if not prox.empty else prox
+    cuenta = cerca["liga"].value_counts().to_dict() if not cerca.empty else {}
+    if ligas_betplay:
+        # BetPlay dice qué ligas juegan de verdad: manda sobre la lista del bot (que puede venir vacía)
+        for l, n in ligas_betplay.items():
+            cuenta[l] = max(cuenta.get(l, 0), n)
+        ligas = [l for l in sorted(cuenta, key=lambda l: (PRIORIDAD.index(l) if l in PRIORIDAD else 99, -cuenta[l]))
+                 if cuenta[l] and l in cat["torneos"]]
+    else:
+        ligas = [l for l in PRIORIDAD if (cuenta.get(l) or l == "Copas") and l in cat["torneos"]]
+    print(f"  oddspapi: ligas a consultar: {ligas}")
     ids = []
     for l in ligas:
         for t in cat["torneos"][l]:
@@ -389,16 +434,16 @@ def cuotas_pinnacle(prox, ahora, dias=2):
     global COPAS
     COPAS = []
     for fx in fixtures:
-        if fx.get("_liga") != "Copas" or id(fx) in usados or fx["_fecha"] > limite or fx["_fecha"] < hoy:
+        if id(fx) in usados or fx["_fecha"] > limite or fx["_fecha"] < hoy:
             continue
         d = leer_fixture(fx, cat["mercados"])
         if d:
             ini = pd.Timestamp(fx.get("startTime") or fx.get("trueStartTime")).tz_convert("America/Bogota")
             COPAS.append({"inicio": ini.strftime("%Y-%m-%dT%H:%M-05:00"), "fecha": ini.strftime("%Y-%m-%d"),
-                          "liga": "Copas", "local": fx["_local"], "visita": fx["_visita"], "solo_mercado": True,
+                          "liga": fx.get("_liga") or "Copas", "local": fx["_local"], "visita": fx["_visita"], "solo_mercado": True,
                           "pinnacle": resumen_pinnacle(d), "fuente_cuotas": "Pinnacle (OddsPapi)",
                           "mercados": [], "recomendacion": [], "valor": []})
-    print(f"  oddspapi: {len(fixtures)} partidos de Pinnacle recibidos, {len(out)} unidos a partidos del bot, {len(COPAS)} de copas sin modelo")
+    print(f"  oddspapi: {len(fixtures)} partidos de Pinnacle recibidos, {len(out)} unidos a partidos del bot, {len(COPAS)} sin modelo del bot (solo cuotas, sirven para comparar con BetPlay)")
     return out
 
 

@@ -160,8 +160,20 @@ def main():
     print(f"  {len(prox)} partidos próximos")
     print("Consultando Pinnacle (OddsPapi)…")
     PIN = {}
+    ligas_bp = {}
     try:
-        PIN = oddspapi.cuotas_pinnacle(prox, ahora)
+        # Qué ligas juegan hoy y mañana según BetPlay (no depende de API-Football)
+        lim = (ahora + pd.Timedelta(days=2)).isoformat()
+        for ev in kambi.partidos_futbol():
+            if (ev.get("inicio") or "9") <= lim:
+                l = oddspapi.liga_de_betplay(ev)
+                if l:
+                    ligas_bp[l] = ligas_bp.get(l, 0) + 1
+        print(f"  BetPlay: ligas con partidos en 48 h: {ligas_bp}")
+    except Exception as e:  # noqa: BLE001
+        print("  BetPlay: no se pudo leer la lista de partidos", repr(e)[:150])
+    try:
+        PIN = oddspapi.cuotas_pinnacle(prox, ahora, ligas_betplay=ligas_bp)
     except Exception as e:  # noqa: BLE001  (nunca tumbar la corrida por la fuente de cuotas)
         print(f"  oddspapi: error inesperado ({e}); se sigue sin Pinnacle")
     for i, d in PIN.items():
