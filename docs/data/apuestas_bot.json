@@ -443,8 +443,8 @@
    "ev": 0.069,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
+   "estado": "nula",
+   "resultado": "0-0",
    "ganancia": 0.0,
    "creada": "2026-12-06T00:56-05:00"
   },
@@ -468,9 +468,9 @@
    "ev": 0.053,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-1",
+   "ganancia": -1.0,
    "creada": "2026-12-07T00:56-05:00"
   },
   {
@@ -493,9 +493,9 @@
    "ev": 0.06,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-0",
+   "ganancia": -1.0,
    "creada": "2026-12-09T22:38-05:00"
   },
   {
@@ -518,19 +518,19 @@
    "ev": 0.05,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-6 (Atalanta 6)",
+   "ganancia": -1.0,
    "creada": "2026-12-09T22:38-05:00"
   }
  ],
  "resumen": {
-  "bankroll": 93.85,
-  "ganancia": -6.15,
-  "roi": -0.2016,
-  "cerradas": 21,
+  "bankroll": 90.85,
+  "ganancia": -9.15,
+  "roi": -0.2731,
+  "cerradas": 24,
   "ganadas": 6,
-  "pendientes": 4,
+  "pendientes": 0,
   "por_origen": {
    "modelo": {
     "ganancia": -1.15,
@@ -540,11 +540,11 @@
     "pendientes": 0
    },
    "error_precio": {
-    "ganancia": -5.0,
+    "ganancia": -8.0,
     "roi": -1.0,
-    "cerradas": 5,
+    "cerradas": 8,
     "ganadas": 0,
-    "pendientes": 4
+    "pendientes": 0
    }
   }
  },
