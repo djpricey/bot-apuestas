@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-11T00:56-05:00",
+ "actualizado": "2026-12-11T07:18-05:00",
  "edge_min": 0.05,
  "en_vivo": {
-  "n": 476,
-  "logloss_modelo": 0.9788,
+  "n": 477,
+  "logloss_modelo": 0.9785,
   "logloss_mercado": 0.824,
   "logloss_modelo_mismos": 0.8692,
   "logloss_combinado": 0.8692,
@@ -27,8 +27,8 @@
    {
     "rango": "20-30%",
     "esperado": 0.253,
-    "real": 0.243,
-    "n": 569
+    "real": 0.242,
+    "n": 571
    },
    {
     "rango": "30-40%",
@@ -39,8 +39,8 @@
    {
     "rango": "40-50%",
     "esperado": 0.45,
-    "real": 0.5,
-    "n": 174
+    "real": 0.503,
+    "n": 175
    },
    {
     "rango": "50-60%",
@@ -75,7 +75,7 @@
   ]
  },
  "backtest_global": {
-  "n": 6451,
+  "n": 6452,
   "logloss_modelo": 0.9924,
   "logloss_mercado": 0.9649,
   "logloss_modelo_mismos": 0.9904,
@@ -101,7 +101,7 @@
     "rango": "20-30%",
     "esperado": 0.254,
     "real": 0.256,
-    "n": 7414
+    "n": 7416
    },
    {
     "rango": "30-40%",
@@ -113,7 +113,7 @@
     "rango": "40-50%",
     "esperado": 0.446,
     "real": 0.449,
-    "n": 2363
+    "n": 2364
    },
    {
     "rango": "50-60%",
@@ -910,8 +910,8 @@
    "partidos_usados": 1075
   },
   "México": {
-   "n": 333,
-   "logloss_modelo": 1.0637,
+   "n": 334,
+   "logloss_modelo": 1.063,
    "logloss_mercado": null,
    "logloss_modelo_mismos": null,
    "logloss_combinado": null,
@@ -935,8 +935,8 @@
     {
      "rango": "20-30%",
      "esperado": 0.253,
-     "real": 0.27,
-     "n": 407
+     "real": 0.269,
+     "n": 409
     },
     {
      "rango": "30-40%",
@@ -947,8 +947,8 @@
     {
      "rango": "40-50%",
      "esperado": 0.446,
-     "real": 0.448,
-     "n": 125
+     "real": 0.452,
+     "n": 126
     },
     {
      "rango": "50-60%",
@@ -983,7 +983,7 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": false,
-   "partidos_usados": 673
+   "partidos_usados": 674
   },
   "Portugal": {
    "n": 303,
