@@ -222,3 +222,24 @@ def complementar(est_eq, ruta=RUTA_STATS):
     if usadas:
         print("  estadísticas ESPN añadidas para:", ", ".join(usadas))
     return est_eq, usadas
+
+
+def faltantes_en_betplay(lista_betplay, fecha):
+    """Partidos de ESPN (ligas que seguimos) del día `fecha` (YYYYMMDD) que no aparecen en la lista de BetPlay."""
+    from concurrent.futures import ThreadPoolExecutor
+    from .oddspapi import parecido
+    def uno(slug):
+        j = _get(f"{BASE}/{slug}/scoreboard?dates={fecha}", intentos=1)
+        return [(LIGAS[slug], c["competitions"][0]["competitors"]) for c in j.get("events", [])]
+    with ThreadPoolExecutor(6) as ex:
+        res = [x for xs in ex.map(uno, list(LIGAS)) for x in xs]
+    faltan = []
+    for liga, comp in res:
+        try:
+            loc = next(c["team"]["displayName"] for c in comp if c.get("homeAway") == "home")
+            vis = next(c["team"]["displayName"] for c in comp if c.get("homeAway") == "away")
+        except StopIteration:
+            continue
+        if not any(min(parecido(loc, b.get("local") or ""), parecido(vis, b.get("visita") or "")) >= 0.6 for b in lista_betplay):
+            faltan.append(f"{liga}: {loc} vs {vis}")
+    return faltan

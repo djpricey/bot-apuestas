@@ -25,17 +25,50 @@ def _get(path):
         return json.loads(r.read().decode("utf-8"))
 
 
+def _evento(e):
+    return {"id": e.get("id"), "nombre": e.get("name"), "local": e.get("homeName"), "visita": e.get("awayName"),
+            "inicio": e.get("start"), "grupo": e.get("group"), "ruta": [p.get("name") for p in e.get("path", [])]}
+
+
+def _excluido(e):
+    texto = " ".join([e.get("name") or "", e.get("group") or ""] + [p.get("name") or "" for p in e.get("path", [])]).lower()
+    return any(x in texto for x in EXCLUIR_KAMBI)  # juveniles, femenino, reservas y e-sports: no son el partido de Pinnacle
+
+
 def partidos_futbol():
-    """Lista de partidos de fútbol próximos con su id de Kambi."""
-    d = _get("/listView/football/all/all/all/matches.json")
-    out = []
-    for ev in d.get("events", []):
-        e = ev.get("event", {})
-        texto = " ".join([e.get("name") or "", e.get("group") or ""] + [p.get("name") or "" for p in e.get("path", [])]).lower()
-        if any(x in texto for x in EXCLUIR_KAMBI):
-            continue  # juveniles, femenino, reservas y e-sports: no son el partido de Pinnacle
-        out.append({"id": e.get("id"), "nombre": e.get("name"), "local": e.get("homeName"), "visita": e.get("awayName"),
-                    "inicio": e.get("start"), "grupo": e.get("group"), "ruta": [p.get("name") for p in e.get("path", [])]})
+    """Lista COMPLETA de partidos de fútbol próximos con su id de Kambi.
+
+    La lista general (all/all/all) se corta (~400 eventos y deja fuera partidos de LaLiga, por ejemplo),
+    así que se pide país por país según el árbol de grupos. Si el árbol falla, se usa la lista general."""
+    vistos, out = set(), []
+
+    def sumar(eventos):
+        for ev in eventos:
+            e = ev.get("event", {})
+            if e.get("id") in vistos or _excluido(e):
+                continue
+            vistos.add(e.get("id"))
+            out.append(_evento(e))
+
+    try:
+        g = _get("/group.json").get("group", {})
+        fut = next((c for c in g.get("groups", []) if c.get("termKey") == "football"), {})
+        paises = [c.get("termKey") for c in fut.get("groups", []) if (c.get("eventCount") or 0) > 0
+                  and "esports" not in (c.get("termKey") or "")]
+    except Exception as e:  # noqa: BLE001
+        print("  kambi: sin árbol de grupos", repr(e)[:120])
+        paises = []
+    for t in paises:
+        try:
+            sumar(_get(f"/listView/football/{t}/all/all/matches.json").get("events", []))
+        except Exception:  # noqa: BLE001 - un país que falla no tumba la lista
+            continue
+        time.sleep(0.15)
+    try:
+        sumar(_get("/listView/football/all/all/all/matches.json").get("events", []))
+    except Exception as e:  # noqa: BLE001
+        if not out:
+            raise
     return out
 
 

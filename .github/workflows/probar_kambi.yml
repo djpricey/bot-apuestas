@@ -7,27 +7,14 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - run: pip install requests pandas
       - run: |
           python - <<'PY'
-          from src import kambi
-          a = kambi._get("/listView/football/all/all/all/matches.json")
-          print("all/all/all:", len(a.get("events", [])), "terms/keys:", list(a.keys())[:8])
-          es = kambi._get("/listView/football/spain/all/all/matches.json")
-          print("spain:", len(es.get("events", [])), [e["event"]["name"] for e in es.get("events", [])][:12])
-          try:
-              g = kambi._get("/group.json")
-              def walk(n, d=0, out=[]):
-                  for c in n.get("groups", []) or []:
-                      out.append((d, c.get("termKey"), c.get("name"), c.get("eventCount")))
-                      walk(c, d+1, out)
-                  return out
-              root = g.get("group", g)
-              fut = [c for c in root.get("groups", []) if c.get("termKey") == "football"]
-              print("football groups:", len(fut))
-              if fut:
-                  paises = fut[0].get("groups", [])
-                  print("paises:", len(paises), sum(1 for p in paises if (p.get("eventCount") or 0) > 0))
-                  print([ (p.get("termKey"), p.get("eventCount")) for p in paises][:80])
-          except Exception as e:
-              print("group.json error", e)
+          import time
+          from collections import Counter
+          from src import kambi, oddspapi, espn
+          t=time.time(); l = kambi.partidos_futbol(); print("LISTA", len(l), "en", round(time.time()-t), "s")
+          print("LIGAS", dict(Counter(oddspapi.liga_de_betplay(e) for e in l if oddspapi.liga_de_betplay(e))))
+          print("ELCHE", [e["nombre"] for e in l if "Elche" in (e["nombre"] or "")])
+          f = espn.faltantes_en_betplay(l, "20261211"); print("FALTAN", len(f)); [print("FALTA", x) for x in f[:30]]
           PY

@@ -164,7 +164,17 @@ def main():
     try:
         # Qué ligas juegan hoy y mañana según BetPlay (no depende de API-Football)
         lim = (ahora + pd.Timedelta(days=2)).isoformat()
-        for ev in kambi.partidos_futbol():
+        lista_bp = kambi.partidos_futbol()
+        print(f"  BetPlay: {len(lista_bp)} partidos en la lista completa (país por país)")
+        try:
+            from . import espn as _espn
+            faltan = _espn.faltantes_en_betplay(lista_bp, ahora.strftime("%Y%m%d"))
+            with open(os.path.join(SALIDA, "faltan_betplay.json"), "w", encoding="utf-8") as fh:
+                json.dump({"fecha": ahora.strftime("%Y-%m-%d"), "faltan": faltan}, fh, ensure_ascii=False, indent=1)
+            print(f"  ESPN vs BetPlay: {len(faltan)} partidos de hoy de nuestras ligas que no están en BetPlay (ver faltan_betplay.json)")
+        except Exception as e:  # noqa: BLE001
+            print("  ESPN vs BetPlay: no se pudo cruzar", repr(e)[:150])
+        for ev in lista_bp:
             if (ev.get("inicio") or "9") <= lim:
                 l = oddspapi.liga_de_betplay(ev)
                 if l:
