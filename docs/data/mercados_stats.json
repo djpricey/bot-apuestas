@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11T14:01-05:00",
- "revisados": 66,
+ "actualizado": "2026-12-11T14:04-05:00",
+ "revisados": 65,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -2299,29 +2299,623 @@
    }
   },
   {
-   "inicio": "2026-12-11 14:45",
-   "liga": "Serie A",
-   "partido": "Udinese - Frosinone",
-   "mercado": "Total de tarjetas - Frosinone",
-   "seleccion": "Menos de 2.5",
+   "inicio": "2026-12-12 12:15",
+   "liga": "Bélgica",
+   "partido": "RAAL La Louvière - Royal Antwerp FC",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 7.5",
    "cuota": 1.4,
-   "esperado": 1.59,
-   "prob": 0.786,
-   "cuota_minima": 1.32,
-   "ventaja": 0.1,
-   "kelly": 0.25,
+   "esperado": 10.05,
+   "prob": 0.784,
+   "cuota_minima": 1.33,
+   "ventaja": 0.098,
+   "kelly": 0.245,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 4.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 6.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Total de tiros a puerta por parte de Bolton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.65,
+   "esperado": 4.7,
+   "prob": 0.666,
+   "cuota_minima": 1.56,
+   "ventaja": 0.098,
+   "kelly": 0.151,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Charlton Athletic - Swansea City",
+   "mercado": "Total de Tiros de Esquina a favor de Charlton Athletic",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.49,
+   "esperado": 5.56,
+   "prob": 0.736,
+   "cuota_minima": 1.41,
+   "ventaja": 0.097,
+   "kelly": 0.198,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.3,
+     "corners_contra": 5.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Charlton Athletic - Swansea City",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.53,
+   "esperado": 3.71,
+   "prob": 0.717,
+   "cuota_minima": 1.45,
+   "ventaja": 0.097,
+   "kelly": 0.183,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 2.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 11:15",
+   "liga": "Ligue 1",
+   "partido": "PSG - París FC",
+   "mercado": "Número total de tiros por parte de PSG (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 18.5",
+   "cuota": 1.54,
+   "esperado": 15.84,
+   "prob": 0.712,
+   "cuota_minima": 1.46,
+   "ventaja": 0.097,
+   "kelly": 0.18,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 20.4,
+     "tiros_contra": 6.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 12.1,
+     "tiros_contra": 11.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 11:15",
+   "liga": "Ligue 1",
+   "partido": "PSG - París FC",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 30.5",
+   "cuota": 1.29,
+   "esperado": 24.47,
+   "prob": 0.849,
+   "cuota_minima": 1.23,
+   "ventaja": 0.095,
+   "kelly": 0.326,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 20.4,
+     "tiros_contra": 6.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 12.1,
+     "tiros_contra": 11.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 12:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Chelsea",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 29.5",
+   "cuota": 1.33,
+   "esperado": 24.17,
+   "prob": 0.823,
+   "cuota_minima": 1.26,
+   "ventaja": 0.095,
+   "kelly": 0.288,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 16.6,
+     "tiros_contra": 8.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 11.4,
+     "tiros_contra": 12.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 12:30",
+   "liga": "Premier League",
+   "partido": "Manchester City - Chelsea",
+   "mercado": "Total de Tiros de Esquina a favor de Chelsea",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.42,
+   "esperado": 4.63,
+   "prob": 0.771,
+   "cuota_minima": 1.35,
+   "ventaja": 0.094,
+   "kelly": 0.225,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.9,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Escocia",
+   "partido": "Falkirk - Aberdeen",
+   "mercado": "Total de tarjetas - Aberdeen",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.67,
+   "esperado": 2.08,
+   "prob": 0.655,
+   "cuota_minima": 1.59,
+   "ventaja": 0.094,
+   "kelly": 0.14,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.0,
+     "tarjetas": 1.2,
+     "tarjetas_contra": 2.2,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 2.17,
-     "tarjetas_contra": 2.0,
+     "tarjetas": 1.9,
+     "tarjetas_contra": 1.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 14:45",
+   "liga": "Serie A",
+   "partido": "Udinese - Frosinone",
+   "mercado": "Total de Tiros de Esquina a favor de Udinese",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.71,
+   "esperado": 5.89,
+   "prob": 0.639,
+   "cuota_minima": 1.63,
+   "ventaja": 0.093,
+   "kelly": 0.131,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.5,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 8.17,
+     "corners_contra": 5.83,
      "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 08:00",
+   "liga": "Ligue 2",
+   "partido": "Red Star FC - Grenoble",
+   "mercado": "Total de Tiros de Esquina a favor de Grenoble",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.02,
+   "esperado": 2.67,
+   "prob": 0.54,
+   "cuota_minima": 1.92,
+   "ventaja": 0.092,
+   "kelly": 0.09,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.4,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.1,
+     "corners_contra": 7.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Bélgica",
+   "partido": "Kortrijk - Lommel SK",
+   "mercado": "Total de Tiros de Esquina a favor de Lommel SK",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.49,
+   "esperado": 5.53,
+   "prob": 0.732,
+   "cuota_minima": 1.42,
+   "ventaja": 0.091,
+   "kelly": 0.186,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 3.67,
+     "corners_contra": 5.83,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.83,
+     "corners_contra": 8.17,
+     "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 08:00",
+   "liga": "Ligue 2",
+   "partido": "Red Star FC - Grenoble",
+   "mercado": "Total de Tiros de Esquina a favor de Red Star FC",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.55,
+   "esperado": 7.6,
+   "prob": 0.704,
+   "cuota_minima": 1.48,
+   "ventaja": 0.091,
+   "kelly": 0.166,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.4,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.1,
+     "corners_contra": 7.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-11 15:00",
+   "liga": "Championship",
+   "partido": "Bolton - Wrexham",
+   "mercado": "Total de Tiros de Esquina a favor de Wrexham",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.93,
+   "esperado": 5.32,
+   "prob": 0.565,
+   "cuota_minima": 1.84,
+   "ventaja": 0.09,
+   "kelly": 0.097,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 12:00",
+   "liga": "Serie A",
+   "partido": "Lecce - Sassuolo",
+   "mercado": "Total de tiros a puerta por parte de Lecce (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 2.7,
+   "esperado": 5.13,
+   "prob": 0.404,
+   "cuota_minima": 2.58,
+   "ventaja": 0.09,
+   "kelly": 0.053,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 4.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Charlton Athletic - Swansea City",
+   "mercado": "Total de tarjetas - Swansea City",
+   "seleccion": "Más de 1.5",
+   "cuota": 2.0,
+   "esperado": 1.82,
+   "prob": 0.544,
+   "cuota_minima": 1.91,
+   "ventaja": 0.089,
+   "kelly": 0.089,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.7,
+     "tarjetas_contra": 2.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Wolves - Millwall",
+   "mercado": "Total de tiros a puerta por parte de Wolves (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.25,
+   "esperado": 4.77,
+   "prob": 0.871,
+   "cuota_minima": 1.19,
+   "ventaja": 0.088,
+   "kelly": 0.354,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 3.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 4.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Wolves - Millwall",
+   "mercado": "Total de tiros a puerta por parte de Millwall (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.23,
+   "esperado": 2.87,
+   "prob": 0.488,
+   "cuota_minima": 2.13,
+   "ventaja": 0.088,
+   "kelly": 0.071,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 3.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 4.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:30",
+   "liga": "Eredivisie",
+   "partido": "FC Utrecht - Fortuna Sittard",
+   "mercado": "Número total de tiros por parte de Fortuna Sittard (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.9,
+   "esperado": 12.89,
+   "prob": 0.572,
+   "cuota_minima": 1.82,
+   "ventaja": 0.087,
+   "kelly": 0.097,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.2,
+     "tiros_contra": 15.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 10.8,
+     "tiros_contra": 17.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:30",
+   "liga": "Eredivisie",
+   "partido": "FC Utrecht - Fortuna Sittard",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 1.95,
+   "esperado": 7.15,
+   "prob": 0.558,
+   "cuota_minima": 1.87,
+   "ventaja": 0.087,
+   "kelly": 0.092,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 4.0,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.8,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "League One",
+   "partido": "Peterborough United - Barnsley",
+   "mercado": "Total de Tiros de Esquina a favor de Peterborough United",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.35,
+   "esperado": 5.19,
+   "prob": 0.804,
+   "cuota_minima": 1.29,
+   "ventaja": 0.086,
+   "kelly": 0.244,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.1,
+     "corners_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.9,
+     "corners_contra": 5.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Championship",
+   "partido": "Blackburn Rovers - Derby County",
+   "mercado": "Total de tiros a puerta por parte de Derby County (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.75,
+   "esperado": 3.35,
+   "prob": 0.395,
+   "cuota_minima": 2.64,
+   "ventaja": 0.085,
+   "kelly": 0.049,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.5,
+     "tiros_puerta_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.6,
+     "tiros_puerta_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-12 10:00",
+   "liga": "Escocia",
+   "partido": "Falkirk - Aberdeen",
+   "mercado": "Total de Tiros de Esquina a favor de Aberdeen",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.8,
+   "esperado": 5.6,
+   "prob": 0.602,
+   "cuota_minima": 1.73,
+   "ventaja": 0.084,
+   "kelly": 0.105,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.7,
+     "corners_contra": 7.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.2,
+     "corners_contra": 7.2,
+     "n": 10
     }
    }
   },
@@ -3703,6 +4297,33 @@
    }
   },
   {
+   "inicio": "2026-12-11 14:45",
+   "liga": "Serie A",
+   "partido": "Udinese - Frosinone",
+   "mercado": "Total de Faltas Cometidas por Frosinone (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.58,
+   "esperado": 13.51,
+   "prob": 0.676,
+   "cuota_minima": 1.54,
+   "ventaja": 0.068,
+   "kelly": 0.116,
+   "clave": "faltas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "faltas": 11.2,
+     "faltas_contra": 10.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "faltas": 14.5,
+     "faltas_contra": 10.17,
+     "n": 6
+    }
+   }
+  },
+  {
    "inicio": "2026-12-12 10:15",
    "liga": "LaLiga 2",
    "partido": "Cadiz - Sabadell FC",
@@ -4185,33 +4806,6 @@
      "tarjetas": 1.5,
      "tarjetas_contra": 2.6,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-11 14:45",
-   "liga": "Serie A",
-   "partido": "Udinese - Frosinone",
-   "mercado": "Total de Faltas Cometidas por Frosinone (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.57,
-   "esperado": 13.51,
-   "prob": 0.676,
-   "cuota_minima": 1.54,
-   "ventaja": 0.061,
-   "kelly": 0.107,
-   "clave": "faltas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "faltas": 11.2,
-     "faltas_contra": 10.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "faltas": 14.5,
-     "faltas_contra": 10.17,
-     "n": 6
     }
    }
   },
