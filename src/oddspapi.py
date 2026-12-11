@@ -98,11 +98,11 @@ _REGLAS_BP = [
     ("Ligue 1", (("ligue 1",),)),
     ("Eredivisie", (("eredivisie",),)),
     ("Portugal", (("portugal", "liga portugal"), ("portugal", "primeira"))),
-    ("Bélgica", (("bélgica",), ("belgica",), ("belgium",))),
-    ("Turquía", (("turquía",), ("turquia",), ("super lig",))),
+    ("Bélgica", (("bélgica", "jupiler"), ("belgica", "jupiler"), ("belgium", "jupiler"))),
+    ("Turquía", (("süper lig",), ("super lig",))),
     ("Escocia", (("escocia", "premiership"), ("scotland", "premiership"))),
 ]
-_NO_BP = ("2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women", "copa del rey",
+_NO_BP = ("challenger", "2. lig", "2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women", "copa del rey",
           "fa cup", "coppa", "dfb", "coupe", "taça", "reserv")
 
 
