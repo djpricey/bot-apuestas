@@ -522,6 +522,48 @@
    "resultado": "1-6 (Atalanta 6)",
    "ganancia": -1.0,
    "creada": "2026-12-09T22:38-05:00"
+  },
+  {
+   "id": "2026-12-13|Premier League|Brighton|Everton|Menos de 2.5",
+   "fecha": "2026-12-13",
+   "inicio": "2026-12-13T09:00-05:00",
+   "liga": "Premier League",
+   "local": "Brighton",
+   "visita": "Everton",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.19,
+   "prob": 0.496,
+   "ev": 0.086,
+   "stake": 2.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-12T00:56-05:00"
+  },
+  {
+   "id": "2026-12-13|Turquía|Caykur Rizespor|Istanbul Basaksehir|ERR|Más de 4.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-13",
+   "inicio": "2026-12-13T08:00-05:00",
+   "liga": "Turquía",
+   "local": "Caykur Rizespor",
+   "visita": "Istanbul Basaksehir",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "cuota": 3.8,
+   "prob": 0.283,
+   "ev": 0.075,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-12T00:56-05:00"
   }
  ],
  "resumen": {
@@ -530,23 +572,23 @@
   "roi": -0.2731,
   "cerradas": 24,
   "ganadas": 6,
-  "pendientes": 0,
+  "pendientes": 2,
   "por_origen": {
    "modelo": {
     "ganancia": -1.15,
     "roi": -0.0451,
     "cerradas": 16,
     "ganadas": 6,
-    "pendientes": 0
+    "pendientes": 1
    },
    "error_precio": {
     "ganancia": -8.0,
     "roi": -1.0,
     "cerradas": 8,
     "ganadas": 0,
-    "pendientes": 0
+    "pendientes": 1
    }
   }
  },
- "actualizado": "2026-12-11T22:22-05:00"
+ "actualizado": "2026-12-12T00:56-05:00"
 }
