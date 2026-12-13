@@ -1,65 +1,38 @@
 {
- "actualizado": "2026-12-13T00:56-05:00",
+ "actualizado": "2026-12-13T10:43-05:00",
  "umbral": 0.02,
  "picks": [
   {
-   "inicio": "2026-12-13T08:30-05:00",
-   "liga": "Eredivisie",
-   "partido": "Groningen vs Feyenoord",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.85,
-   "prob_pinnacle": 0.268,
-   "cuota_justa": 3.73,
-   "ventaja": 0.032,
-   "kelly": 0.011,
-   "idea": "goles-OT_OVER",
+   "inicio": "2026-12-14T12:00-05:00",
+   "liga": "Turquía",
+   "partido": "Gaziantep vs Besiktas",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 6.4,
+   "prob_pinnacle": 0.163,
+   "cuota_justa": 6.13,
+   "ventaja": 0.043,
+   "kelly": 0.008,
+   "idea": "local",
    "clave": [
-    "goles",
-    "OT_OVER",
-    4.5
+    "1x2",
+    "OT_ONE",
+    null
    ],
-   "local": "Groningen",
-   "visita": "Feyenoord",
-   "fecha": "2026-12-13",
+   "local": "Gaziantep",
+   "visita": "Besiktas",
+   "fecha": "2026-12-14",
    "senales": {
-    "modelo": 0.321,
-    "rachas": 0.5,
+    "modelo": 0.158,
+    "rachas": 0.25,
     "cruces": 0.333
    },
    "veredicto": "respaldado",
    "en_contra": [],
    "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-13T10:00-05:00",
-   "liga": "Bélgica",
-   "partido": "Club Brugge vs Westerlo",
-   "mercado": "Total de goles de Club Brugge",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 2.8,
-   "prob_pinnacle": 0.364,
-   "cuota_justa": 2.74,
-   "ventaja": 0.021,
-   "kelly": 0.011,
-   "idea": "goles_l-OT_UNDER",
-   "clave": [
-    "goles_l",
-    "OT_UNDER",
-    2.5
-   ],
-   "local": "Club Brugge",
-   "visita": "Westerlo",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.378,
-    "rachas": 0.5,
-    "cruces": 0.333
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
+  }
+ ],
+ "errores": [
   {
    "inicio": "2026-12-14T12:00-05:00",
    "liga": "Turquía",
@@ -90,74 +63,16 @@
    "misma_idea": []
   },
   {
-   "inicio": "2026-12-13T07:30-05:00",
-   "liga": "Bélgica",
-   "partido": "Anderlecht vs Charleroi",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.2,
-   "prob_pinnacle": 0.244,
-   "cuota_justa": 4.1,
-   "ventaja": 0.025,
-   "kelly": 0.008,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Anderlecht",
-   "visita": "Charleroi",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.328,
-    "rachas": 0.4,
-    "cruces": 0.667
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  }
- ],
- "errores": [
-  {
-   "inicio": "2026-12-13T08:30-05:00",
-   "liga": "Eredivisie",
-   "partido": "Willem II vs Den Haag",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 4.5",
-   "cuota_betplay": 5.25,
-   "prob_pinnacle": 0.202,
-   "cuota_justa": 4.95,
-   "ventaja": 0.06,
-   "kelly": 0.014,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    4.5
-   ],
-   "local": "Willem II",
-   "visita": "Den Haag",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.245,
-    "rachas": 0.125
-   },
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
    "inicio": "2026-12-13T13:15-05:00",
    "liga": "Bélgica",
    "partido": "Gent vs St Truiden",
    "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 3.3,
+   "cuota_betplay": 3.2,
    "prob_pinnacle": 0.321,
    "cuota_justa": 3.12,
-   "ventaja": 0.059,
-   "kelly": 0.026,
+   "ventaja": 0.027,
+   "kelly": 0.012,
    "idea": "visita",
    "clave": [
     "1x2",
@@ -176,232 +91,6 @@
    "en_contra": [
     "rachas"
    ]
-  },
-  {
-   "inicio": "2026-12-13T18:30-05:00",
-   "liga": "Liga BetPlay",
-   "partido": "Independiente Santa Fe vs CA Bucaramanga",
-   "mercado": "Resultado Final",
-   "seleccion": "X",
-   "cuota_betplay": 3.45,
-   "prob_pinnacle": 0.304,
-   "cuota_justa": 3.29,
-   "ventaja": 0.049,
-   "kelly": 0.02,
-   "idea": "otro",
-   "clave": [
-    "1x2",
-    "OT_CROSS",
-    null
-   ],
-   "local": "Independiente Santa Fe",
-   "visita": "CA Bucaramanga",
-   "fecha": "2026-12-13",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-14T12:00-05:00",
-   "liga": "Turquía",
-   "partido": "Gaziantep vs Besiktas",
-   "mercado": "Resultado Final",
-   "seleccion": "1",
-   "cuota_betplay": 6.4,
-   "prob_pinnacle": 0.163,
-   "cuota_justa": 6.13,
-   "ventaja": 0.043,
-   "kelly": 0.008,
-   "idea": "local",
-   "clave": [
-    "1x2",
-    "OT_ONE",
-    null
-   ],
-   "local": "Gaziantep",
-   "visita": "Besiktas",
-   "fecha": "2026-12-14",
-   "senales": {
-    "modelo": 0.158,
-    "rachas": 0.25,
-    "cruces": 0.333
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-13T18:30-05:00",
-   "liga": "Liga BetPlay",
-   "partido": "Independiente Santa Fe vs CA Bucaramanga",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 3.05,
-   "prob_pinnacle": 0.341,
-   "cuota_justa": 2.93,
-   "ventaja": 0.04,
-   "kelly": 0.02,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Independiente Santa Fe",
-   "visita": "CA Bucaramanga",
-   "fecha": "2026-12-13",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-13T07:30-05:00",
-   "liga": "Bélgica",
-   "partido": "Anderlecht vs Charleroi",
-   "mercado": "Resultado Final",
-   "seleccion": "X",
-   "cuota_betplay": 3.9,
-   "prob_pinnacle": 0.266,
-   "cuota_justa": 3.76,
-   "ventaja": 0.037,
-   "kelly": 0.013,
-   "idea": "otro",
-   "clave": [
-    "1x2",
-    "OT_CROSS",
-    null
-   ],
-   "local": "Anderlecht",
-   "visita": "Charleroi",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.278,
-    "rachas": 0.1,
-    "cruces": 0.0
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas",
-    "cruces"
-   ]
-  },
-  {
-   "inicio": "2026-12-13T08:30-05:00",
-   "liga": "Eredivisie",
-   "partido": "Groningen vs Feyenoord",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.85,
-   "prob_pinnacle": 0.268,
-   "cuota_justa": 3.73,
-   "ventaja": 0.032,
-   "kelly": 0.011,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    4.5
-   ],
-   "local": "Groningen",
-   "visita": "Feyenoord",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.321,
-    "rachas": 0.5,
-    "cruces": 0.333
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-13T11:30-05:00",
-   "liga": "Bundesliga",
-   "partido": "Hoffenheim vs Bayern Munich",
-   "mercado": "Resultado Final",
-   "seleccion": "1",
-   "cuota_betplay": 3.75,
-   "prob_pinnacle": 0.275,
-   "cuota_justa": 3.64,
-   "ventaja": 0.031,
-   "kelly": 0.011,
-   "idea": "local",
-   "clave": [
-    "1x2",
-    "OT_ONE",
-    null
-   ],
-   "local": "Hoffenheim",
-   "visita": "Bayern Munich",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.135,
-    "rachas": 0.3,
-    "cruces": 0.0
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "modelo",
-    "cruces"
-   ]
-  },
-  {
-   "inicio": "2026-12-13T07:30-05:00",
-   "liga": "Bélgica",
-   "partido": "Anderlecht vs Charleroi",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.2,
-   "prob_pinnacle": 0.244,
-   "cuota_justa": 4.1,
-   "ventaja": 0.025,
-   "kelly": 0.008,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Anderlecht",
-   "visita": "Charleroi",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.328,
-    "rachas": 0.4,
-    "cruces": 0.667
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-13T10:00-05:00",
-   "liga": "Bélgica",
-   "partido": "Club Brugge vs Westerlo",
-   "mercado": "Total de goles de Club Brugge",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 2.8,
-   "prob_pinnacle": 0.364,
-   "cuota_justa": 2.74,
-   "ventaja": 0.021,
-   "kelly": 0.011,
-   "idea": "goles_l-OT_UNDER",
-   "clave": [
-    "goles_l",
-    "OT_UNDER",
-    2.5
-   ],
-   "local": "Club Brugge",
-   "visita": "Westerlo",
-   "fecha": "2026-12-13",
-   "senales": {
-    "modelo": 0.378,
-    "rachas": 0.5,
-    "cruces": 0.333
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
   }
  ]
 }
