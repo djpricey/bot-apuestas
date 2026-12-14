@@ -535,9 +535,9 @@
    "prob": 0.496,
    "ev": 0.086,
    "stake": 2.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "2-1",
+   "ganancia": -2.0,
    "creada": "2026-12-12T00:56-05:00"
   },
   {
@@ -560,9 +560,9 @@
    "ev": 0.075,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "2-0",
+   "ganancia": -1.0,
    "creada": "2026-12-12T00:56-05:00"
   },
   {
@@ -585,9 +585,9 @@
    "ev": 0.062,
    "veredicto_detector": "en contra",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "4-2",
+   "ganancia": 2.2,
    "creada": "2026-12-12T06:59-05:00"
   },
   {
@@ -602,9 +602,9 @@
    "prob": 0.331,
    "ev": 0.052,
    "stake": 0.5,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "2-1",
+   "ganancia": 1.09,
    "creada": "2026-12-13T00:56-05:00"
   },
   {
@@ -627,33 +627,33 @@
    "ev": 0.059,
    "veredicto_detector": "en contra",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "2-2",
+   "ganancia": -1.0,
    "creada": "2026-12-13T00:56-05:00"
   }
  ],
  "resumen": {
-  "bankroll": 90.85,
-  "ganancia": -9.15,
-  "roi": -0.2731,
-  "cerradas": 24,
-  "ganadas": 6,
-  "pendientes": 5,
+  "bankroll": 90.14,
+  "ganancia": -9.86,
+  "roi": -0.2528,
+  "cerradas": 29,
+  "ganadas": 8,
+  "pendientes": 0,
   "por_origen": {
    "modelo": {
-    "ganancia": -1.15,
-    "roi": -0.0451,
-    "cerradas": 16,
-    "ganadas": 6,
-    "pendientes": 2
+    "ganancia": -2.06,
+    "roi": -0.0736,
+    "cerradas": 18,
+    "ganadas": 7,
+    "pendientes": 0
    },
    "error_precio": {
-    "ganancia": -8.0,
-    "roi": -1.0,
-    "cerradas": 8,
-    "ganadas": 0,
-    "pendientes": 3
+    "ganancia": -7.8,
+    "roi": -0.7091,
+    "cerradas": 11,
+    "ganadas": 1,
+    "pendientes": 0
    }
   }
  },

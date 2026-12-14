@@ -268,3 +268,13 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - Lección (Angers): en tarjetas usar el promedio MÁS ALTO del árbitro (liga vs todas las competiciones) y no ir a 'menos tarjetas' si se espera un 1-0 con un equipo encerrado.
 - Final de Colombia 2026-II: ida dom 13 en El Campín (Santa Fe local), vuelta mié 16 en el Américo Montanini; global igual = penales. Liga MX: Chivas–Cruz Azul vuelta dom 13 9:07 p. m. (ida 2-1 Cruz Azul; Chivas necesita +2 en 90').
 - Scripts de esta corrida (scratchpad, se pierden): scan.py (λ Poisson ajustada a Pinnacle 1X2+totales+btts; recorre mercados embebidos de BetPlay en hoy.json; córners/tarjetas con binomial negativa promediada con BetPlay sin margen), eq.py (partido a partido de un equipo desde espn_partidos.json), build.py (partidos[] y otros_partidos[] desde hoy.json y lista@48; deduplica por betplay y fusiona el par con/sin Pinnacle).
+
+## 14-dic (corrida de la 1 a. m.)
+- Liquidado 13-dic: confianza 2/3 (Gençlerbirliği u1.5 ✅, Ajax o2.5 ✅, Sunderland u1.5 ❌ 2-2). Valor: empate Santa Fe–Buca ❌ (0-2). Combinada de 4 ❌ (solo Sunderland). Escalón A Sunderland ❌ (reto 7 no registrado en la base); B Hoffenheim +2.5 córners y alternativa Ajax habrían ganado. Picks sombra 13-dic: 0 de 4 (bien descartados). Escalera sombra 32/40.
+- Libro del bot: liquidadas a mano 5 pendientes (diario no las cerró): error_precio 1 de 11 (−7.8 u), modelo 7 de 18 (−2.1 u).
+- Lunes: 57 partidos en BetPlay, solo 6 con Pinnacle (Serie A x2, Premier, LaLiga, Portugal, Turquía). errores.json vacío y ninguna línea de goles/1X2 por encima de Pinnacle.
+- Picks 14-dic: confianza Espanyol–Celta u3.5 @1.26 (77 %), Juventus gana @1.40 (69 %). Valor experimental: Juventus menos de 19.5 remates @1.57 (68 %; modelo 87 % vs BetPlay 57 %). Escalón A reto 8 = Espanyol–Celta u3.5 (alternativa Juve–Monza u31.5 remates @1.32). Combinada corta 2 patas @1.76.
+- Pendiente liquidar el 15-dic: todo lo anterior + sombra (Hull–Spurs o1.5 @1.28; Benfica gana @1.40; Atalanta–Genoa u4.5 tarjetas @1.36; Gaziantep +4.5 córners @2.33; escalera sombra Juve gana @1.40 y Juve–Monza u31.5 remates @1.32).
+- Árbitros con promedio alto esta semana: Soto Grado 5.2 (LaLiga), David Silva 6.86 (Portugal). BetPlay no ofrecía tarjetas en Benfica–Braga.
+- Publicar la página: Artifact read (sin path) guarda el HTML; hay que leer las 643 líneas y publicarlo como file_path con files {"data.json": ...}. Solo files sin file_path es rechazado.
+- Martes 15: sale la soñadora mar–jue (Champions/EL/Conference + Copa del Rey, Coppa, EFL).

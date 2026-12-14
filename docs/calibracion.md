@@ -1,20 +1,20 @@
 # Calibración (generado por src/calibracion.py)
 
-Picks liquidados con probabilidad: 75. Con menos de ~200 nada es concluyente; con menos de 20 en un grupo, solo es una pista.
+Picks liquidados con probabilidad: 79. Con menos de ~200 nada es concluyente; con menos de 20 en un grupo, solo es una pista.
 
 | Grupo | n | Prometido | Real | Diferencia | Stakes | Balance | ROI |
 |---|---|---|---|---|---|---|---|
-| TOTAL | 75 | 63% | 65% | +2% | 57.5 | +6.69 | +12% |
-| cuota 1.25-1.60 | 38 | 74% | 74% | -1% | 35.5 | -0.28 | -1% |
+| TOTAL | 79 | 63% | 65% | +1% | 61.0 | +5.73 | +9% |
+| cuota 1.25-1.60 | 41 | 74% | 73% | -1% | 38.5 | -0.74 | -2% |
 | cuota 1.60-2.20 | 26 | 60% | 58% | -2% | 16.0 | -0.08 | -0% |
-| cuota 2.20+ | 11 | 34% | 55% | +20% | 6.0 | +7.05 | +118% |
+| cuota 2.20+ | 12 | 34% | 50% | +16% | 6.5 | +6.55 | +101% |
 | mercado: ambos marcan | 4 | 59% | 50% | -9% | 3.5 | -0.29 | -8% |
 | mercado: córners menos | 8 | 65% | 25% | -40% | 6.0 | -4.09 | -68% |
 | mercado: córners más | 9 | 67% | 67% | -0% | 5.0 | +0.19 | +4% |
-| mercado: goles menos | 18 | 67% | 78% | +10% | 17.5 | +3.19 | +18% |
-| mercado: goles más | 6 | 74% | 83% | +9% | 6.0 | +0.58 | +10% |
+| mercado: goles menos | 20 | 68% | 75% | +7% | 19.5 | +2.46 | +13% |
+| mercado: goles más | 7 | 74% | 86% | +11% | 7.0 | +0.85 | +12% |
 | mercado: otros | 2 | 56% | 50% | -6% | 1.0 | -0.03 | -3% |
-| mercado: resultado | 15 | 57% | 73% | +17% | 11.5 | +6.75 | +59% |
+| mercado: resultado | 16 | 55% | 69% | +14% | 12.0 | +6.25 | +52% |
 | mercado: tarjetas menos | 7 | 63% | 71% | +9% | 4.0 | +0.52 | +13% |
 | mercado: tarjetas más | 6 | 56% | 50% | -6% | 3.0 | -0.14 | -5% |
 
