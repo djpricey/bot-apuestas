@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T00:56-05:00",
+ "actualizado": "2026-12-15T03:19-05:00",
  "revisados": 22,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -114,33 +114,6 @@
   {
    "inicio": "2026-12-15 12:30",
    "liga": "Sudáfrica",
-   "partido": "Kruger United FC - Siwelele F.C.",
-   "mercado": "Total de Tiros de Esquina a favor de Kruger United FC",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.43,
-   "esperado": 6.61,
-   "prob": 0.833,
-   "cuota_minima": 1.25,
-   "ventaja": 0.191,
-   "kelly": 0.444,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.17,
-     "corners_contra": 4.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 4.17,
-     "corners_contra": 6.0,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-15 12:30",
-   "liga": "Sudáfrica",
    "partido": "Kaizer Chiefs - TS Galaxy FC",
    "mercado": "Total de Tiros de Esquina a favor de Kaizer Chiefs",
    "seleccion": "Menos de 7.5",
@@ -162,6 +135,87 @@
      "corners": 3.33,
      "corners_contra": 5.5,
      "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-15 12:30",
+   "liga": "Sudáfrica",
+   "partido": "Kruger United FC - Siwelele F.C.",
+   "mercado": "Total de Tiros de Esquina a favor de Kruger United FC",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.42,
+   "esperado": 6.61,
+   "prob": 0.833,
+   "cuota_minima": 1.25,
+   "ventaja": 0.183,
+   "kelly": 0.435,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.17,
+     "corners_contra": 4.0,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.17,
+     "corners_contra": 6.0,
+     "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 14:30",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Sunderland",
+   "mercado": "Número total de tiros por parte de Sunderland (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 1.7,
+   "esperado": 13.43,
+   "prob": 0.692,
+   "cuota_minima": 1.5,
+   "ventaja": 0.176,
+   "kelly": 0.251,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 12.5,
+     "tiros_contra": 15.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 10.1,
+     "tiros_contra": 17.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 15:00",
+   "liga": "Premier League",
+   "partido": "Liverpool - AFC Bournemouth",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.85,
+   "esperado": 4.36,
+   "prob": 0.634,
+   "cuota_minima": 1.64,
+   "ventaja": 0.173,
+   "kelly": 0.203,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.8,
+     "tarjetas_contra": 1.9,
+     "n": 10
     }
    }
   },
@@ -331,25 +385,25 @@
    "inicio": "2026-12-16 15:00",
    "liga": "Premier League",
    "partido": "Liverpool - AFC Bournemouth",
-   "mercado": "Total de tiros a puerta por parte de Liverpool (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.45,
-   "esperado": 4.7,
-   "prob": 0.79,
-   "cuota_minima": 1.32,
-   "ventaja": 0.145,
-   "kelly": 0.322,
-   "clave": "tiros_puerta",
-   "lado": "l",
+   "mercado": "Total de tarjetas - AFC Bournemouth",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.66,
+   "esperado": 2.4,
+   "prob": 0.691,
+   "cuota_minima": 1.51,
+   "ventaja": 0.147,
+   "kelly": 0.223,
+   "clave": "tarjetas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 2.6,
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.1,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.2,
+     "tarjetas": 2.8,
+     "tarjetas_contra": 1.9,
      "n": 10
     }
    }
@@ -382,46 +436,19 @@
    }
   },
   {
-   "inicio": "2026-12-16 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - Sunderland",
-   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.81,
-   "esperado": 4.58,
-   "prob": 0.628,
-   "cuota_minima": 1.66,
-   "ventaja": 0.137,
-   "kelly": 0.169,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.1,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-16 15:00",
    "liga": "Premier League",
    "partido": "Liverpool - AFC Bournemouth",
-   "mercado": "Total de tiros a puerta por parte de AFC Bournemouth (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.85,
-   "esperado": 3.2,
-   "prob": 0.611,
-   "cuota_minima": 1.7,
-   "ventaja": 0.13,
-   "kelly": 0.153,
+   "mercado": "Total de tiros a puerta por parte de Liverpool (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.44,
+   "esperado": 4.7,
+   "prob": 0.79,
+   "cuota_minima": 1.32,
+   "ventaja": 0.137,
+   "kelly": 0.311,
    "clave": "tiros_puerta",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "tiros_puerta": 5.3,
@@ -544,6 +571,33 @@
    }
   },
   {
+   "inicio": "2026-12-16 14:30",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Sunderland",
+   "mercado": "Total de tiros a puerta por parte de Sunderland (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.77,
+   "esperado": 4.58,
+   "prob": 0.628,
+   "cuota_minima": 1.66,
+   "ventaja": 0.112,
+   "kelly": 0.146,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.1,
+     "tiros_puerta_contra": 5.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-16 15:00",
    "liga": "Premier League",
    "partido": "Liverpool - AFC Bournemouth",
@@ -625,6 +679,33 @@
    }
   },
   {
+   "inicio": "2026-12-16 14:30",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Sunderland",
+   "mercado": "Total de tarjetas - Sunderland",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.64,
+   "esperado": 2.31,
+   "prob": 0.671,
+   "cuota_minima": 1.55,
+   "ventaja": 0.101,
+   "kelly": 0.157,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.5,
+     "tarjetas_contra": 2.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.3,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-15 14:45",
    "liga": "League One",
    "partido": "Peterborough United - Notts County",
@@ -674,6 +755,33 @@
     "visita_fuera": {
      "corners": 5.1,
      "corners_contra": 4.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 15:00",
+   "liga": "Premier League",
+   "partido": "Liverpool - AFC Bournemouth",
+   "mercado": "Total de Tiros de Esquina a favor de AFC Bournemouth",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.41,
+   "esperado": 3.85,
+   "prob": 0.775,
+   "cuota_minima": 1.34,
+   "ventaja": 0.093,
+   "kelly": 0.226,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.7,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 4.7,
      "n": 10
     }
    }
@@ -733,6 +841,33 @@
    }
   },
   {
+   "inicio": "2026-12-16 14:30",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Sunderland",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.42,
+   "esperado": 4.03,
+   "prob": 0.767,
+   "cuota_minima": 1.36,
+   "ventaja": 0.089,
+   "kelly": 0.211,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.5,
+     "tarjetas_contra": 2.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.3,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-15 12:00",
    "liga": "Arabia Saudita",
    "partido": "Al Ahli Jeddah - Al Ettifaq (KSA)",
@@ -756,60 +891,6 @@
      "tiros_puerta": 3.43,
      "tiros_puerta_contra": 4.29,
      "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-16 15:00",
-   "liga": "Premier League",
-   "partido": "Liverpool - AFC Bournemouth",
-   "mercado": "Total de Tiros de Esquina a favor de AFC Bournemouth",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.4,
-   "esperado": 3.85,
-   "prob": 0.775,
-   "cuota_minima": 1.34,
-   "ventaja": 0.085,
-   "kelly": 0.212,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.7,
-     "corners_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-15 12:30",
-   "liga": "Sudáfrica",
-   "partido": "Kruger United FC - Siwelele F.C.",
-   "mercado": "Total de Tiros de Esquina a favor de Siwelele F.C.",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.73,
-   "esperado": 4.04,
-   "prob": 0.626,
-   "cuota_minima": 1.66,
-   "ventaja": 0.082,
-   "kelly": 0.113,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 6.17,
-     "corners_contra": 4.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 4.17,
-     "corners_contra": 6.0,
-     "n": 6
     }
    }
   },
@@ -864,6 +945,33 @@
      "tiros_puerta": 2.83,
      "tiros_puerta_contra": 3.33,
      "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 14:30",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Sunderland",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 22.5",
+   "cuota": 1.37,
+   "esperado": 27.49,
+   "prob": 0.785,
+   "cuota_minima": 1.33,
+   "ventaja": 0.075,
+   "kelly": 0.203,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 12.5,
+     "tiros_contra": 15.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 10.1,
+     "tiros_contra": 17.5,
+     "n": 10
     }
    }
   },
@@ -976,6 +1084,33 @@
    }
   },
   {
+   "inicio": "2026-12-16 15:00",
+   "liga": "Premier League",
+   "partido": "Liverpool - AFC Bournemouth",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.5,
+   "esperado": 9.76,
+   "prob": 0.712,
+   "cuota_minima": 1.46,
+   "ventaja": 0.068,
+   "kelly": 0.136,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.7,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-15 09:50",
    "liga": "Arabia Saudita",
    "partido": "Al Hazem - Al Qadisiya",
@@ -999,6 +1134,33 @@
      "tiros_puerta": 7.0,
      "tiros_puerta_contra": 4.67,
      "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 15:00",
+   "liga": "Premier League",
+   "partido": "Liverpool - AFC Bournemouth",
+   "mercado": "Total de tiros a puerta por parte de AFC Bournemouth (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.4,
+   "esperado": 3.2,
+   "prob": 0.76,
+   "cuota_minima": 1.37,
+   "ventaja": 0.064,
+   "kelly": 0.16,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 2.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
     }
    }
   },
@@ -1057,33 +1219,6 @@
    }
   },
   {
-   "inicio": "2026-12-16 15:00",
-   "liga": "Premier League",
-   "partido": "Liverpool - AFC Bournemouth",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 11.5",
-   "cuota": 1.49,
-   "esperado": 9.76,
-   "prob": 0.712,
-   "cuota_minima": 1.46,
-   "ventaja": 0.061,
-   "kelly": 0.124,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.7,
-     "corners_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-15 19:30",
    "liga": "Colombia",
    "partido": "América de Cali - Once Caldas Manizales",
@@ -1134,6 +1269,60 @@
      "corners": 5.4,
      "corners_contra": 5.6,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-16 15:00",
+   "liga": "Premier League",
+   "partido": "Liverpool - AFC Bournemouth",
+   "mercado": "Total de tarjetas - Liverpool",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.81,
+   "esperado": 1.97,
+   "prob": 0.584,
+   "cuota_minima": 1.78,
+   "ventaja": 0.058,
+   "kelly": 0.071,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.1,
+     "tarjetas_contra": 2.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.8,
+     "tarjetas_contra": 1.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-15 12:30",
+   "liga": "Sudáfrica",
+   "partido": "Kruger United FC - Siwelele F.C.",
+   "mercado": "Total de Tiros de Esquina a favor de Siwelele F.C.",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.41,
+   "esperado": 4.04,
+   "prob": 0.75,
+   "cuota_minima": 1.39,
+   "ventaja": 0.057,
+   "kelly": 0.139,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.17,
+     "corners_contra": 4.0,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 4.17,
+     "corners_contra": 6.0,
+     "n": 6
     }
    }
   },
