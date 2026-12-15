@@ -1,9 +1,9 @@
 {
- "actualizado": "2026-12-15T03:19-05:00",
+ "actualizado": "2026-12-15T18:26-05:00",
  "edge_min": 0.05,
  "en_vivo": {
-  "n": 568,
-  "logloss_modelo": 0.9801,
+  "n": 572,
+  "logloss_modelo": 0.9793,
   "logloss_mercado": 0.824,
   "logloss_modelo_mismos": 0.8692,
   "logloss_combinado": 0.8692,
@@ -22,25 +22,25 @@
     "rango": "10-20%",
     "esperado": 0.159,
     "real": 0.14,
-    "n": 235
+    "n": 236
    },
    {
     "rango": "20-30%",
     "esperado": 0.252,
     "real": 0.244,
-    "n": 672
+    "n": 676
    },
    {
     "rango": "30-40%",
     "esperado": 0.344,
-    "real": 0.333,
-    "n": 279
+    "real": 0.33,
+    "n": 282
    },
    {
     "rango": "40-50%",
-    "esperado": 0.45,
-    "real": 0.483,
-    "n": 205
+    "esperado": 0.449,
+    "real": 0.486,
+    "n": 208
    },
    {
     "rango": "50-60%",
@@ -50,9 +50,9 @@
    },
    {
     "rango": "60-70%",
-    "esperado": 0.646,
-    "real": 0.735,
-    "n": 83
+    "esperado": 0.645,
+    "real": 0.738,
+    "n": 84
    },
    {
     "rango": "70-80%",
@@ -75,8 +75,8 @@
   ]
  },
  "backtest_global": {
-  "n": 6453,
-  "logloss_modelo": 0.9932,
+  "n": 6457,
+  "logloss_modelo": 0.9931,
   "logloss_mercado": 0.9684,
   "logloss_modelo_mismos": 0.9936,
   "logloss_combinado": 0.9936,
@@ -95,25 +95,25 @@
     "rango": "10-20%",
     "esperado": 0.16,
     "real": 0.162,
-    "n": 2357
+    "n": 2358
    },
    {
     "rango": "20-30%",
     "esperado": 0.254,
     "real": 0.256,
-    "n": 7397
+    "n": 7400
    },
    {
     "rango": "30-40%",
     "esperado": 0.343,
     "real": 0.335,
-    "n": 3865
+    "n": 3870
    },
    {
     "rango": "40-50%",
     "esperado": 0.446,
     "real": 0.449,
-    "n": 2344
+    "n": 2346
    },
    {
     "rango": "50-60%",
@@ -124,8 +124,8 @@
    {
     "rango": "60-70%",
     "esperado": 0.644,
-    "real": 0.69,
-    "n": 804
+    "real": 0.691,
+    "n": 805
    },
    {
     "rango": "70-80%",
@@ -150,8 +150,8 @@
  },
  "por_liga": {
   "Argentina": {
-   "n": 505,
-   "logloss_modelo": 1.0528,
+   "n": 506,
+   "logloss_modelo": 1.0531,
    "logloss_mercado": null,
    "logloss_modelo_mismos": null,
    "logloss_combinado": null,
@@ -182,7 +182,7 @@
      "rango": "30-40%",
      "esperado": 0.339,
      "real": 0.334,
-     "n": 613
+     "n": 616
     },
     {
      "rango": "40-50%",
@@ -223,7 +223,7 @@
    ],
    "xi": 0.002,
    "peso_aprendido": false,
-   "partidos_usados": 1025
+   "partidos_usados": 1026
   },
   "Brasil": {
    "n": 376,
@@ -834,8 +834,8 @@
    "partidos_usados": 608
   },
   "MLS": {
-   "n": 535,
-   "logloss_modelo": 1.0452,
+   "n": 537,
+   "logloss_modelo": 1.0438,
    "logloss_mercado": null,
    "logloss_modelo_mismos": null,
    "logloss_combinado": null,
@@ -853,26 +853,26 @@
     {
      "rango": "10-20%",
      "esperado": 0.165,
-     "real": 0.241,
-     "n": 191
+     "real": 0.24,
+     "n": 192
     },
     {
      "rango": "20-30%",
      "esperado": 0.247,
-     "real": 0.244,
-     "n": 673
+     "real": 0.243,
+     "n": 675
     },
     {
      "rango": "30-40%",
      "esperado": 0.352,
-     "real": 0.312,
-     "n": 272
+     "real": 0.311,
+     "n": 273
     },
     {
      "rango": "40-50%",
-     "esperado": 0.448,
-     "real": 0.489,
-     "n": 227
+     "esperado": 0.447,
+     "real": 0.491,
+     "n": 228
     },
     {
      "rango": "50-60%",
@@ -883,8 +883,8 @@
     {
      "rango": "60-70%",
      "esperado": 0.64,
-     "real": 0.613,
-     "n": 75
+     "real": 0.618,
+     "n": 76
     },
     {
      "rango": "70-80%",
@@ -907,11 +907,11 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": false,
-   "partidos_usados": 1075
+   "partidos_usados": 1077
   },
   "México": {
-   "n": 333,
-   "logloss_modelo": 1.0672,
+   "n": 334,
+   "logloss_modelo": 1.0666,
    "logloss_mercado": null,
    "logloss_modelo_mismos": null,
    "logloss_combinado": null,
@@ -936,19 +936,19 @@
      "rango": "20-30%",
      "esperado": 0.253,
      "real": 0.275,
-     "n": 407
+     "n": 408
     },
     {
      "rango": "30-40%",
-     "esperado": 0.349,
-     "real": 0.303,
-     "n": 175
+     "esperado": 0.348,
+     "real": 0.301,
+     "n": 176
     },
     {
      "rango": "40-50%",
      "esperado": 0.444,
-     "real": 0.479,
-     "n": 121
+     "real": 0.484,
+     "n": 122
     },
     {
      "rango": "50-60%",
@@ -983,7 +983,7 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": false,
-   "partidos_usados": 673
+   "partidos_usados": 674
   },
   "Portugal": {
    "n": 306,
