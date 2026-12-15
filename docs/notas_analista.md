@@ -288,3 +288,10 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - Lección: el revisor contó mal "más de 2.5" (tomó 3 como fallo). Al darle rachas, escribir ya cuántos pasan la línea (X de N) para que no las recuente.
 - Error de precio del 16-dic: Bucaramanga–Santa Fe empate @3.30 vs Pinnacle 31.7 % (+4.6 %). Bucaramanga ganó la ida 0-2.
 - Escalera: 1.25–1.34 se usó el 14-dic (Espanyol 1.26): el 15-dic no se permitió otro escalón en ese tramo (regla 17).
+
+## 15-dic (noche): arreglo del bot (aprobado por el usuario)
+- Liquidado 15-dic: valor/escalón A Al Hazem +2.5 córners ✅ (3, 1-6); Stellenbosch u2.5 ✅ (0-0); confianza City +8.5 córners ❌ (8: City ganó 5-0 llegando por dentro). Combinada ❌. Sombra: Barça −1.5 ✅ (0-3, el revisor lo tumbó mal), Qadsiah gana ✅, Bradford u3.5 córners ✅, Kaizer gana ❌ (1-1).
+- Lección City: en "más córners" de un favorito enorme, si se espera goleada los córners bajan (gana por dentro). Solo con rival que aguante.
+- El bot ahora arma su lista de partidos desde BetPlay (src/proximos_bp.py) porque API-Football sigue suspendida y fixtures.csv viene vacío. Si un partido de liga del modelo no aparece en hoy.json, mira en el log "BetPlay → bot: partidos sin emparejar nombres" y agrega el alias en ALIAS_BP.
+- OddsPapi ahora incluye "Copas nacionales" (Copa del Rey, Coppa, EFL, KNVB, Pokal, Coupe, Taça, FA Cup). Catálogo curado a mano el 15-dic (versión 5); el cupo sigue siendo ~7 consultas al día.
+- La corrida de las 4:23 p. m. del 15-dic se cayó (KeyError 'fecha'): arreglado.
