@@ -34,7 +34,7 @@ VERSION_CACHE = 5
 # liga interna -> (país/categoría, palabras del torneo). Se busca en el catálogo de OddsPapi.
 TORNEOS = {
     "Liga BetPlay": [("colombia", ("primera-a", "liga-betplay", "primera-division"))],
-    "Brasil": [("brazil", ("brasileiro-serie-a", "serie-a", "brasileirao"))],
+    "Brasil": [("brazil", ("brasileiro-serie-a", "brasileirao"))],  # "serie-a" a secas emparejaba el Baiano
     "Argentina": [("argentina", ("liga-profesional", "primera-division"))],
     "México": [("mexico", ("liga-mx",))],
     "MLS": [("usa", ("mls", "major-league-soccer"))],
@@ -108,7 +108,7 @@ _REGLAS_BP = [
     ("Eredivisie", (("eredivisie",),)),
     ("Portugal", (("portugal", "liga portugal"), ("portugal", "primeira"))),
     ("Bélgica", (("bélgica", "jupiler"), ("belgica", "jupiler"), ("belgium", "jupiler"))),
-    ("Turquía", (("süper lig",), ("super lig",))),
+    ("Turquía", (("süper lig",), ("turquía", "super lig"), ("turkey", "super lig"))),  # "super lig" solo también era la Super Liga griega
     ("Escocia", (("escocia", "premiership"), ("scotland", "premiership"))),
 ]
 _NO_BP = ("challenger", "2. lig", "2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women",
@@ -186,11 +186,15 @@ def _catalogo(pres, ahora):
     torneos = _get("/tournaments", pres, sportId=SOCCER)
     if not mercados or not torneos:
         return cache if cache.get("mercados") else None
+    nuevos = _elegir_torneos(torneos)
+    for liga, viejos in (cache.get("torneos") or {}).items():
+        if liga not in nuevos and liga in TORNEOS:  # fuera de temporada: se conserva el torneo que ya funcionaba
+            nuevos[liga] = viejos
     cache = {
         "version": VERSION_CACHE,
         "actualizado": ahora.isoformat(timespec="minutes"),
         "mercados": _resumir_mercados(mercados),
-        "torneos": _elegir_torneos(torneos),
+        "torneos": nuevos,
     }
     _escribir(RUTA_CACHE, cache)
     print(f"  oddspapi: catálogo renovado ({len(cache['torneos'])} ligas con torneo)")
@@ -254,7 +258,8 @@ def _elegir_torneos(torneos):
                 if slug.endswith("-w") or "-w-" in slug:
                     continue
                 if liga in ("Copas", "Copas nacionales"):
-                    if any(x in slug for x in ("women", "u17", "u19", "u20", "u21", "youth", "qualif")):
+                    if any(x in slug for x in ("women", "u17", "u19", "u20", "u21", "youth", "qualif", "primavera", "junior",
+                                               "premier-league-cup", "national-league")) or "amateur" in cat:
                         continue
                 elif liga != "Selecciones" and any(x in slug for x in EXCLUIR):
                     continue
@@ -265,7 +270,7 @@ def _elegir_torneos(torneos):
             continue
         cands.sort(key=lambda t: -((t.get("futureFixtures") or 0) + (t.get("upcomingFixtures") or 0)))
         # Colombia y México tienen Apertura y Clausura como torneos distintos: se piden los dos
-        tope = cands if liga in ("Selecciones", "Copas", "Copas nacionales") else cands[:2] if liga in ("Liga BetPlay", "México", "Argentina") else cands[:1]
+        tope = cands if liga in ("Selecciones", "Copas", "Copas nacionales") else cands[:3] if liga in ("Liga BetPlay", "México", "Argentina") else cands[:1]
         elegidos[liga] = [{"id": t["tournamentId"], "slug": t.get("tournamentSlug"), "pais": t.get("categorySlug")}
                           for t in tope if (t.get("futureFixtures") or 0) + (t.get("upcomingFixtures") or 0) > 0 or liga not in ("Selecciones", "Copas", "Copas nacionales")]
     return elegidos
