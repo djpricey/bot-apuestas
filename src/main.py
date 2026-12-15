@@ -180,6 +180,16 @@ def main():
                 if l:
                     ligas_bp[l] = ligas_bp.get(l, 0) + 1
         print(f"  BetPlay: ligas con partidos en 48 h: {ligas_bp}")
+        # Lista de partidos desde BetPlay: reemplaza a API-Football (suspendida) y al fixtures.csv viejo
+        try:
+            from . import proximos_bp
+            bp = proximos_bp.proximos(lista_bp, res, ahora)
+            if not bp.empty:
+                prox = pd.concat([prox, bp], ignore_index=True) if not prox.empty else bp.reset_index(drop=True)
+                prox = prox.drop_duplicates(subset=["liga", "fecha", "home", "away"], keep="first").reset_index(drop=True)
+                print(f"  {len(prox)} partidos próximos con la lista de BetPlay")
+        except Exception as e:  # noqa: BLE001
+            print("  BetPlay → bot: no se pudo armar la lista", repr(e)[:200])
     except Exception as e:  # noqa: BLE001
         print("  BetPlay: no se pudo leer la lista de partidos", repr(e)[:150])
     try:
