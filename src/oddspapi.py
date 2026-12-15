@@ -29,7 +29,7 @@ SALIDA = os.path.join(os.path.dirname(__file__), "..", "docs", "data")
 RUTA_CACHE = os.path.join(SALIDA, "oddspapi_cache.json")
 RUTA_USO = os.path.join(SALIDA, "oddspapi_uso.json")
 RUTA_EQUIPOS = os.path.join(SALIDA, "oddspapi_equipos.json")
-VERSION_CACHE = 4
+VERSION_CACHE = 5
 
 # liga interna -> (país/categoría, palabras del torneo). Se busca en el catálogo de OddsPapi.
 TORNEOS = {
@@ -51,11 +51,17 @@ TORNEOS = {
     "Escocia": [("scotland", ("premiership",))],
     "Copas": [("international-clubs", ("libertadores", "sudamericana", "champions-league", "europa-league",
                                         "conference-league", "recopa"))],
+    # Copas nacionales (Copa del Rey, Coppa, Copa de la Liga, FA Cup, Pokal...): el bot no las modela,
+    # pero sus cuotas de Pinnacle sirven para comparar con BetPlay (antes se quedaban sin referencia)
+    "Copas nacionales": [("spain", ("copa-del-rey",)), ("italy", ("coppa-italia",)),
+                         ("england", ("efl-cup", "league-cup", "carabao-cup", "fa-cup")), ("germany", ("dfb-pokal",)),
+                         ("france", ("coupe-de-france",)), ("netherlands", ("knvb", "beker")), ("portugal", ("taca-de-portugal",)),
+                         ("colombia", ("copa-colombia", "copa-betplay"))],
     "Selecciones": [("international", ("nations-league", "world-cup-qualification", "friendl",
                                        "copa-america", "uefa-euro", "european-championship", "africa-cup", "gold-cup", "asian-cup"))],
 }
 # Orden de prioridad cuando no alcanza la cuota del día
-PRIORIDAD = ["Copas", "Liga BetPlay", "Selecciones", "Brasil", "Argentina", "México", "Premier League", "LaLiga",
+PRIORIDAD = ["Copas", "Liga BetPlay", "Copas nacionales", "Selecciones", "Brasil", "Argentina", "México", "Premier League", "LaLiga",
              "Serie A", "Bundesliga", "Ligue 1", "MLS", "Portugal", "Eredivisie", "Championship",
              "Bélgica", "Turquía", "Escocia"]
 EXCLUIR = ("women", "femen", "u17", "u18", "u19", "u20", "u21", "u23", "youth", "reserve", "serie-b", "primera-b",
@@ -85,6 +91,9 @@ def _escribir(ruta, datos):
 # Para cuando no hay lista de partidos del bot (API-Football caída): reconocer la liga de un partido de BetPlay
 _REGLAS_BP = [
     ("Copas", (("champions league",), ("europa league",), ("conference league",), ("libertadores",), ("sudamericana",))),
+    ("Copas nacionales", (("copa del rey",), ("coppa italia",), ("copa efl",), ("efl cup",), ("carabao",), ("fa cup",),
+                          ("dfb",), ("coupe de france",), ("knvb",), ("taça de portugal",), ("taca de portugal",),
+                          ("copa betplay",), ("copa colombia",))),
     ("Liga BetPlay", (("colombia", "betplay"), ("colombia", "primera a"))),
     ("Brasil", (("brasil", "serie a"), ("brasileir",))),
     ("Argentina", (("argentina", "liga profesional"), ("argentina", "primera división"), ("argentina", "primera division"))),
@@ -102,8 +111,8 @@ _REGLAS_BP = [
     ("Turquía", (("süper lig",), ("super lig",))),
     ("Escocia", (("escocia", "premiership"), ("scotland", "premiership"))),
 ]
-_NO_BP = ("challenger", "2. lig", "2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women", "copa del rey",
-          "fa cup", "coppa", "dfb", "coupe", "taça", "reserv")
+_NO_BP = ("challenger", "2. lig", "2. bundesliga", "laliga 2", "la liga 2", "serie b", "ligue 2", "sub-", "u21", "u23", "femen", "women",
+          "reserv", "trofeo", "supercopa", "supercoppa")
 
 
 def liga_de_betplay(ev):
@@ -244,7 +253,7 @@ def _elegir_torneos(torneos):
                     continue
                 if slug.endswith("-w") or "-w-" in slug:
                     continue
-                if liga == "Copas":
+                if liga in ("Copas", "Copas nacionales"):
                     if any(x in slug for x in ("women", "u17", "u19", "u20", "u21", "youth", "qualif")):
                         continue
                 elif liga != "Selecciones" and any(x in slug for x in EXCLUIR):
@@ -256,9 +265,9 @@ def _elegir_torneos(torneos):
             continue
         cands.sort(key=lambda t: -((t.get("futureFixtures") or 0) + (t.get("upcomingFixtures") or 0)))
         # Colombia y México tienen Apertura y Clausura como torneos distintos: se piden los dos
-        tope = cands if liga in ("Selecciones", "Copas") else cands[:2] if liga in ("Liga BetPlay", "México", "Argentina") else cands[:1]
+        tope = cands if liga in ("Selecciones", "Copas", "Copas nacionales") else cands[:2] if liga in ("Liga BetPlay", "México", "Argentina") else cands[:1]
         elegidos[liga] = [{"id": t["tournamentId"], "slug": t.get("tournamentSlug"), "pais": t.get("categorySlug")}
-                          for t in tope if (t.get("futureFixtures") or 0) + (t.get("upcomingFixtures") or 0) > 0 or liga not in ("Selecciones", "Copas")]
+                          for t in tope if (t.get("futureFixtures") or 0) + (t.get("upcomingFixtures") or 0) > 0 or liga not in ("Selecciones", "Copas", "Copas nacionales")]
     return elegidos
 
 

@@ -117,7 +117,8 @@ def descargar_proximos():
             mapa = {"Argentina": "Argentina", "Brazil": "Brasil", "Mexico": "México", "USA": "MLS"}
             for pais, nombre in mapa.items():
                 partes.append(normalizar(raw[raw["Country"] == pais], nombre))
-    if not partes:
+    partes = [x for x in partes if not x.empty and "fecha" in x.columns]
+    if not partes:  # fixtures.csv viejo o sin partidos de nuestras ligas: sin esto la corrida se caía (KeyError 'fecha')
         return pd.DataFrame()
     return pd.concat(partes, ignore_index=True).sort_values("fecha").reset_index(drop=True)
 
