@@ -278,3 +278,13 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - Árbitros con promedio alto esta semana: Soto Grado 5.2 (LaLiga), David Silva 6.86 (Portugal). BetPlay no ofrecía tarjetas en Benfica–Braga.
 - Publicar la página: Artifact read (sin path) guarda el HTML; hay que leer las 643 líneas y publicarlo como file_path con files {"data.json": ...}. Solo files sin file_path es rechazado.
 - Martes 15: sale la soñadora mar–jue (Champions/EL/Conference + Copa del Rey, Coppa, EFL).
+
+## 15-dic (corrida de la 1 a. m.)
+- Liquidado 14-dic: confianza 1/2 (Espanyol u3.5 ✅ 1-1, Juventus gana ❌ 1-2), valor Juve u19.5 remates ✅ (13), combinada ❌. Escalón A Espanyol ✅ y alternativa Juve–Monza u31.5 remates ✅ (18). Sombra: Hull o1.5 ✅, Benfica ✅, Atalanta u4.5 tarjetas ✅ (2), Gaziantep +4.5 córners ❌ (1).
+- Sin Pinnacle para el martes (OddsPapi solo trajo Bucaramanga–Santa Fe del 16; API-Football sigue suspendida). Análisis con BetPlay ("@24" + "todo:" por nombres) y ESPN.
+- Picks 15-dic: confianza (experimental) City–Bradford más de 8.5 córners @1.34 (76 %); valor Al Hazem más de 2.5 córners @1.58 (66 %). Escalón A reto nuevo = Al Hazem +2.5 córners (20 mil), sin B en rango. Combinada corta 3 patas @2.96 (Al Hazem córners, Stellenbosch–Milford u2.5, City +8.5 córners).
+- La soñadora mar–jue NO salió (revisor tumbó Barça −1.5, Kaizer gana, PSG −1.5 y Atlético −1.5 con datos). Mañana (16-dic): soñadora B con miércoles y jueves; para el jueves correr "lista@48" y rutas de Copa del Rey/Coppa/EFL.
+- Pendiente liquidar el 16-dic: lo anterior + sombra (Barça −1.5, Kaizer gana, Qadsiah gana, Bradford u3.5 córners; escalera sombra City +8.5 córners y Stellenbosch u2.5) y el miércoles PSG −1.5, Atlético −1.5.
+- Lección: el revisor contó mal "más de 2.5" (tomó 3 como fallo). Al darle rachas, escribir ya cuántos pasan la línea (X de N) para que no las recuente.
+- Error de precio del 16-dic: Bucaramanga–Santa Fe empate @3.30 vs Pinnacle 31.7 % (+4.6 %). Bucaramanga ganó la ida 0-2.
+- Escalera: 1.25–1.34 se usó el 14-dic (Espanyol 1.26): el 15-dic no se permitió otro escalón en ese tramo (regla 17).
