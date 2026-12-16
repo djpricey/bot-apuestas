@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T00:56-05:00",
+ "actualizado": "2026-12-16T01:52-05:00",
  "revisados": 32,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -1057,6 +1057,33 @@
    }
   },
   {
+   "inicio": "2026-12-16 05:00",
+   "liga": "Japón J1",
+   "partido": "Gamba Osaka - Kashiwa Reysol",
+   "mercado": "Total de Tiros de Esquina a favor de Kashiwa Reysol",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.62,
+   "esperado": 6.63,
+   "prob": 0.723,
+   "cuota_minima": 1.44,
+   "ventaja": 0.17,
+   "kelly": 0.275,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.11,
+     "corners_contra": 6.0,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 5.88,
+     "corners_contra": 4.88,
+     "n": 8
+    }
+   }
+  },
+  {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
    "partido": "FK Baumit Jablonec - Iberia 1999",
@@ -1242,33 +1269,6 @@
      "corners": 3.3,
      "corners_contra": 5.3,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-16 05:00",
-   "liga": "Japón J1",
-   "partido": "Gamba Osaka - Kashiwa Reysol",
-   "mercado": "Total de Tiros de Esquina a favor de Kashiwa Reysol",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.6,
-   "esperado": 6.63,
-   "prob": 0.723,
-   "cuota_minima": 1.44,
-   "ventaja": 0.156,
-   "kelly": 0.26,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.11,
-     "corners_contra": 6.0,
-     "n": 9
-    },
-    "visita_fuera": {
-     "corners": 5.88,
-     "corners_contra": 4.88,
-     "n": 8
     }
    }
   },
@@ -2812,33 +2812,6 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:45",
-   "liga": "Portugal",
-   "partido": "Benfica - CD Tondela",
-   "mercado": "Total de Tiros de Esquina a favor de CD Tondela",
-   "seleccion": "Más de 2.5",
-   "cuota": 2.04,
-   "esperado": 3.02,
-   "prob": 0.528,
-   "cuota_minima": 1.97,
-   "ventaja": 0.078,
-   "kelly": 0.075,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 10.1,
-     "corners_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
    "partido": "Panathinaikos - Brighton",
@@ -3325,6 +3298,33 @@
    }
   },
   {
+   "inicio": "2026-12-17 15:45",
+   "liga": "Portugal",
+   "partido": "Benfica - CD Tondela",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.34,
+   "esperado": 9.81,
+   "prob": 0.792,
+   "cuota_minima": 1.31,
+   "ventaja": 0.061,
+   "kelly": 0.178,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 10.1,
+     "corners_contra": 2.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 4.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
    "partido": "Ajax - Getafe",
@@ -3402,33 +3402,6 @@
      "corners": 3.2,
      "corners_contra": 4.6,
      "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:45",
-   "liga": "Portugal",
-   "partido": "Benfica - CD Tondela",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 11.5",
-   "cuota": 1.5,
-   "esperado": 9.81,
-   "prob": 0.707,
-   "cuota_minima": 1.47,
-   "ventaja": 0.06,
-   "kelly": 0.12,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 10.1,
-     "corners_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.8,
-     "n": 10
     }
    }
   },
