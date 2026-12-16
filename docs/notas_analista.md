@@ -28,6 +28,7 @@ Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Vo
    - Preferir mercados de conteo con colchón (córners, remates, faltas) y favoritos claros con plantilla completa. Goles "más de 1.5/2.5" solo si ambos equipos vienen con partidos abiertos comprobados en ese contexto.
    - En el reporte: el escalón, la razón de juego en 2–3 líneas y **"lo que lo puede tumbar"** en una línea (ej. "Elche contra equipos de arriba suele quedar 1-0 o 0-0").
    - Picks y soñadora como siempre; errores de cuota aparte, en su aviso.
+18. **Copas con rotación (16-dic, Palace–Sunderland más de 23.5 remates perdió: 17).** Si un equipo sale con suplentes o juveniles (copa nacional, partido antes de un clásico de liga), NO uses sus promedios de remates, córners ni goles del primer equipo para mercados de conteo "más de": los suplentes rematan y presionan menos y el partido se vuelve lento. En esos partidos el escalón va por resultado (empate no apuesta / doble oportunidad del que rota menos) o se busca en otro partido. Si BetPlay SUBE la línea tras salir las alineaciones, no la persigas con datos viejos.
 # >>> FIN REGLAS VIGENTES <<<
 
 # Notas del analista (leer antes de cada corrida)
