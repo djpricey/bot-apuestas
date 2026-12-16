@@ -681,6 +681,56 @@
    "resultado": "",
    "ganancia": 0.0,
    "creada": "2026-12-16T00:56-05:00"
+  },
+  {
+   "id": "2026-12-16|Copas nacionales|SC Vianense|CD Mafra|ERR|1X",
+   "origen": "error_precio",
+   "fecha": "2026-12-16",
+   "inicio": "2026-12-16T09:00-05:00",
+   "liga": "Copas nacionales",
+   "local": "SC Vianense",
+   "visita": "CD Mafra",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "1X",
+   "clave": [
+    "dc",
+    "OT_ONE_OR_CROSS",
+    null
+   ],
+   "cuota": 1.86,
+   "prob": 0.638,
+   "ev": 0.187,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-16T08:17-05:00"
+  },
+  {
+   "id": "2026-12-16|Copas nacionales|Crystal Palace|Sunderland AFC|ERR|Menos de 1.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-16",
+   "inicio": "2026-12-16T14:30-05:00",
+   "liga": "Copas nacionales",
+   "local": "Crystal Palace",
+   "visita": "Sunderland AFC",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    1.5
+   ],
+   "cuota": 3.6,
+   "prob": 0.293,
+   "ev": 0.055,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-16T08:17-05:00"
   }
  ],
  "resumen": {
@@ -689,7 +739,7 @@
   "roi": -0.2528,
   "cerradas": 29,
   "ganadas": 8,
-  "pendientes": 2,
+  "pendientes": 4,
   "por_origen": {
    "modelo": {
     "ganancia": -2.06,
@@ -703,9 +753,9 @@
     "roi": -0.7091,
     "cerradas": 11,
     "ganadas": 1,
-    "pendientes": 2
+    "pendientes": 4
    }
   }
  },
- "actualizado": "2026-12-16T01:52-05:00"
+ "actualizado": "2026-12-16T08:17-05:00"
 }
