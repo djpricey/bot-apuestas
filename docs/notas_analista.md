@@ -295,3 +295,13 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - El bot ahora arma su lista de partidos desde BetPlay (src/proximos_bp.py) porque API-Football sigue suspendida y fixtures.csv viene vacío. Si un partido de liga del modelo no aparece en hoy.json, mira en el log "BetPlay → bot: partidos sin emparejar nombres" y agrega el alias en ALIAS_BP.
 - OddsPapi ahora incluye "Copas nacionales" (Copa del Rey, Coppa, EFL, KNVB, Pokal, Coupe, Taça, FA Cup). Catálogo curado a mano el 15-dic (versión 5); el cupo sigue siendo ~7 consultas al día.
 - La corrida de las 4:23 p. m. del 15-dic se cayó (KeyError 'fecha'): arreglado.
+
+## 16-dic (corrida de la 1:55 a. m.)
+- 15-dic ya estaba liquidado (corrida de la noche). Sin reto activo en la base: el reto de Al Hazem del 15-dic no se registró.
+- 56 partidos en BetPlay hoy; Pinnacle para 17 (copas + final de Colombia). Goles/1X2 contra Pinnacle: todo entre −2 % y −13 %.
+- Picks 16-dic: confianza PSG–Sundowns u4.5 @1.42 (72 %), Liverpool–Bournemouth o24.5 remates @1.44 (70 %, exp.), Palace–Sunderland o22.5 remates @1.38 (70 %, exp.). Valor: Bucaramanga–Santa Fe empate @3.40 (Pinnacle 31.6 %). Escalera (reto nuevo, 20 mil): A PSG u4.5 → B Palace o22.5 remates (alt. Liverpool o24.5 remates). Soñadora B mié–jue 8 patas @19.3 (~3.6 %).
+- Pendiente liquidar el 17-dic: todo lo anterior + sombra del 16 (Nassr o2.5, Sundowns +1.5 a puerta, Fiorentina +2.5 córners, Buca–SF +4.5 tarjetas, Richards Bay +2.5 córners, Bournemouth marca). La soñadora se liquida el viernes 18 (patas del jueves: Excelsior '31 marca, Lugano–STVV o2.5).
+- Horas en duda (BetPlay vs prensa): Al Feiha–Al Nassr 11:00 vs 12:30; Napoli–Fiorentina 3:00 vs 2:00 p. m.; Excelsior '31–NEC 12:45 vs 11:45 a. m.
+- Lección de método: el log "todo:@19" de cuotas_ahora trae TODOS los mercados de todos los partidos del día en una sola corrida (56 partidos, ~8000 líneas, 3 min). Usarlo en vez de rutas por liga. Los mercados de jugador salen sin nombre (inservibles).
+- Remates totales (Opta) son buen mercado de escalón: líneas con colchón de 5–8 remates sobre lo esperado y rachas 7/8. Ojo a rotaciones de copa.
+- Scripts de esta corrida (scratchpad): parse.py (log → ev.json), model.py/scan.py (Poisson ajustado a Pinnacle sobre todos los mercados de goles), props.py (córners/tarjetas/remates/tiros a puerta con ESPN casa/fuera + binomial negativa + BetPlay sin margen), eq.py, curado.py, build.py, report.py.
