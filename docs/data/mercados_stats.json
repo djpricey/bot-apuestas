@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-16T15:09-05:00",
- "revisados": 24,
+ "actualizado": "2026-12-17T00:56-05:00",
+ "revisados": 39,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -36,11 +36,11 @@
    "partido": "Ajax - Getafe",
    "mercado": "Número total de tiros por parte de Getafe (Resuelta usando Opta Data)",
    "seleccion": "Más de 9.5",
-   "cuota": 1.82,
+   "cuota": 1.83,
    "esperado": 22.07,
    "prob": 0.986,
    "cuota_minima": 1.06,
-   "ventaja": 0.794,
+   "ventaja": 0.804,
    "kelly": 0.968,
    "clave": "tiros",
    "lado": "v",
@@ -90,12 +90,12 @@
    "partido": "Ajax - Getafe",
    "mercado": "Paradas del Portero - Ajax (Resuelta usando Opta Data)",
    "seleccion": "Más de 2.5",
-   "cuota": 1.94,
+   "cuota": 1.95,
    "esperado": 5.02,
    "prob": 0.831,
    "cuota_minima": 1.25,
-   "ventaja": 0.612,
-   "kelly": 0.651,
+   "ventaja": 0.62,
+   "kelly": 0.653,
    "clave": "atajadas",
    "lado": "l",
    "datos": {
@@ -144,12 +144,12 @@
    "partido": "Panathinaikos - Brighton",
    "mercado": "Número total de tiros por parte de Panathinaikos (Resuelta usando Opta Data)",
    "seleccion": "Menos de 13.5",
-   "cuota": 1.61,
+   "cuota": 1.6,
    "esperado": 7.57,
    "prob": 0.932,
    "cuota_minima": 1.12,
-   "ventaja": 0.5,
-   "kelly": 0.82,
+   "ventaja": 0.491,
+   "kelly": 0.818,
    "clave": "tiros",
    "lado": "l",
    "datos": {
@@ -162,6 +162,60 @@
      "tiros": 24.2,
      "tiros_contra": 6.2,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Número total de tiros por parte de SC Telstar (Resuelta usando Opta Data)",
+   "seleccion": "Más de 15.5",
+   "cuota": 1.65,
+   "esperado": 23.48,
+   "prob": 0.899,
+   "cuota_minima": 1.16,
+   "ventaja": 0.484,
+   "kelly": 0.745,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 14.8,
+     "tiros_contra": 12.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 8.38,
+     "tiros_contra": 25.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:30",
+   "liga": "Bundesliga",
+   "partido": "Bayern Múnich - Werder Bremen",
+   "mercado": "Número total de tiros por parte de Bayern Múnich (Resuelta usando Opta Data)",
+   "seleccion": "Más de 19.5",
+   "cuota": 1.66,
+   "esperado": 27.29,
+   "prob": 0.872,
+   "cuota_minima": 1.19,
+   "ventaja": 0.448,
+   "kelly": 0.678,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 23.7,
+     "tiros_contra": 10.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 12.0,
+     "tiros_contra": 18.4,
+     "n": 10
     }
    }
   },
@@ -225,12 +279,12 @@
    "partido": "Inter Club d'Escaldes - AGF Aarhus",
    "mercado": "Total de tarjetas - Inter Club d'Escaldes",
    "seleccion": "Menos de 2.5",
-   "cuota": 1.95,
+   "cuota": 1.96,
    "esperado": 1.86,
    "prob": 0.714,
    "cuota_minima": 1.46,
-   "ventaja": 0.392,
-   "kelly": 0.412,
+   "ventaja": 0.399,
+   "kelly": 0.415,
    "clave": "tarjetas",
    "lado": "l",
    "datos": {
@@ -247,56 +301,29 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Borac Banja Luka - Riga FC",
-   "mercado": "Total de tiros a puerta por parte de Riga FC (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.8,
-   "esperado": 5.62,
-   "prob": 0.763,
-   "cuota_minima": 1.36,
-   "ventaja": 0.373,
-   "kelly": 0.466,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "inicio": "2026-12-17 11:00",
+   "liga": "Arabia Saudita",
+   "partido": "Al Hilal - Abha",
+   "mercado": "Total de Tiros de Esquina a favor de Al Hilal",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.48,
+   "esperado": 5.27,
+   "prob": 0.916,
+   "cuota_minima": 1.14,
+   "ventaja": 0.355,
+   "kelly": 0.74,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.8,
-     "tiros_puerta_contra": 6.0,
-     "n": 5
+     "corners": 7.67,
+     "corners_contra": 2.5,
+     "n": 6
     },
     "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "S.C. Braga - FK Egnatia",
-   "mercado": "Total de tarjetas - FK Egnatia",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.08,
-   "esperado": 2.08,
-   "prob": 0.655,
-   "cuota_minima": 1.59,
-   "ventaja": 0.363,
-   "kelly": 0.336,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 2.2,
-     "n": 5
+     "corners": 2.83,
+     "corners_contra": 3.67,
+     "n": 6
     }
    }
   },
@@ -330,6 +357,33 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "FK Baumit Jablonec - Iberia 1999",
+   "mercado": "Total de tiros a puerta por parte de FK Baumit Jablonec (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.45,
+   "esperado": 3.47,
+   "prob": 0.92,
+   "cuota_minima": 1.13,
+   "ventaja": 0.334,
+   "kelly": 0.742,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 5.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.0,
+     "tiros_puerta_contra": 5.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "AS Mónaco - Lincoln Red IMPS FC",
    "mercado": "Total de tarjetas - AS Mónaco",
    "seleccion": "Más de 1.5",
@@ -350,60 +404,6 @@
     "visita_fuera": {
      "tarjetas": 1.2,
      "tarjetas_contra": 3.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FK Baumit Jablonec - Iberia 1999",
-   "mercado": "Total de tiros a puerta por parte de FK Baumit Jablonec (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.44,
-   "esperado": 3.47,
-   "prob": 0.92,
-   "cuota_minima": 1.13,
-   "ventaja": 0.325,
-   "kelly": 0.738,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 5.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.0,
-     "tiros_puerta_contra": 5.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Atalanta - Mjällby AIF",
-   "mercado": "Total de tiros a puerta por parte de Mjällby AIF (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.41,
-   "esperado": 5.08,
-   "prob": 0.936,
-   "cuota_minima": 1.11,
-   "ventaja": 0.319,
-   "kelly": 0.779,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.4,
-     "tiros_puerta_contra": 4.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 2.6,
      "n": 5
     }
    }
@@ -436,28 +436,55 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Nordsjælland - KuPS",
-   "mercado": "Total de tiros a puerta por parte de FC Nordsjælland (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.44,
-   "esperado": 5.1,
-   "prob": 0.907,
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de Faltas Cometidas por Frosinone (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.45,
+   "esperado": 16.74,
+   "prob": 0.905,
    "cuota_minima": 1.15,
-   "ventaja": 0.306,
-   "kelly": 0.694,
-   "clave": "tiros_puerta",
+   "ventaja": 0.313,
+   "kelly": 0.695,
+   "clave": "faltas",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 3.6,
-     "tiros_puerta_contra": 5.4,
+     "faltas": 16.25,
+     "faltas_contra": 12.38,
+     "n": 8
+    },
+    "visita_fuera": {
+     "faltas": 11.7,
+     "faltas_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Atalanta - Mjällby AIF",
+   "mercado": "Total de tiros a puerta por parte de Mjällby AIF (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.4,
+   "esperado": 5.08,
+   "prob": 0.936,
+   "cuota_minima": 1.11,
+   "ventaja": 0.31,
+   "kelly": 0.775,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.4,
+     "tiros_puerta_contra": 4.6,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 3.2,
-     "tiros_puerta_contra": 7.6,
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 2.6,
      "n": 5
     }
    }
@@ -492,42 +519,15 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "KAA Gent - Brann",
-   "mercado": "Total de Tiros de Esquina a favor de Brann",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.48,
-   "esperado": 6.76,
-   "prob": 0.863,
-   "cuota_minima": 1.2,
-   "ventaja": 0.277,
-   "kelly": 0.578,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.4,
-     "corners_contra": 5.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.8,
-     "corners_contra": 4.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
    "partido": "FK Baumit Jablonec - Iberia 1999",
    "mercado": "Total de tarjetas - Iberia 1999",
    "seleccion": "Menos de 2.5",
-   "cuota": 1.72,
+   "cuota": 1.75,
    "esperado": 1.76,
    "prob": 0.742,
    "cuota_minima": 1.4,
-   "ventaja": 0.276,
-   "kelly": 0.384,
+   "ventaja": 0.299,
+   "kelly": 0.398,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -540,6 +540,114 @@
      "tarjetas": 3.0,
      "tarjetas_contra": 2.8,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Nordsjælland - KuPS",
+   "mercado": "Total de tiros a puerta por parte de FC Nordsjælland (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.43,
+   "esperado": 5.1,
+   "prob": 0.907,
+   "cuota_minima": 1.15,
+   "ventaja": 0.296,
+   "kelly": 0.689,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.6,
+     "tiros_puerta_contra": 5.4,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.2,
+     "tiros_puerta_contra": 7.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Número total de tiros por parte de Willem II (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.75,
+   "esperado": 8.3,
+   "prob": 0.735,
+   "cuota_minima": 1.41,
+   "ventaja": 0.287,
+   "kelly": 0.382,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 14.8,
+     "tiros_contra": 12.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 8.38,
+     "tiros_contra": 25.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Total de tiros a puerta por parte de Lincoln Red IMPS FC (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.86,
+   "esperado": 2.63,
+   "prob": 0.686,
+   "cuota_minima": 1.52,
+   "ventaja": 0.275,
+   "kelly": 0.32,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 4.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 1.8,
+     "tiros_puerta_contra": 7.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de tiros a puerta por parte de SC Telstar (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.58,
+   "esperado": 7.03,
+   "prob": 0.805,
+   "cuota_minima": 1.29,
+   "ventaja": 0.271,
+   "kelly": 0.467,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.38,
+     "tiros_puerta_contra": 8.5,
+     "n": 8
     }
    }
   },
@@ -566,33 +674,6 @@
     "visita_fuera": {
      "tiros_puerta": 5.4,
      "tiros_puerta_contra": 3.8,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "S.C. Braga - FK Egnatia",
-   "mercado": "Total de tiros a puerta por parte de S.C. Braga (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.52,
-   "esperado": 5.22,
-   "prob": 0.825,
-   "cuota_minima": 1.26,
-   "ventaja": 0.254,
-   "kelly": 0.488,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.4,
-     "tiros_puerta_contra": 3.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.8,
-     "tiros_puerta_contra": 4.4,
      "n": 5
     }
    }
@@ -630,12 +711,12 @@
    "partido": "KAA Gent - Brann",
    "mercado": "Total de tiros a puerta por parte de Brann (Resuelta usando Opta Data)",
    "seleccion": "Más de 3.5",
-   "cuota": 1.93,
+   "cuota": 1.92,
    "esperado": 4.69,
    "prob": 0.644,
    "cuota_minima": 1.62,
-   "ventaja": 0.243,
-   "kelly": 0.261,
+   "ventaja": 0.236,
+   "kelly": 0.257,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -681,6 +762,33 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Total de Tiros de Esquina a favor de Lincoln Red IMPS FC",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.97,
+   "esperado": 2.33,
+   "prob": 0.625,
+   "cuota_minima": 1.66,
+   "ventaja": 0.231,
+   "kelly": 0.239,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.0,
+     "corners_contra": 7.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 0.8,
+     "corners_contra": 9.8,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "FC Midtjylland - Hajduk Split",
    "mercado": "Total de Tiros de Esquina a favor de FC Midtjylland",
    "seleccion": "Menos de 7.5",
@@ -708,26 +816,53 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FC Midtjylland - Hajduk Split",
-   "mercado": "Total de tarjetas - Hajduk Split",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.75,
-   "esperado": 1.92,
-   "prob": 0.699,
-   "cuota_minima": 1.49,
-   "ventaja": 0.223,
-   "kelly": 0.297,
+   "partido": "KAA Gent - Brann",
+   "mercado": "Total de Tiros de Esquina a favor de Brann",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.42,
+   "esperado": 6.76,
+   "prob": 0.863,
+   "cuota_minima": 1.2,
+   "ventaja": 0.226,
+   "kelly": 0.537,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.4,
+     "corners_contra": 5.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 6.8,
+     "corners_contra": 4.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "S.C. Braga - FK Egnatia",
+   "mercado": "Total de tarjetas - FK Egnatia",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.45,
+   "esperado": 2.08,
+   "prob": 0.842,
+   "cuota_minima": 1.23,
+   "ventaja": 0.222,
+   "kelly": 0.492,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 1.2,
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.8,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 2.8,
-     "tarjetas_contra": 2.0,
+     "tarjetas": 2.4,
+     "tarjetas_contra": 2.2,
      "n": 5
     }
    }
@@ -789,15 +924,123 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "FC Midtjylland - Hajduk Split",
+   "mercado": "Total de tarjetas - Hajduk Split",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.74,
+   "esperado": 1.92,
+   "prob": 0.699,
+   "cuota_minima": 1.49,
+   "ventaja": 0.216,
+   "kelly": 0.292,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 1.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.8,
+     "tarjetas_contra": 2.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Nordsjælland - KuPS",
+   "mercado": "Total de tarjetas - FC Nordsjælland",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.76,
+   "esperado": 2.39,
+   "prob": 0.69,
+   "cuota_minima": 1.51,
+   "ventaja": 0.214,
+   "kelly": 0.282,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.6,
+     "tarjetas_contra": 2.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de Faltas Cometidas (Resuelta usando Opta Data)",
+   "seleccion": "Más de 23.5",
+   "cuota": 1.46,
+   "esperado": 29.08,
+   "prob": 0.827,
+   "cuota_minima": 1.26,
+   "ventaja": 0.208,
+   "kelly": 0.451,
+   "clave": "faltas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "faltas": 16.25,
+     "faltas_contra": 12.38,
+     "n": 8
+    },
+    "visita_fuera": {
+     "faltas": 11.7,
+     "faltas_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Ajax - Getafe",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.36,
+   "esperado": 4.03,
+   "prob": 0.886,
+   "cuota_minima": 1.17,
+   "ventaja": 0.205,
+   "kelly": 0.569,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.4,
+     "tarjetas_contra": 2.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 3.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "CSKA Sofia - Thun",
    "mercado": "Total de tiros a puerta por parte de Thun (Resuelta usando Opta Data)",
    "seleccion": "Más de 3.5",
-   "cuota": 1.66,
+   "cuota": 1.64,
    "esperado": 5.37,
    "prob": 0.734,
    "cuota_minima": 1.42,
-   "ventaja": 0.218,
-   "kelly": 0.331,
+   "ventaja": 0.204,
+   "kelly": 0.318,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -809,60 +1052,6 @@
     "visita_fuera": {
      "tiros_puerta": 4.0,
      "tiros_puerta_contra": 6.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Midtjylland - Hajduk Split",
-   "mercado": "Total de tiros a puerta por parte de FC Midtjylland (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.46,
-   "esperado": 4.36,
-   "prob": 0.831,
-   "cuota_minima": 1.25,
-   "ventaja": 0.213,
-   "kelly": 0.463,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.2,
-     "tiros_puerta_contra": 5.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 3.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "AS Mónaco - Lincoln Red IMPS FC",
-   "mercado": "Total de Tiros de Esquina a favor de Lincoln Red IMPS FC",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.93,
-   "esperado": 2.33,
-   "prob": 0.625,
-   "cuota_minima": 1.66,
-   "ventaja": 0.206,
-   "kelly": 0.222,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.0,
-     "corners_contra": 7.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 0.8,
-     "corners_contra": 9.8,
      "n": 5
     }
    }
@@ -924,54 +1113,54 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FC Nordsjælland - KuPS",
-   "mercado": "Total de tarjetas - FC Nordsjælland",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.74,
-   "esperado": 2.39,
-   "prob": 0.69,
-   "cuota_minima": 1.51,
-   "ventaja": 0.201,
-   "kelly": 0.271,
-   "clave": "tarjetas",
+   "partido": "FC Midtjylland - Hajduk Split",
+   "mercado": "Total de tiros a puerta por parte de FC Midtjylland (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.44,
+   "esperado": 4.36,
+   "prob": 0.831,
+   "cuota_minima": 1.25,
+   "ventaja": 0.196,
+   "kelly": 0.446,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.6,
+     "tiros_puerta": 6.2,
+     "tiros_puerta_contra": 5.4,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 2.4,
+     "tiros_puerta": 3.4,
+     "tiros_puerta_contra": 3.6,
      "n": 5
     }
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Ajax - Getafe",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.35,
-   "esperado": 4.03,
-   "prob": 0.886,
-   "cuota_minima": 1.17,
-   "ventaja": 0.196,
-   "kelly": 0.56,
-   "clave": "tarjetas",
-   "lado": "t",
+   "inicio": "2026-12-18 14:30",
+   "liga": "Bundesliga",
+   "partido": "Bayern Múnich - Werder Bremen",
+   "mercado": "Número total de tiros por parte de Werder Bremen (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.62,
+   "esperado": 9.15,
+   "prob": 0.737,
+   "cuota_minima": 1.41,
+   "ventaja": 0.194,
+   "kelly": 0.312,
+   "clave": "tiros",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 2.2,
-     "n": 5
+     "tiros": 23.7,
+     "tiros_contra": 10.0,
+     "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 3.2,
-     "n": 5
+     "tiros": 12.0,
+     "tiros_contra": 18.4,
+     "n": 10
     }
    }
   },
@@ -1030,29 +1219,29 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "AS Mónaco - Lincoln Red IMPS FC",
-   "mercado": "Total de tiros a puerta por parte de Lincoln Red IMPS FC (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.73,
-   "esperado": 2.63,
-   "prob": 0.686,
-   "cuota_minima": 1.52,
-   "ventaja": 0.186,
-   "kelly": 0.255,
-   "clave": "tiros_puerta",
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eerste Divisie",
+   "partido": "FC Dordrecht - FC Den Bosch",
+   "mercado": "Total de Tiros de Esquina a favor de FC Den Bosch",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.67,
+   "esperado": 6.35,
+   "prob": 0.712,
+   "cuota_minima": 1.46,
+   "ventaja": 0.189,
+   "kelly": 0.283,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 4.2,
-     "n": 5
+     "corners": 5.0,
+     "corners_contra": 5.22,
+     "n": 9
     },
     "visita_fuera": {
-     "tiros_puerta": 1.8,
-     "tiros_puerta_contra": 7.4,
-     "n": 5
+     "corners": 6.89,
+     "corners_contra": 5.56,
+     "n": 9
     }
    }
   },
@@ -1080,33 +1269,6 @@
      "corners": 4.4,
      "corners_contra": 2.4,
      "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "League Two",
-   "partido": "Crewe Alexandra - Salford City FC",
-   "mercado": "Total de Tiros de Esquina a favor de Salford City FC",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.85,
-   "esperado": 5.76,
-   "prob": 0.639,
-   "cuota_minima": 1.63,
-   "ventaja": 0.183,
-   "kelly": 0.215,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.8,
-     "corners_contra": 6.5,
-     "n": 10
     }
    }
   },
@@ -1143,12 +1305,12 @@
    "partido": "S.C. Braga - FK Egnatia",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 5.5",
-   "cuota": 1.45,
+   "cuota": 1.46,
    "esperado": 3.85,
    "prob": 0.809,
    "cuota_minima": 1.29,
-   "ventaja": 0.173,
-   "kelly": 0.384,
+   "ventaja": 0.181,
+   "kelly": 0.393,
    "clave": "tarjetas",
    "lado": "t",
    "datos": {
@@ -1165,29 +1327,29 @@
    }
   },
   {
-   "inicio": "2026-12-17 11:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Hilal - Abha",
-   "mercado": "Total de Tiros de Esquina a favor de Al Hilal",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.28,
-   "esperado": 5.27,
-   "prob": 0.916,
-   "cuota_minima": 1.14,
-   "ventaja": 0.172,
-   "kelly": 0.614,
+   "inicio": "2026-12-18 14:45",
+   "liga": "League One",
+   "partido": "Cambridge United - Stevenage FC",
+   "mercado": "Total de Tiros de Esquina a favor de Stevenage FC",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.58,
+   "esperado": 3.33,
+   "prob": 0.74,
+   "cuota_minima": 1.4,
+   "ventaja": 0.17,
+   "kelly": 0.293,
    "clave": "corners",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 7.67,
-     "corners_contra": 2.5,
-     "n": 6
+     "corners": 8.0,
+     "corners_contra": 4.33,
+     "n": 9
     },
     "visita_fuera": {
-     "corners": 2.83,
-     "corners_contra": 3.67,
-     "n": 6
+     "corners": 2.8,
+     "corners_contra": 5.8,
+     "n": 10
     }
    }
   },
@@ -1214,6 +1376,60 @@
     "visita_fuera": {
      "corners": 1.6,
      "corners_contra": 5.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Número total de tiros por parte de Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Más de 14.5",
+   "cuota": 1.55,
+   "esperado": 18.93,
+   "prob": 0.753,
+   "cuota_minima": 1.38,
+   "ventaja": 0.167,
+   "kelly": 0.304,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.25,
+     "tiros_contra": 18.38,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros": 12.9,
+     "tiros_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 2.0,
+   "esperado": 6.29,
+   "prob": 0.582,
+   "cuota_minima": 1.79,
+   "ventaja": 0.163,
+   "kelly": 0.163,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 3.0,
+     "atajadas_contra": 2.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "atajadas": 4.6,
+     "atajadas_contra": 1.2,
      "n": 5
     }
    }
@@ -1248,60 +1464,6 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "AS Mónaco - Lincoln Red IMPS FC",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.6,
-   "esperado": 6.29,
-   "prob": 0.726,
-   "cuota_minima": 1.43,
-   "ventaja": 0.162,
-   "kelly": 0.27,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.0,
-     "atajadas_contra": 2.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "atajadas": 4.6,
-     "atajadas_contra": 1.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "AS Mónaco - Lincoln Red IMPS FC",
-   "mercado": "Total de tiros a puerta por parte de AS Mónaco (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.5,
-   "esperado": 6.52,
-   "prob": 0.774,
-   "cuota_minima": 1.34,
-   "ventaja": 0.161,
-   "kelly": 0.323,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 4.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 1.8,
-     "tiros_puerta_contra": 7.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
    "partido": "KAA Gent - Brann",
    "mercado": "Total de tarjetas",
    "seleccion": "Menos de 4.5",
@@ -1327,71 +1489,17 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FK Baumit Jablonec - Iberia 1999",
-   "mercado": "Total de tiros a puerta por parte de Iberia 1999 (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.88,
-   "esperado": 3.27,
-   "prob": 0.403,
-   "cuota_minima": 2.58,
-   "ventaja": 0.159,
-   "kelly": 0.085,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 5.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.0,
-     "tiros_puerta_contra": 5.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "KAA Gent - Brann",
-   "mercado": "Total de Tiros de Esquina a favor de KAA Gent",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.35,
-   "esperado": 4.63,
-   "prob": 0.856,
-   "cuota_minima": 1.21,
-   "ventaja": 0.156,
-   "kelly": 0.446,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.4,
-     "corners_contra": 5.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.8,
-     "corners_contra": 4.2,
-     "n": 5
-    }
-   }
-  },
-  {
    "inicio": "2026-12-17 11:00",
    "liga": "Arabia Saudita",
    "partido": "Al Hilal - Abha",
    "mercado": "Total de tiros a puerta por parte de Al Hilal (Resuelta usando Opta Data)",
    "seleccion": "Menos de 9.5",
-   "cuota": 1.32,
+   "cuota": 1.33,
    "esperado": 6.34,
    "prob": 0.871,
    "cuota_minima": 1.19,
-   "ventaja": 0.15,
-   "kelly": 0.469,
+   "ventaja": 0.159,
+   "kelly": 0.482,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
@@ -1408,28 +1516,163 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Nordsjælland - KuPS",
-   "mercado": "Total de tarjetas - KuPS",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.8,
-   "esperado": 2.14,
-   "prob": 0.639,
-   "cuota_minima": 1.63,
-   "ventaja": 0.15,
-   "kelly": 0.187,
-   "clave": "tarjetas",
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.53,
+   "esperado": 5.73,
+   "prob": 0.756,
+   "cuota_minima": 1.38,
+   "ventaja": 0.157,
+   "kelly": 0.296,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.6,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.2,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 25.5",
+   "cuota": 1.52,
+   "esperado": 30.17,
+   "prob": 0.757,
+   "cuota_minima": 1.37,
+   "ventaja": 0.151,
+   "kelly": 0.29,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 14.8,
+     "tiros_contra": 12.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 8.38,
+     "tiros_contra": 25.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Número total de tiros por parte de Brighton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 15.5",
+   "cuota": 1.79,
+   "esperado": 18.11,
+   "prob": 0.643,
+   "cuota_minima": 1.62,
+   "ventaja": 0.151,
+   "kelly": 0.191,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.2,
+     "tiros_contra": 9.4,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 2.4,
+     "tiros": 24.2,
+     "tiros_contra": 6.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "S.C. Braga - FK Egnatia",
+   "mercado": "Total de tiros a puerta por parte de S.C. Braga (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.28,
+   "esperado": 5.22,
+   "prob": 0.898,
+   "cuota_minima": 1.16,
+   "ventaja": 0.149,
+   "kelly": 0.533,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.4,
+     "tiros_puerta_contra": 3.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.8,
+     "tiros_puerta_contra": 4.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 11:00",
+   "liga": "Arabia Saudita",
+   "partido": "Al Hilal - Abha",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.4,
+   "esperado": 9.48,
+   "prob": 0.819,
+   "cuota_minima": 1.27,
+   "ventaja": 0.147,
+   "kelly": 0.368,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.67,
+     "corners_contra": 2.5,
+     "n": 6
+    },
+    "visita_fuera": {
+     "corners": 2.83,
+     "corners_contra": 3.67,
+     "n": 6
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FK Baumit Jablonec - Iberia 1999",
+   "mercado": "Total de tiros a puerta por parte de Iberia 1999 (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.85,
+   "esperado": 3.27,
+   "prob": 0.403,
+   "cuota_minima": 2.58,
+   "ventaja": 0.147,
+   "kelly": 0.08,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 5.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.0,
+     "tiros_puerta_contra": 5.4,
      "n": 5
     }
    }
@@ -1458,33 +1701,6 @@
      "corners": 6.2,
      "corners_contra": 3.8,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Número total de tiros por parte de Brighton (Resuelta usando Opta Data)",
-   "seleccion": "Más de 15.5",
-   "cuota": 1.78,
-   "esperado": 18.11,
-   "prob": 0.643,
-   "cuota_minima": 1.62,
-   "ventaja": 0.144,
-   "kelly": 0.185,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 19.2,
-     "tiros_contra": 9.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros": 24.2,
-     "tiros_contra": 6.2,
-     "n": 5
     }
    }
   },
@@ -1518,27 +1734,108 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Borac Banja Luka - Riga FC",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.02,
-   "esperado": 7.2,
-   "prob": 0.564,
-   "cuota_minima": 1.84,
-   "ventaja": 0.139,
-   "kelly": 0.136,
-   "clave": "atajadas",
-   "lado": "t",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Total de tiros a puerta por parte de AS Mónaco (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.33,
+   "esperado": 6.52,
+   "prob": 0.857,
+   "cuota_minima": 1.21,
+   "ventaja": 0.14,
+   "kelly": 0.423,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "atajadas": 4.4,
-     "atajadas_contra": 3.8,
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 4.2,
      "n": 5
     },
     "visita_fuera": {
-     "atajadas": 3.6,
-     "atajadas_contra": 3.6,
+     "tiros_puerta": 1.8,
+     "tiros_puerta_contra": 7.4,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 18.5",
+   "cuota": 1.68,
+   "esperado": 16.31,
+   "prob": 0.677,
+   "cuota_minima": 1.54,
+   "ventaja": 0.137,
+   "kelly": 0.202,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 13.3,
+     "tiros_contra": 11.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 18.4,
+     "tiros_contra": 12.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Nordsjælland - KuPS",
+   "mercado": "Total de tarjetas - KuPS",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.78,
+   "esperado": 2.14,
+   "prob": 0.639,
+   "cuota_minima": 1.63,
+   "ventaja": 0.137,
+   "kelly": 0.176,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.6,
+     "tarjetas_contra": 2.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:30",
+   "liga": "Bundesliga",
+   "partido": "Bayern Múnich - Werder Bremen",
+   "mercado": "Total de Tiros de Esquina a favor de Bayern Múnich",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.26,
+   "esperado": 10.47,
+   "prob": 0.901,
+   "cuota_minima": 1.15,
+   "ventaja": 0.135,
+   "kelly": 0.521,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 8.7,
+     "corners_contra": 2.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.8,
+     "corners_contra": 8.4,
+     "n": 10
     }
    }
   },
@@ -1570,6 +1867,33 @@
    }
   },
   {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de Tiros de Esquina a favor de Willem II",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.28,
+   "esperado": 2.98,
+   "prob": 0.886,
+   "cuota_minima": 1.17,
+   "ventaja": 0.133,
+   "kelly": 0.477,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.9,
+     "corners_contra": 5.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 1.88,
+     "corners_contra": 8.0,
+     "n": 8
+    }
+   }
+  },
+  {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
    "partido": "Ajax - Getafe",
@@ -1592,60 +1916,6 @@
     "visita_fuera": {
      "tiros": 21.0,
      "tiros_contra": 11.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Midtjylland - Hajduk Split",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.38,
-   "esperado": 3.78,
-   "prob": 0.818,
-   "cuota_minima": 1.27,
-   "ventaja": 0.129,
-   "kelly": 0.34,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 1.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 2.8,
-     "tarjetas_contra": 2.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Borac Banja Luka - Riga FC",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.65,
-   "esperado": 3.72,
-   "prob": 0.684,
-   "cuota_minima": 1.52,
-   "ventaja": 0.129,
-   "kelly": 0.198,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 1.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.8,
      "n": 5
     }
    }
@@ -1680,6 +1950,33 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "Borac Banja Luka - Riga FC",
+   "mercado": "Total de tiros a puerta por parte de Riga FC (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.28,
+   "esperado": 5.62,
+   "prob": 0.879,
+   "cuota_minima": 1.18,
+   "ventaja": 0.126,
+   "kelly": 0.449,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 6.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 5.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "KAA Gent - Brann",
    "mercado": "Total de tarjetas - Brann",
    "seleccion": "Menos de 2.5",
@@ -1707,26 +2004,26 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Borac Banja Luka - Riga FC",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 2.02,
-   "esperado": 10.19,
-   "prob": 0.552,
-   "cuota_minima": 1.88,
-   "ventaja": 0.116,
-   "kelly": 0.113,
-   "clave": "tiros_puerta",
-   "lado": "t",
+   "partido": "FK Kauno Zalgiris - SC Freiburg",
+   "mercado": "Total de Tiros de Esquina a favor de SC Freiburg",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.32,
+   "esperado": 5.62,
+   "prob": 0.85,
+   "cuota_minima": 1.22,
+   "ventaja": 0.122,
+   "kelly": 0.381,
+   "clave": "corners",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.8,
-     "tiros_puerta_contra": 6.0,
+     "corners": 2.4,
+     "corners_contra": 5.8,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.6,
+     "corners": 4.6,
+     "corners_contra": 4.0,
      "n": 5
     }
    }
@@ -1734,26 +2031,188 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FK Kauno Zalgiris - SC Freiburg",
-   "mercado": "Total de tiros a puerta por parte de SC Freiburg (Resuelta usando Opta Data)",
+   "partido": "Borac Banja Luka - Riga FC",
+   "mercado": "Total de tarjetas",
    "seleccion": "Menos de 4.5",
-   "cuota": 2.8,
-   "esperado": 5.48,
-   "prob": 0.399,
-   "cuota_minima": 2.61,
-   "ventaja": 0.116,
-   "kelly": 0.065,
+   "cuota": 1.64,
+   "esperado": 3.72,
+   "prob": 0.684,
+   "cuota_minima": 1.52,
+   "ventaja": 0.122,
+   "kelly": 0.19,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.6,
+     "tarjetas_contra": 1.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.2,
+     "tarjetas_contra": 1.8,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Total de Tiros de Esquina a favor de AS Mónaco",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.37,
+   "esperado": 6.65,
+   "prob": 0.818,
+   "cuota_minima": 1.27,
+   "ventaja": 0.121,
+   "kelly": 0.328,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.0,
+     "corners_contra": 7.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 0.8,
+     "corners_contra": 9.8,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Midtjylland - Hajduk Split",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.37,
+   "esperado": 3.78,
+   "prob": 0.818,
+   "cuota_minima": 1.27,
+   "ventaja": 0.121,
+   "kelly": 0.327,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 1.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 2.8,
+     "tarjetas_contra": 2.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Total de tiros a puerta por parte de Brighton (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.37,
+   "esperado": 4.37,
+   "prob": 0.817,
+   "cuota_minima": 1.27,
+   "ventaja": 0.12,
+   "kelly": 0.324,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 2.8,
-     "tiros_puerta_contra": 5.8,
+     "tiros_puerta": 7.4,
+     "tiros_puerta_contra": 2.8,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 3.6,
+     "tiros_puerta": 6.6,
+     "tiros_puerta_contra": 2.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "League Two",
+   "partido": "Crewe Alexandra - Salford City FC",
+   "mercado": "Total de Tiros de Esquina a favor de Crewe Alexandra",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.73,
+   "esperado": 5.95,
+   "prob": 0.647,
+   "cuota_minima": 1.61,
+   "ventaja": 0.119,
+   "kelly": 0.162,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.8,
+     "corners_contra": 6.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:30",
+   "liga": "Escocia Championship",
+   "partido": "Queen's Park - Raith Rovers",
+   "mercado": "Total de Tiros de Esquina a favor de Raith Rovers",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.6,
+   "esperado": 4.45,
+   "prob": 0.698,
+   "cuota_minima": 1.49,
+   "ventaja": 0.117,
+   "kelly": 0.195,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 3.6,
+     "corners_contra": 6.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.9,
+     "corners_contra": 5.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Inter Club d'Escaldes - AGF Aarhus",
+   "mercado": "Total de Tiros de Esquina a favor de AGF Aarhus",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.3,
+   "esperado": 4.75,
+   "prob": 0.858,
+   "cuota_minima": 1.21,
+   "ventaja": 0.116,
+   "kelly": 0.386,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 2.6,
+     "corners_contra": 6.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 6.2,
      "n": 5
     }
    }
@@ -1788,26 +2247,26 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FC Twente - Kairat Almaty",
-   "mercado": "Total de Tiros de Esquina a favor de Kairat Almaty",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.43,
-   "esperado": 2.31,
-   "prob": 0.778,
-   "cuota_minima": 1.34,
-   "ventaja": 0.113,
-   "kelly": 0.263,
-   "clave": "corners",
-   "lado": "v",
+   "partido": "FK Baumit Jablonec - Iberia 1999",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.56,
+   "esperado": 4.43,
+   "prob": 0.715,
+   "cuota_minima": 1.45,
+   "ventaja": 0.115,
+   "kelly": 0.206,
+   "clave": "tarjetas",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 1.6,
+     "tarjetas": 2.8,
+     "tarjetas_contra": 0.8,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.6,
+     "tarjetas": 3.0,
+     "tarjetas_contra": 2.8,
      "n": 5
     }
    }
@@ -1815,26 +2274,26 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Total de tiros a puerta por parte de Brighton (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.36,
-   "esperado": 4.37,
-   "prob": 0.817,
-   "cuota_minima": 1.27,
-   "ventaja": 0.112,
-   "kelly": 0.31,
+   "partido": "FK Kauno Zalgiris - SC Freiburg",
+   "mercado": "Total de tiros a puerta por parte de SC Freiburg (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 2.04,
+   "esperado": 5.48,
+   "prob": 0.546,
+   "cuota_minima": 1.9,
+   "ventaja": 0.114,
+   "kelly": 0.11,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 7.4,
-     "tiros_puerta_contra": 2.8,
+     "tiros_puerta": 2.8,
+     "tiros_puerta_contra": 5.8,
      "n": 5
     },
     "visita_fuera": {
-     "tiros_puerta": 6.6,
-     "tiros_puerta_contra": 2.6,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 3.6,
      "n": 5
     }
    }
@@ -1977,27 +2436,54 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FK Baumit Jablonec - Iberia 1999",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.55,
-   "esperado": 4.43,
-   "prob": 0.715,
-   "cuota_minima": 1.45,
-   "ventaja": 0.108,
-   "kelly": 0.197,
+   "partido": "FC Twente - Kairat Almaty",
+   "mercado": "Total de tarjetas - Kairat Almaty",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.7,
+   "esperado": 2.09,
+   "prob": 0.651,
+   "cuota_minima": 1.6,
+   "ventaja": 0.107,
+   "kelly": 0.154,
    "clave": "tarjetas",
-   "lado": "t",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.8,
-     "tarjetas_contra": 0.8,
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.0,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 3.0,
-     "tarjetas_contra": 2.8,
+     "tarjetas": 2.2,
+     "tarjetas_contra": 1.4,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "2. Bundesliga",
+   "partido": "1. FC Nürnberg - VfL Osnabrück",
+   "mercado": "Total de Tiros de Esquina a favor de 1. FC Nürnberg",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.45,
+   "esperado": 7.04,
+   "prob": 0.763,
+   "cuota_minima": 1.36,
+   "ventaja": 0.106,
+   "kelly": 0.236,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.5,
+     "corners_contra": 4.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.43,
+     "corners_contra": 6.86,
+     "n": 7
     }
    }
   },
@@ -2024,6 +2510,87 @@
     "visita_fuera": {
      "tiros": 24.2,
      "tiros_contra": 6.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de tiros a puerta por parte de Willem II (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.94,
+   "esperado": 3.42,
+   "prob": 0.57,
+   "cuota_minima": 1.83,
+   "ventaja": 0.106,
+   "kelly": 0.112,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.38,
+     "tiros_puerta_contra": 8.5,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "KAA Gent - Brann",
+   "mercado": "Total de Tiros de Esquina a favor de KAA Gent",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.29,
+   "esperado": 4.63,
+   "prob": 0.856,
+   "cuota_minima": 1.21,
+   "ventaja": 0.105,
+   "kelly": 0.361,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.4,
+     "corners_contra": 5.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 6.8,
+     "corners_contra": 4.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Twente - Kairat Almaty",
+   "mercado": "Total de Tiros de Esquina a favor de Kairat Almaty",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.42,
+   "esperado": 2.31,
+   "prob": 0.778,
+   "cuota_minima": 1.34,
+   "ventaja": 0.105,
+   "kelly": 0.251,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 1.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 4.6,
      "n": 5
     }
    }
@@ -2112,6 +2679,60 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "FC Twente - Kairat Almaty",
+   "mercado": "Total de Tiros de Esquina a favor de FC Twente",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.28,
+   "esperado": 5.35,
+   "prob": 0.86,
+   "cuota_minima": 1.21,
+   "ventaja": 0.101,
+   "kelly": 0.361,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.2,
+     "corners_contra": 1.6,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 3.4,
+     "corners_contra": 4.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 36.5",
+   "cuota": 1.4,
+   "esperado": 31.39,
+   "prob": 0.785,
+   "cuota_minima": 1.32,
+   "ventaja": 0.1,
+   "kelly": 0.249,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 19.25,
+     "tiros_contra": 18.38,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros": 12.9,
+     "tiros_contra": 12.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "KAA Gent - Brann",
    "mercado": "Total de tarjetas - KAA Gent",
    "seleccion": "Menos de 2.5",
@@ -2137,28 +2758,109 @@
    }
   },
   {
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.76,
+   "esperado": 10.58,
+   "prob": 0.625,
+   "cuota_minima": 1.66,
+   "ventaja": 0.1,
+   "kelly": 0.131,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 7.75,
+     "tiros_puerta_contra": 5.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-17 15:00",
-   "liga": "League Two",
-   "partido": "Crewe Alexandra - Salford City FC",
-   "mercado": "Total de Tiros de Esquina a favor de Crewe Alexandra",
+   "liga": "Conference League",
+   "partido": "Borac Banja Luka - Riga FC",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 1.95,
+   "esperado": 7.2,
+   "prob": 0.564,
+   "cuota_minima": 1.84,
+   "ventaja": 0.1,
+   "kelly": 0.105,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 4.4,
+     "atajadas_contra": 3.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "atajadas": 3.6,
+     "atajadas_contra": 3.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de Tiros de Esquina a favor de SC Telstar",
    "seleccion": "Más de 4.5",
-   "cuota": 1.7,
-   "esperado": 5.95,
-   "prob": 0.646,
-   "cuota_minima": 1.61,
+   "cuota": 1.38,
+   "esperado": 7.42,
+   "prob": 0.796,
+   "cuota_minima": 1.31,
    "ventaja": 0.098,
-   "kelly": 0.14,
+   "kelly": 0.259,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 6.1,
+     "corners": 5.9,
+     "corners_contra": 5.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 4.8,
-     "corners_contra": 6.5,
+     "corners": 1.88,
+     "corners_contra": 8.0,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 15:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Sheffield United",
+   "mercado": "Total de tiros a puerta por parte de West Bromwich (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.43,
+   "esperado": 4.04,
+   "prob": 0.767,
+   "cuota_minima": 1.36,
+   "ventaja": 0.096,
+   "kelly": 0.224,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 2.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 3.8,
      "n": 10
     }
    }
@@ -2218,110 +2920,110 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Twente - Kairat Almaty",
-   "mercado": "Total de tarjetas - Kairat Almaty",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.68,
-   "esperado": 2.09,
-   "prob": 0.651,
-   "cuota_minima": 1.6,
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de Tiros de Esquina a favor de Lecce",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.48,
+   "esperado": 4.36,
+   "prob": 0.739,
+   "cuota_minima": 1.41,
    "ventaja": 0.094,
-   "kelly": 0.139,
-   "clave": "tarjetas",
+   "kelly": 0.196,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.9,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Paradas del Portero - Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.36,
+   "esperado": 3.2,
+   "prob": 0.801,
+   "cuota_minima": 1.3,
+   "ventaja": 0.09,
+   "kelly": 0.249,
+   "clave": "atajadas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 2.0,
-     "n": 5
+     "atajadas": 2.8,
+     "atajadas_contra": null,
+     "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.4,
-     "n": 5
+     "atajadas": 2.6,
+     "atajadas_contra": null,
+     "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Twente - Kairat Almaty",
-   "mercado": "Total de Tiros de Esquina a favor de FC Twente",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.27,
-   "esperado": 5.35,
-   "prob": 0.86,
-   "cuota_minima": 1.21,
-   "ventaja": 0.093,
-   "kelly": 0.343,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 1.6,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Nordsjælland - KuPS",
-   "mercado": "Total de Tiros de Esquina a favor de FC Nordsjælland",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.38,
-   "esperado": 6.14,
-   "prob": 0.792,
-   "cuota_minima": 1.31,
-   "ventaja": 0.092,
-   "kelly": 0.243,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.6,
-     "corners_contra": 3.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 3.8,
-     "corners_contra": 7.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Inter Club d'Escaldes - AGF Aarhus",
-   "mercado": "Total de tiros a puerta por parte de AGF Aarhus (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 2.85,
-   "esperado": 5.6,
-   "prob": 0.383,
-   "cuota_minima": 2.72,
-   "ventaja": 0.091,
-   "kelly": 0.049,
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de tiros a puerta por parte de Frosinone (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.25,
+   "esperado": 6.63,
+   "prob": 0.485,
+   "cuota_minima": 2.15,
+   "ventaja": 0.09,
+   "kelly": 0.072,
    "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 7.75,
+     "tiros_puerta_contra": 5.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "2. Bundesliga",
+   "partido": "1. FC Nürnberg - VfL Osnabrück",
+   "mercado": "Total de Tiros de Esquina a favor de VfL Osnabrück",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.36,
+   "esperado": 3.72,
+   "prob": 0.8,
+   "cuota_minima": 1.3,
+   "ventaja": 0.089,
+   "kelly": 0.246,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 2.8,
-     "tiros_puerta_contra": 8.2,
-     "n": 5
+     "corners": 6.5,
+     "corners_contra": 4.4,
+     "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.2,
-     "tiros_puerta_contra": 5.6,
-     "n": 5
+     "corners": 3.43,
+     "corners_contra": 6.86,
+     "n": 7
     }
    }
   },
@@ -2353,28 +3055,55 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Total de tarjetas - Panathinaikos",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.61,
-   "esperado": 2.0,
-   "prob": 0.676,
-   "cuota_minima": 1.54,
-   "ventaja": 0.088,
-   "kelly": 0.145,
-   "clave": "tarjetas",
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de tiros a puerta por parte de Lecce (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.43,
+   "esperado": 4.19,
+   "prob": 0.762,
+   "cuota_minima": 1.37,
+   "ventaja": 0.089,
+   "kelly": 0.207,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 1.8,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.2,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Total de Tiros de Esquina a favor de Panathinaikos",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.54,
+   "esperado": 3.52,
+   "prob": 0.706,
+   "cuota_minima": 1.47,
+   "ventaja": 0.087,
+   "kelly": 0.161,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.8,
+     "corners_contra": 3.0,
      "n": 5
     },
     "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.0,
+     "corners": 7.8,
+     "corners_contra": 2.0,
      "n": 5
     }
    }
@@ -2407,55 +3136,55 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "S.C. Braga - FK Egnatia",
-   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.47,
-   "esperado": 4.99,
-   "prob": 0.735,
-   "cuota_minima": 1.41,
-   "ventaja": 0.081,
-   "kelly": 0.173,
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eerste Divisie",
+   "partido": "RKC Waalwijk - Jong Ajax",
+   "mercado": "Total de Tiros de Esquina a favor de Jong Ajax",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.77,
+   "esperado": 4.49,
+   "prob": 0.613,
+   "cuota_minima": 1.7,
+   "ventaja": 0.085,
+   "kelly": 0.111,
    "clave": "corners",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 6.4,
-     "corners_contra": 2.8,
-     "n": 5
+     "corners": 5.67,
+     "corners_contra": 4.44,
+     "n": 9
     },
     "visita_fuera": {
-     "corners": 5.6,
-     "corners_contra": 4.0,
-     "n": 5
+     "corners": 4.78,
+     "corners_contra": 6.78,
+     "n": 9
     }
    }
   },
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "S.C. Braga - FK Egnatia",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.62,
-   "esperado": 6.93,
-   "prob": 0.667,
-   "cuota_minima": 1.56,
-   "ventaja": 0.081,
-   "kelly": 0.13,
-   "clave": "atajadas",
-   "lado": "t",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Total de tarjetas - Panathinaikos",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.6,
+   "esperado": 2.0,
+   "prob": 0.676,
+   "cuota_minima": 1.54,
+   "ventaja": 0.082,
+   "kelly": 0.136,
+   "clave": "tarjetas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "atajadas": 2.0,
-     "atajadas_contra": 5.0,
+     "tarjetas": 2.0,
+     "tarjetas_contra": 1.8,
      "n": 5
     },
     "visita_fuera": {
-     "atajadas": 3.0,
-     "atajadas_contra": 4.4,
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.0,
      "n": 5
     }
    }
@@ -2490,27 +3219,54 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "AS Mónaco - Lincoln Red IMPS FC",
-   "mercado": "Total de Tiros de Esquina a favor de AS Mónaco",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.23,
-   "esperado": 6.65,
-   "prob": 0.877,
-   "cuota_minima": 1.19,
-   "ventaja": 0.079,
-   "kelly": 0.343,
-   "clave": "corners",
-   "lado": "l",
+   "partido": "Inter Club d'Escaldes - AGF Aarhus",
+   "mercado": "Total de tiros a puerta por parte de AGF Aarhus (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 2.04,
+   "esperado": 5.6,
+   "prob": 0.53,
+   "cuota_minima": 1.96,
+   "ventaja": 0.08,
+   "kelly": 0.077,
+   "clave": "tiros_puerta",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 4.0,
-     "corners_contra": 7.0,
+     "tiros_puerta": 2.8,
+     "tiros_puerta_contra": 8.2,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 0.8,
-     "corners_contra": 9.8,
+     "tiros_puerta": 3.2,
+     "tiros_puerta_contra": 5.6,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:30",
+   "liga": "Bundesliga",
+   "partido": "Bayern Múnich - Werder Bremen",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 2.23,
+   "esperado": 10.88,
+   "prob": 0.484,
+   "cuota_minima": 2.15,
+   "ventaja": 0.079,
+   "kelly": 0.065,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 8.7,
+     "tiros_puerta_contra": 4.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 5.7,
+     "n": 10
     }
    }
   },
@@ -2542,83 +3298,56 @@
    }
   },
   {
-   "inicio": "2026-12-16 19:30",
-   "liga": "Colombia",
-   "partido": "Atlético Bucaramanga - Independiente Santa Fe",
-   "mercado": "Total de tarjetas - Independiente Santa Fe",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.61,
-   "esperado": 2.92,
-   "prob": 0.666,
-   "cuota_minima": 1.56,
-   "ventaja": 0.072,
-   "kelly": 0.117,
-   "clave": "tarjetas",
-   "lado": "v",
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de Tiros de Esquina a favor de Frosinone",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.38,
+   "esperado": 6.49,
+   "prob": 0.453,
+   "cuota_minima": 2.3,
+   "ventaja": 0.078,
+   "kelly": 0.057,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 3.4,
-     "tarjetas_contra": 3.2,
-     "n": 10
+     "corners": 6.5,
+     "corners_contra": 6.0,
+     "n": 8
     },
     "visita_fuera": {
-     "tarjetas": 2.7,
-     "tarjetas_contra": 2.8,
+     "corners": 4.4,
+     "corners_contra": 5.6,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.32,
-   "esperado": 3.84,
-   "prob": 0.81,
-   "cuota_minima": 1.28,
-   "ventaja": 0.069,
-   "kelly": 0.214,
-   "clave": "tarjetas",
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eredivisie",
+   "partido": "SC Telstar - Willem II",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.63,
+   "esperado": 10.12,
+   "prob": 0.66,
+   "cuota_minima": 1.58,
+   "ventaja": 0.076,
+   "kelly": 0.12,
+   "clave": "tiros_puerta",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 1.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-16 19:30",
-   "liga": "Colombia",
-   "partido": "Atlético Bucaramanga - Independiente Santa Fe",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.25,
-   "esperado": 5.93,
-   "prob": 0.854,
-   "cuota_minima": 1.22,
-   "ventaja": 0.068,
-   "kelly": 0.271,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 3.4,
-     "tarjetas_contra": 3.2,
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 5.4,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 2.7,
-     "tarjetas_contra": 2.8,
-     "n": 10
+     "tiros_puerta": 2.38,
+     "tiros_puerta_contra": 8.5,
+     "n": 8
     }
    }
   },
@@ -2628,12 +3357,12 @@
    "partido": "Al Hilal - Abha",
    "mercado": "Total de tiros a puerta por parte de Abha (Resuelta usando Opta Data)",
    "seleccion": "Más de 1.5",
-   "cuota": 1.52,
+   "cuota": 1.53,
    "esperado": 2.73,
    "prob": 0.703,
    "cuota_minima": 1.48,
-   "ventaja": 0.068,
-   "kelly": 0.131,
+   "ventaja": 0.075,
+   "kelly": 0.141,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -2650,17 +3379,422 @@
    }
   },
   {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Número total de tiros por parte de Lecce (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 2.0,
+   "esperado": 11.35,
+   "prob": 0.538,
+   "cuota_minima": 1.93,
+   "ventaja": 0.075,
+   "kelly": 0.075,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 13.3,
+     "tiros_contra": 11.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 18.4,
+     "tiros_contra": 12.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "League One",
+   "partido": "Cambridge United - Stevenage FC",
+   "mercado": "Total de Tiros de Esquina a favor de Cambridge United",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.37,
+   "esperado": 7.28,
+   "prob": 0.784,
+   "cuota_minima": 1.33,
+   "ventaja": 0.074,
+   "kelly": 0.2,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 8.0,
+     "corners_contra": 4.33,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 2.8,
+     "corners_contra": 5.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "S.C. Braga - FK Egnatia",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.61,
+   "esperado": 6.93,
+   "prob": 0.667,
+   "cuota_minima": 1.56,
+   "ventaja": 0.074,
+   "kelly": 0.122,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.0,
+     "atajadas_contra": 5.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "atajadas": 3.0,
+     "atajadas_contra": 4.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "League Two",
+   "partido": "Crewe Alexandra - Salford City FC",
+   "mercado": "Total de Tiros de Esquina a favor de Salford City FC",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.68,
+   "esperado": 5.76,
+   "prob": 0.639,
+   "cuota_minima": 1.63,
+   "ventaja": 0.073,
+   "kelly": 0.107,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.8,
+     "corners_contra": 6.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FK Kauno Zalgiris - SC Freiburg",
+   "mercado": "Total de Tiros de Esquina a favor de FK Kauno Zalgiris",
+   "seleccion": "Más de 2.5",
+   "cuota": 2.02,
+   "esperado": 3.03,
+   "prob": 0.531,
+   "cuota_minima": 1.96,
+   "ventaja": 0.073,
+   "kelly": 0.071,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 2.4,
+     "corners_contra": 5.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 4.6,
+     "corners_contra": 4.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "AS Mónaco - Lincoln Red IMPS FC",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 8.5",
+   "cuota": 2.43,
+   "esperado": 9.23,
+   "prob": 0.44,
+   "cuota_minima": 2.36,
+   "ventaja": 0.069,
+   "kelly": 0.049,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 4.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 1.8,
+     "tiros_puerta_contra": 7.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de Tiros de Esquina a favor de Inter",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.09,
+   "esperado": 4.48,
+   "prob": 0.98,
+   "cuota_minima": 1.06,
+   "ventaja": 0.068,
+   "kelly": 0.758,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.9,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "CSKA Sofia - Thun",
+   "mercado": "Total de tiros a puerta por parte de CSKA Sofia (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 2.3,
+   "esperado": 5.97,
+   "prob": 0.464,
+   "cuota_minima": 2.24,
+   "ventaja": 0.068,
+   "kelly": 0.052,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.2,
+     "tiros_puerta_contra": 6.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 6.4,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Total de Tiros de Esquina a favor de Lazio",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.44,
+   "esperado": 5.43,
+   "prob": 0.741,
+   "cuota_minima": 1.4,
+   "ventaja": 0.067,
+   "kelly": 0.152,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.5,
+     "corners_contra": 6.0,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 4.4,
+     "corners_contra": 5.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Borac Banja Luka - Riga FC",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 9.5",
+   "cuota": 1.93,
+   "esperado": 10.19,
+   "prob": 0.552,
+   "cuota_minima": 1.88,
+   "ventaja": 0.066,
+   "kelly": 0.071,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 6.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 5.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "FC Nordsjælland - KuPS",
+   "mercado": "Total de Tiros de Esquina a favor de FC Nordsjælland",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.24,
+   "esperado": 6.14,
+   "prob": 0.859,
+   "cuota_minima": 1.21,
+   "ventaja": 0.065,
+   "kelly": 0.273,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.6,
+     "corners_contra": 3.2,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 3.8,
+     "corners_contra": 7.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 12:00",
+   "liga": "Turquía",
+   "partido": "Kasımpaşa - Fenerbahçe",
+   "mercado": "Total de Tiros de Esquina a favor de Kasımpaşa",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.4,
+   "esperado": 4.54,
+   "prob": 0.76,
+   "cuota_minima": 1.37,
+   "ventaja": 0.064,
+   "kelly": 0.161,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.5,
+     "corners_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "KAA Gent - Brann",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.85,
+   "esperado": 10.07,
+   "prob": 0.575,
+   "cuota_minima": 1.81,
+   "ventaja": 0.064,
+   "kelly": 0.076,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.4,
+     "corners_contra": 5.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 6.8,
+     "corners_contra": 4.2,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 15:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Sheffield United",
+   "mercado": "Total de Tiros de Esquina a favor de West Bromwich",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.28,
+   "esperado": 6.6,
+   "prob": 0.466,
+   "cuota_minima": 2.23,
+   "ventaja": 0.064,
+   "kelly": 0.05,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.1,
+     "corners_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.1,
+     "corners_contra": 6.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 27.5",
+   "cuota": 2.04,
+   "esperado": 27.47,
+   "prob": 0.521,
+   "cuota_minima": 2.0,
+   "ventaja": 0.063,
+   "kelly": 0.061,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 13.3,
+     "tiros_contra": 11.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 18.4,
+     "tiros_contra": 12.6,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
    "partido": "FK Baumit Jablonec - Iberia 1999",
    "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
    "seleccion": "Más de 5.5",
-   "cuota": 1.83,
+   "cuota": 1.82,
    "esperado": 6.3,
    "prob": 0.584,
    "cuota_minima": 1.78,
-   "ventaja": 0.068,
-   "kelly": 0.082,
+   "ventaja": 0.062,
+   "kelly": 0.076,
    "clave": "atajadas",
    "lado": "t",
    "datos": {
@@ -2679,27 +3813,162 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Inter Club d'Escaldes - AGF Aarhus",
-   "mercado": "Total de Tiros de Esquina a favor de AGF Aarhus",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.38,
-   "esperado": 4.75,
-   "prob": 0.773,
-   "cuota_minima": 1.35,
-   "ventaja": 0.066,
-   "kelly": 0.174,
+   "partido": "Atalanta - Mjällby AIF",
+   "mercado": "Total de Tiros de Esquina a favor de Atalanta",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.16,
+   "esperado": 5.28,
+   "prob": 0.915,
+   "cuota_minima": 1.14,
+   "ventaja": 0.061,
+   "kelly": 0.381,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.0,
+     "corners_contra": 3.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.53,
+   "esperado": 9.02,
+   "prob": 0.694,
+   "cuota_minima": 1.5,
+   "ventaja": 0.061,
+   "kelly": 0.116,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 7.4,
+     "tiros_puerta_contra": 2.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.6,
+     "tiros_puerta_contra": 2.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:30",
+   "liga": "Bundesliga",
+   "partido": "Bayern Múnich - Werder Bremen",
+   "mercado": "Total de Tiros de Esquina a favor de Werder Bremen",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.89,
+   "esperado": 3.11,
+   "prob": 0.561,
+   "cuota_minima": 1.85,
+   "ventaja": 0.061,
+   "kelly": 0.068,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 2.6,
-     "corners_contra": 6.2,
+     "corners": 8.7,
+     "corners_contra": 2.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.8,
+     "corners_contra": 8.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "S.C. Braga - FK Egnatia",
+   "mercado": "Total de Tiros de Esquina a favor de FK Egnatia",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.05,
+   "esperado": 3.9,
+   "prob": 0.518,
+   "cuota_minima": 2.01,
+   "ventaja": 0.061,
+   "kelly": 0.058,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.4,
+     "corners_contra": 2.8,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 6.2,
+     "corners": 5.6,
+     "corners_contra": 4.0,
      "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 15:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Sheffield United",
+   "mercado": "Total de tiros a puerta por parte de Sheffield United (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.38,
+   "esperado": 3.08,
+   "prob": 0.446,
+   "cuota_minima": 2.33,
+   "ventaja": 0.061,
+   "kelly": 0.044,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 2.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.1,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.71,
+   "esperado": 9.68,
+   "prob": 0.62,
+   "cuota_minima": 1.68,
+   "ventaja": 0.06,
+   "kelly": 0.084,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 6.2,
+     "tiros_puerta_contra": 4.5,
+     "n": 10
     }
    }
   },
@@ -2709,12 +3978,12 @@
    "partido": "Ajax - Getafe",
    "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
    "seleccion": "Más de 6.5",
-   "cuota": 1.77,
+   "cuota": 1.76,
    "esperado": 7.49,
    "prob": 0.602,
    "cuota_minima": 1.73,
-   "ventaja": 0.066,
-   "kelly": 0.085,
+   "ventaja": 0.06,
+   "kelly": 0.079,
    "clave": "atajadas",
    "lado": "t",
    "datos": {
@@ -2736,12 +4005,12 @@
    "partido": "FK Kauno Zalgiris - SC Freiburg",
    "mercado": "Total de tarjetas - SC Freiburg",
    "seleccion": "Más de 1.5",
-   "cuota": 1.84,
+   "cuota": 1.83,
    "esperado": 1.95,
    "prob": 0.579,
    "cuota_minima": 1.8,
-   "ventaja": 0.065,
-   "kelly": 0.078,
+   "ventaja": 0.06,
+   "kelly": 0.072,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -2760,162 +4029,27 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "FK Kauno Zalgiris - SC Freiburg",
-   "mercado": "Total de Tiros de Esquina a favor de SC Freiburg",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.25,
-   "esperado": 5.62,
-   "prob": 0.85,
-   "cuota_minima": 1.22,
-   "ventaja": 0.063,
-   "kelly": 0.25,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 2.4,
-     "corners_contra": 5.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 4.6,
-     "corners_contra": 4.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-16 19:30",
-   "liga": "Colombia",
-   "partido": "Atlético Bucaramanga - Independiente Santa Fe",
-   "mercado": "Total de Tiros de Esquina a favor de Atlético Bucaramanga",
-   "seleccion": "Menos de 3.5",
-   "cuota": 2.18,
-   "esperado": 3.95,
-   "prob": 0.487,
-   "cuota_minima": 2.14,
-   "ventaja": 0.062,
-   "kelly": 0.052,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 3.1,
-     "corners_contra": 5.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 5.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
    "partido": "FC Twente - Kairat Almaty",
-   "mercado": "Total de tiros a puerta por parte de FC Twente (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 2.2,
-   "esperado": 7.6,
-   "prob": 0.482,
-   "cuota_minima": 2.16,
-   "ventaja": 0.061,
-   "kelly": 0.051,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 7.4,
-     "tiros_puerta_contra": 2.4,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 6.0,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Borac Banja Luka - Riga FC",
-   "mercado": "Total de tiros a puerta por parte de Borac Banja Luka (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 2.35,
-   "esperado": 5.03,
-   "prob": 0.451,
-   "cuota_minima": 2.31,
-   "ventaja": 0.06,
-   "kelly": 0.044,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.8,
-     "tiros_puerta_contra": 6.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "CSKA Sofia - Thun",
-   "mercado": "Total de tiros a puerta por parte de CSKA Sofia (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 2.28,
-   "esperado": 5.97,
-   "prob": 0.464,
-   "cuota_minima": 2.24,
-   "ventaja": 0.059,
-   "kelly": 0.046,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 6.2,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 6.4,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 11:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Hilal - Abha",
    "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 11.5",
-   "cuota": 1.43,
-   "esperado": 9.48,
-   "prob": 0.74,
-   "cuota_minima": 1.41,
-   "ventaja": 0.058,
-   "kelly": 0.136,
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.5,
+   "esperado": 8.92,
+   "prob": 0.705,
+   "cuota_minima": 1.48,
+   "ventaja": 0.057,
+   "kelly": 0.114,
    "clave": "corners",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 7.67,
-     "corners_contra": 2.5,
-     "n": 6
+     "corners": 6.2,
+     "corners_contra": 1.6,
+     "n": 5
     },
     "visita_fuera": {
-     "corners": 2.83,
-     "corners_contra": 3.67,
-     "n": 6
+     "corners": 3.4,
+     "corners_contra": 4.6,
+     "n": 5
     }
    }
   },
@@ -2947,29 +4081,29 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "S.C. Braga - FK Egnatia",
-   "mercado": "Total de Tiros de Esquina a favor de FK Egnatia",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.04,
-   "esperado": 3.9,
-   "prob": 0.518,
-   "cuota_minima": 2.01,
+   "inicio": "2026-12-18 14:30",
+   "liga": "Serie A",
+   "partido": "Hellas Verona - Cremonese",
+   "mercado": "Total de Tiros de Esquina a favor de Hellas Verona",
+   "seleccion": "Más de 5.5",
+   "cuota": 2.15,
+   "esperado": 5.8,
+   "prob": 0.491,
+   "cuota_minima": 2.12,
    "ventaja": 0.056,
-   "kelly": 0.054,
+   "kelly": 0.048,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.4,
-     "corners_contra": 2.8,
-     "n": 5
+     "corners": 5.1,
+     "corners_contra": 4.3,
+     "n": 10
     },
     "visita_fuera": {
-     "corners": 5.6,
-     "corners_contra": 4.0,
-     "n": 5
+     "corners": 3.6,
+     "corners_contra": 6.1,
+     "n": 10
     }
    }
   },
@@ -3003,107 +4137,134 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.52,
-   "esperado": 9.02,
-   "prob": 0.694,
-   "cuota_minima": 1.5,
+   "partido": "S.C. Braga - FK Egnatia",
+   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.28,
+   "esperado": 4.99,
+   "prob": 0.824,
+   "cuota_minima": 1.26,
    "ventaja": 0.054,
-   "kelly": 0.104,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 7.4,
-     "tiros_puerta_contra": 2.8,
-     "n": 5
-    },
-    "visita_fuera": {
-     "tiros_puerta": 6.6,
-     "tiros_puerta_contra": 2.6,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "KAA Gent - Brann",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 11.5",
-   "cuota": 1.55,
-   "esperado": 10.07,
-   "prob": 0.68,
-   "cuota_minima": 1.53,
-   "ventaja": 0.054,
-   "kelly": 0.098,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.4,
-     "corners_contra": 5.0,
-     "n": 5
-    },
-    "visita_fuera": {
-     "corners": 6.8,
-     "corners_contra": 4.2,
-     "n": 5
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-16 19:30",
-   "liga": "Colombia",
-   "partido": "Atlético Bucaramanga - Independiente Santa Fe",
-   "mercado": "Total de Tiros de Esquina a favor de Independiente Santa Fe",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.9,
-   "esperado": 5.16,
-   "prob": 0.554,
-   "cuota_minima": 1.88,
-   "ventaja": 0.053,
-   "kelly": 0.059,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 3.1,
-     "corners_contra": 5.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 5.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "Atalanta - Mjällby AIF",
-   "mercado": "Total de Tiros de Esquina a favor de Atalanta",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.15,
-   "esperado": 5.28,
-   "prob": 0.915,
-   "cuota_minima": 1.14,
-   "ventaja": 0.052,
-   "kelly": 0.345,
+   "kelly": 0.194,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 7.0,
-     "corners_contra": 3.8,
+     "corners": 6.4,
+     "corners_contra": 2.8,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 5.4,
+     "corners": 5.6,
      "corners_contra": 4.0,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Serie A",
+   "partido": "Lecce - Inter",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.38,
+   "esperado": 9.24,
+   "prob": 0.764,
+   "cuota_minima": 1.36,
+   "ventaja": 0.054,
+   "kelly": 0.143,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 4.9,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:00",
+   "liga": "Eerste Divisie",
+   "partido": "MVV Maastricht - TOP Oss",
+   "mercado": "Total de Tiros de Esquina a favor de MVV Maastricht",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.49,
+   "esperado": 6.48,
+   "prob": 0.707,
+   "cuota_minima": 1.47,
+   "ventaja": 0.054,
+   "kelly": 0.109,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.8,
+     "corners_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.0,
+     "corners_contra": 8.22,
+     "n": 9
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-18 14:45",
+   "liga": "Ligue 2",
+   "partido": "Clermont - Red Star FC",
+   "mercado": "Total de Tiros de Esquina a favor de Clermont",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.56,
+   "esperado": 3.72,
+   "prob": 0.675,
+   "cuota_minima": 1.54,
+   "ventaja": 0.053,
+   "kelly": 0.095,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.0,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.5,
+     "corners_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
+   "partido": "Panathinaikos - Brighton",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.3,
+   "esperado": 3.84,
+   "prob": 0.81,
+   "cuota_minima": 1.28,
+   "ventaja": 0.052,
+   "kelly": 0.175,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.0,
+     "tarjetas_contra": 1.8,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.0,
      "n": 5
     }
    }
@@ -3138,26 +4299,26 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
-   "partido": "Panathinaikos - Brighton",
-   "mercado": "Total de Tiros de Esquina a favor de Panathinaikos",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.29,
-   "esperado": 3.52,
-   "prob": 0.815,
-   "cuota_minima": 1.28,
-   "ventaja": 0.051,
-   "kelly": 0.176,
-   "clave": "corners",
+   "partido": "FC Twente - Kairat Almaty",
+   "mercado": "Total de tiros a puerta por parte de FC Twente (Resuelta usando Opta Data)",
+   "seleccion": "Más de 8.5",
+   "cuota": 2.95,
+   "esperado": 7.6,
+   "prob": 0.357,
+   "cuota_minima": 2.92,
+   "ventaja": 0.052,
+   "kelly": 0.027,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.8,
-     "corners_contra": 3.0,
+     "tiros_puerta": 7.4,
+     "tiros_puerta_contra": 2.4,
      "n": 5
     },
     "visita_fuera": {
-     "corners": 7.8,
-     "corners_contra": 2.0,
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 6.0,
      "n": 5
     }
    }
@@ -3192,6 +4353,33 @@
   {
    "inicio": "2026-12-17 15:00",
    "liga": "Conference League",
+   "partido": "Borac Banja Luka - Riga FC",
+   "mercado": "Total de tiros a puerta por parte de Borac Banja Luka (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.72,
+   "esperado": 5.03,
+   "prob": 0.611,
+   "cuota_minima": 1.7,
+   "ventaja": 0.051,
+   "kelly": 0.071,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 6.0,
+     "n": 5
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 5.6,
+     "n": 5
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-17 15:00",
+   "liga": "Conference League",
    "partido": "Panathinaikos - Brighton",
    "mercado": "Total de tiros a puerta por parte de Panathinaikos (Resuelta usando Opta Data)",
    "seleccion": "Menos de 3.5",
@@ -3217,29 +4405,29 @@
    }
   },
   {
-   "inicio": "2026-12-17 15:00",
-   "liga": "Conference League",
-   "partido": "FC Twente - Kairat Almaty",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.49,
-   "esperado": 8.92,
-   "prob": 0.705,
-   "cuota_minima": 1.48,
+   "inicio": "2026-12-18 12:30",
+   "liga": "Serie A",
+   "partido": "Frosinone - Lazio",
+   "mercado": "Número total de tiros por parte de Frosinone (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 18.5",
+   "cuota": 1.58,
+   "esperado": 16.56,
+   "prob": 0.665,
+   "cuota_minima": 1.56,
    "ventaja": 0.05,
-   "kelly": 0.102,
-   "clave": "corners",
-   "lado": "t",
+   "kelly": 0.086,
+   "clave": "tiros",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 1.6,
-     "n": 5
+     "tiros": 19.25,
+     "tiros_contra": 18.38,
+     "n": 8
     },
     "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.6,
-     "n": 5
+     "tiros": 12.9,
+     "tiros_contra": 12.7,
+     "n": 10
     }
    }
   }
