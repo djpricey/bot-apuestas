@@ -8,7 +8,9 @@ hasta = datetime.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else desde + ti
 P = sorted(json.load(open("docs/data/espn_partidos.json"))["partidos"].values(), key=lambda p: p["fecha"])
 equipos = sorted({p["local"] for p in P} | {p["visita"] for p in P})
 
+ALIAS = {"Inter": "Internazionale", "1. FC Köln": "FC Cologne"}
 def espn_nombre(n):
+    n = ALIAS.get(n, n)
     best = max(equipos, key=lambda e: oddspapi.parecido(n, e))
     return best if oddspapi.parecido(n, best) >= 0.72 else None
 
@@ -32,13 +34,21 @@ print("PARTIDOS", len(lista))
 filas = []
 for e in lista:
     try:
-        ms = kambi.mercados(e["id"])
+        d = kambi._get(f"/betoffer/event/{e['id']}.json")
+        ms = []
+        for bo in d.get("betOffers", []):
+            crit = bo.get("criterion", {})
+            ops = [(o.get("englishLabel") or o.get("label"), o["odds"] / 1000, (o.get("line") or 0) / 1000 or None)
+                   for o in bo.get("outcomes", []) if o.get("odds")]
+            if ops:
+                ms.append({"mercado": (crit.get("englishLabel") or crit.get("label") or "").strip(), "opciones": ops})
     except Exception:
         continue
     time.sleep(0.2)
     loc, vis = e["local"], e["visita"]
     el, ev = espn_nombre(loc), espn_nombre(vis)
-    print("EQ", loc, "->", el, "|", vis, "->", ev, "|", len(ms), "mercados", sorted({m["mercado"] for m in ms})[:12] if e is lista[0] else "")
+    if e is lista[0]: print("MS", sorted({m["mercado"] for m in ms})[:60])
+    print("EQ", loc, "->", el, "|", vis, "->", ev, "|", len(ms), "mercados", "")
     hl = hist(el, "L") if el else []
     hv = hist(ev, "V") if ev else []
     # 1X2 sin margen
@@ -65,7 +75,7 @@ for e in lista:
                     pv = sum(p1x2.get(k, 0) for k in lab)
                 else:
                     continue
-                mas = (lab or "").lower().startswith("m\u00e1s")
+                mas = (lab or "").lower().startswith(("over", "m\u00e1s"))
                 datos = ""
                 f = None
                 if nom == "Total Goals" and lin:
@@ -85,7 +95,7 @@ for e in lista:
                     a1, n1 = tasa(hl, fl); a2, n2 = tasa(hv, fv)
                     datos = f"{a1}/{n1} {a2}/{n2}"
                 elif nom == "Both Teams To Score":
-                    si = (lab or "").lower().startswith("s")
+                    si = (lab or "").lower().startswith(("yes", "s"))
                     f = lambda x, a=si: ((x[0] > 0 and x[1] > 0) == a)
                 elif nom in ("Full Time", "Draw No Bet", "Double Chance"):
                     def gana(x, lado, k=lab):
