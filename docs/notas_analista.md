@@ -317,3 +317,9 @@ Escalera sombra 27–29 nov: 7 de 9 descartados habrían ganado. Los 2 que perdi
 - El Excelsior '31 amateur se emparejó con el Excelsior Rotterdam en ESPN (difflib): datos de props falsos. Alias explícito o excluir.
 - Calibración tramo 1.25–1.60: n = 49, 71 % real vs 74 % prometido (−3). Bien.
 - Scripts de esta corrida (scratchpad): parse.py, scan.py (Poisson a Pinnacle), props.py/pscan.py/counts.py (ESPN casa/fuera, X de N por línea), build.py/extra.py/armar.py.
+
+## SOÑADORA LARGA 1 (armada el 17-dic, pedido del usuario: ~cuota 1000, 20 patas de 1.25–1.60). Liquidar pata por pata en los reportes del 19, 20 y 21-dic y guardarla en reportes[] como "sonadora_larga".
+Vie 18: Frosinone–Lazio Lazio menos de 2.5 goles @1.44 · Telstar–Willem II Willem II marca @1.36 · West Brom–Sheffield Utd Sheffield marca @1.48.
+Sáb 19: Brentford–Newcastle menos de 3.5 @1.47 · Derby–Lincoln más de 8.5 córners @1.45 · Hibernian–St Johnstone St Johnstone marca @1.42 · Man City–Hull más de 9.5 córners @1.43 · Motherwell–Dundee menos de 3.5 @1.45 · Wrexham–QPR QPR menos de 1.5 @1.38 · Middlesbrough–Portsmouth Boro menos de 2.5 @1.48 · Charleroi–Genk 1X @1.41 · Barcelona–Real Sociedad Barça menos de 4.5 @1.41.
+Dom 20: NEC–ADO menos de 4.5 @1.36 · Cambuur–Groningen más de 2.5 @1.43 · Brighton–Ipswich Brighton más de 1.5 @1.34 · Venezia–Monza menos de 10.5 córners @1.42 · Freiburg–Stuttgart Freiburg menos de 2.5 @1.35 · Go Ahead–Ajax ambos marcan @1.38 · Genoa–Udinese más de 1.5 @1.38 · Union SG–Brujas más de 8.5 córners @1.43.
+Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO UTC) lista candidatas 1.25–1.60 con prob. sin margen de BetPlay y rachas ESPN en contexto.

@@ -47,8 +47,6 @@ for e in lista:
     time.sleep(0.2)
     loc, vis = e["local"], e["visita"]
     el, ev = espn_nombre(loc), espn_nombre(vis)
-    if e is lista[0]: print("MS", sorted({m["mercado"] for m in ms})[:60])
-    print("EQ", loc, "->", el, "|", vis, "->", ev, "|", len(ms), "mercados", "")
     hl = hist(el, "L") if el else []
     hv = hist(ev, "V") if ev else []
     # 1X2 sin margen
