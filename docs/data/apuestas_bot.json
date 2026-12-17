@@ -806,6 +806,81 @@
    "resultado": "",
    "ganancia": 0.0,
    "creada": "2026-12-17T03:12-05:00"
+  },
+  {
+   "id": "2026-12-17|Copas|FK Kauno Zalgiris|SC Freiburg|ERR|Más de 0.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-17",
+   "inicio": "2026-12-17T15:00-05:00",
+   "liga": "Copas",
+   "local": "FK Kauno Zalgiris",
+   "visita": "SC Freiburg",
+   "mercado": "Total de goles de FK Kauno Zalgiris",
+   "seleccion": "Más de 0.5",
+   "clave": [
+    "goles_l",
+    "OT_OVER",
+    0.5
+   ],
+   "cuota": 2.6,
+   "prob": 0.478,
+   "ev": 0.243,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-17T12:06-05:00"
+  },
+  {
+   "id": "2026-12-17|Copas|KAA Gent|SK Brann|ERR|1",
+   "origen": "error_precio",
+   "fecha": "2026-12-17",
+   "inicio": "2026-12-17T15:00-05:00",
+   "liga": "Copas",
+   "local": "KAA Gent",
+   "visita": "SK Brann",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "cuota": 2.1,
+   "prob": 0.548,
+   "ev": 0.151,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-17T12:06-05:00"
+  },
+  {
+   "id": "2026-12-17|Copas|Inter Club de Escaldes|AGF Aarhus|ERR|Menos de 2.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-17",
+   "inicio": "2026-12-17T15:00-05:00",
+   "liga": "Copas",
+   "local": "Inter Club de Escaldes",
+   "visita": "AGF Aarhus",
+   "mercado": "Total de goles de AGF Aarhus",
+   "seleccion": "Menos de 2.5",
+   "clave": [
+    "goles_v",
+    "OT_UNDER",
+    2.5
+   ],
+   "cuota": 1.66,
+   "prob": 0.643,
+   "ev": 0.067,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-17T12:06-05:00"
   }
  ],
  "resumen": {
@@ -814,7 +889,7 @@
   "roi": -0.2015,
   "cerradas": 31,
   "ganadas": 9,
-  "pendientes": 5,
+  "pendientes": 8,
   "por_origen": {
    "modelo": {
     "ganancia": -2.06,
@@ -828,9 +903,9 @@
     "roi": -0.4769,
     "cerradas": 13,
     "ganadas": 2,
-    "pendientes": 5
+    "pendientes": 8
    }
   }
  },
- "actualizado": "2026-12-17T03:12-05:00"
+ "actualizado": "2026-12-17T12:06-05:00"
 }
