@@ -38,6 +38,7 @@ for e in lista:
     time.sleep(0.2)
     loc, vis = e["local"], e["visita"]
     el, ev = espn_nombre(loc), espn_nombre(vis)
+    print("EQ", loc, "->", el, "|", vis, "->", ev, "|", len(ms), "mercados", sorted({m["mercado"] for m in ms})[:12] if e is lista[0] else "")
     hl = hist(el, "L") if el else []
     hv = hist(ev, "V") if ev else []
     # 1X2 sin margen
@@ -110,6 +111,10 @@ for e in lista:
                 filas.append({"inicio": e["inicio"], "partido": e["nombre"], "liga": oddspapi.liga_de_betplay(e), "mercado": nom,
                               "sel": f"{lab} {lin or ''}".strip(), "cuota": c, "p_bp": round(pv, 3), "datos": datos,
                               "hit": round(hit, 2) if hit is not None else None, "n": n1 + n2})
+print("BRUTAS", len(filas))
+from collections import Counter
+print("MERC", Counter(f["mercado"] for f in filas).most_common(15))
+for f in filas[:15]: print("EJ", f)
 filas = [f for f in filas if f["p_bp"] >= 0.62 and f["hit"] is not None and f["n"] >= 10 and f["hit"] >= 0.75]
 filas.sort(key=lambda f: (f["inicio"], f["partido"], -(f["p_bp"] + f["hit"])))
 for f in filas:
