@@ -998,6 +998,132 @@
    "resultado": "",
    "ganancia": 0.0,
    "creada": "2026-12-18T11:37-05:00"
+  },
+  {
+   "id": "2026-12-19|Premier League|Liverpool|Tottenham|Local",
+   "fecha": "2026-12-19",
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Premier League",
+   "local": "Liverpool",
+   "visita": "Tottenham",
+   "seleccion": "Local",
+   "cuota": 1.91,
+   "prob": 0.551,
+   "ev": 0.051,
+   "stake": 1.5,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
+  },
+  {
+   "id": "2026-12-19|Premier League|Liverpool|Tottenham|Menos de 2.5",
+   "fecha": "2026-12-19",
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Premier League",
+   "local": "Liverpool",
+   "visita": "Tottenham",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.66,
+   "prob": 0.42,
+   "ev": 0.118,
+   "stake": 2.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
+  },
+  {
+   "id": "2026-12-21|Premier League|Chelsea|Aston Villa|Visita",
+   "fecha": "2026-12-21",
+   "inicio": "2026-12-21T15:00-05:00",
+   "liga": "Premier League",
+   "local": "Chelsea",
+   "visita": "Aston Villa",
+   "seleccion": "Visita",
+   "cuota": 3.37,
+   "prob": 0.318,
+   "ev": 0.07,
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
+  },
+  {
+   "id": "2026-12-20|Turquía|Besiktas Istanbul|Caykur Rizespor|ERR|Más de 4.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-20",
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "local": "Besiktas Istanbul",
+   "visita": "Caykur Rizespor",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "cuota": 3.4,
+   "prob": 0.31,
+   "ev": 0.054,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
+  },
+  {
+   "id": "2026-12-20|Turquía|Besiktas|Rizespor|ERR|Más de 4.5",
+   "origen": "error_precio",
+   "fecha": "2026-12-20",
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "local": "Besiktas",
+   "visita": "Rizespor",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "cuota": 3.4,
+   "prob": 0.309,
+   "ev": 0.051,
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
+  },
+  {
+   "id": "2026-12-19|Copas nacionales|FC Chambly Oise|Epinal|ERR|2",
+   "origen": "error_precio",
+   "fecha": "2026-12-19",
+   "inicio": "2026-12-19T09:30-05:00",
+   "liga": "Copas nacionales",
+   "local": "FC Chambly Oise",
+   "visita": "Epinal",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "cuota": 3.95,
+   "prob": 0.268,
+   "ev": 0.059,
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-19T00:56-05:00"
   }
  ],
  "resumen": {
@@ -1006,23 +1132,23 @@
   "roi": -0.2015,
   "cerradas": 31,
   "ganadas": 9,
-  "pendientes": 13,
+  "pendientes": 19,
   "por_origen": {
    "modelo": {
     "ganancia": -2.06,
     "roi": -0.0736,
     "cerradas": 18,
     "ganadas": 7,
-    "pendientes": 1
+    "pendientes": 4
    },
    "error_precio": {
     "ganancia": -6.2,
     "roi": -0.4769,
     "cerradas": 13,
     "ganadas": 2,
-    "pendientes": 12
+    "pendientes": 15
    }
   }
  },
- "actualizado": "2026-12-18T11:37-05:00"
+ "actualizado": "2026-12-19T00:56-05:00"
 }

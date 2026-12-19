@@ -1,34 +1,36 @@
 {
- "actualizado": "2026-12-18T11:37-05:00",
+ "actualizado": "2026-12-19T00:56-05:00",
  "umbral": 0.02,
  "picks": [
   {
-   "inicio": "2026-12-18T12:30-05:00",
-   "liga": "Serie A",
-   "partido": "Frosinone vs Lazio",
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "Cambuur vs Groningen",
    "mercado": "Total de goles",
    "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.15,
-   "prob_pinnacle": 0.332,
-   "cuota_justa": 3.01,
-   "ventaja": 0.046,
-   "kelly": 0.021,
+   "cuota_betplay": 3.65,
+   "prob_pinnacle": 0.286,
+   "cuota_justa": 3.5,
+   "ventaja": 0.044,
+   "kelly": 0.017,
    "idea": "goles-OT_OVER",
    "clave": [
     "goles",
     "OT_OVER",
     4.5
    ],
-   "local": "Frosinone",
-   "visita": "Lazio",
-   "fecha": "2026-12-18",
+   "local": "Cambuur",
+   "visita": "Groningen",
+   "fecha": "2026-12-20",
    "senales": {
-    "modelo": 0.324,
-    "rachas": 0.425
+    "modelo": 0.485,
+    "rachas": 0.375
    },
    "veredicto": "respaldado",
    "en_contra": [],
-   "misma_idea": []
+   "misma_idea": [
+    "Más de 5.5"
+   ]
   },
   {
    "inicio": "2026-12-19T10:00-05:00",
@@ -36,11 +38,11 @@
    "partido": "Middlesbrough vs Portsmouth",
    "mercado": "Total de goles",
    "seleccion": "Menos de 1.5",
-   "cuota_betplay": 4.5,
-   "prob_pinnacle": 0.237,
-   "cuota_justa": 4.22,
-   "ventaja": 0.067,
-   "kelly": 0.019,
+   "cuota_betplay": 4.4,
+   "prob_pinnacle": 0.236,
+   "cuota_justa": 4.24,
+   "ventaja": 0.038,
+   "kelly": 0.011,
    "idea": "goles-OT_UNDER",
    "clave": [
     "goles",
@@ -62,120 +64,161 @@
   {
    "inicio": "2026-12-19T10:00-05:00",
    "liga": "Escocia",
-   "partido": "Hibernian vs St Johnstone",
+   "partido": "Dundee United vs Kilmarnock",
    "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 4.9,
-   "prob_pinnacle": 0.217,
-   "cuota_justa": 4.61,
-   "ventaja": 0.063,
-   "kelly": 0.016,
+   "cuota_betplay": 3.6,
+   "prob_pinnacle": 0.284,
+   "cuota_justa": 3.52,
+   "ventaja": 0.022,
+   "kelly": 0.009,
    "idea": "visita",
    "clave": [
     "1x2",
     "OT_TWO",
     null
    ],
-   "local": "Hibernian",
-   "visita": "St Johnstone",
+   "local": "Dundee United",
+   "visita": "Kilmarnock",
    "fecha": "2026-12-19",
    "senales": {
-    "modelo": 0.27,
-    "rachas": 0.567,
-    "cruces": 0.333
+    "modelo": 0.32,
+    "rachas": 0.4,
+    "cruces": 0.4
    },
    "veredicto": "respaldado",
    "en_contra": [],
    "misma_idea": []
   },
   {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Middlesbrough vs Portsmouth",
-   "mercado": "Total de goles de Middlesbrough",
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "Feyenoord vs Twente",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "cuota_betplay": 3.4,
+   "prob_pinnacle": 0.3,
+   "cuota_justa": 3.33,
+   "ventaja": 0.02,
+   "kelly": 0.008,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "local": "Feyenoord",
+   "visita": "Twente",
+   "fecha": "2026-12-20",
+   "senales": {
+    "modelo": 0.278,
+    "rachas": 0.4,
+    "cruces": 0.333
+   },
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": [
+    "Más de 5.5"
+   ]
+  }
+ ],
+ "errores": [
+  {
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Bundesliga",
+   "partido": "RB Leipzig vs Borussia Dortmund",
+   "mercado": "Apuesta sin empate",
+   "seleccion": "2",
+   "cuota_betplay": 2.7,
+   "prob_pinnacle": 0.435,
+   "cuota_justa": 2.3,
+   "ventaja": 0.175,
+   "kelly": 0.103,
+   "idea": "visita",
+   "clave": [
+    "dnb",
+    "OT_TWO",
+    null
+   ],
+   "local": "RB Leipzig",
+   "visita": "Borussia Dortmund",
+   "fecha": "2026-12-19",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Bundesliga",
+   "partido": "RB Leipzig vs Borussia Dortmund",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 3.5,
+   "prob_pinnacle": 0.335,
+   "cuota_justa": 2.99,
+   "ventaja": 0.173,
+   "kelly": 0.069,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "RB Leipzig",
+   "visita": "Borussia Dortmund",
+   "fecha": "2026-12-19",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Bundesliga",
+   "partido": "RB Leipzig vs Borussia Dortmund",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "X2",
+   "cuota_betplay": 1.97,
+   "prob_pinnacle": 0.565,
+   "cuota_justa": 1.77,
+   "ventaja": 0.113,
+   "kelly": 0.117,
+   "idea": "visita",
+   "clave": [
+    "dc",
+    "OT_CROSS_OR_TWO",
+    null
+   ],
+   "local": "RB Leipzig",
+   "visita": "Borussia Dortmund",
+   "fecha": "2026-12-19",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Bundesliga",
+   "partido": "RB Leipzig vs Borussia Dortmund",
+   "mercado": "Total de goles de RB Leipzig",
    "seleccion": "Menos de 1.5",
    "cuota_betplay": 2.6,
-   "prob_pinnacle": 0.393,
-   "cuota_justa": 2.55,
-   "ventaja": 0.021,
-   "kelly": 0.013,
+   "prob_pinnacle": 0.42,
+   "cuota_justa": 2.38,
+   "ventaja": 0.091,
+   "kelly": 0.057,
    "idea": "goles_l-OT_UNDER",
    "clave": [
     "goles_l",
     "OT_UNDER",
     1.5
    ],
-   "local": "Middlesbrough",
-   "visita": "Portsmouth",
+   "local": "RB Leipzig",
+   "visita": "Borussia Dortmund",
    "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.496,
-    "rachas": 0.625,
-    "cruces": 1.0
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
   },
-  {
-   "inicio": "2026-12-19T08:00-05:00",
-   "liga": "LaLiga",
-   "partido": "Sevilla vs Santander",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 5.75,
-   "prob_pinnacle": 0.184,
-   "cuota_justa": 5.43,
-   "ventaja": 0.058,
-   "kelly": 0.012,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Sevilla",
-   "visita": "Santander",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.231,
-    "rachas": 0.3
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Escocia",
-   "partido": "Motherwell vs Dundee",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.5,
-   "prob_pinnacle": 0.228,
-   "cuota_justa": 4.39,
-   "ventaja": 0.026,
-   "kelly": 0.007,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Motherwell",
-   "visita": "Dundee",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.227,
-    "rachas": 0.3,
-    "cruces": 0.4
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  }
- ],
- "errores": [
   {
    "inicio": "2026-12-20T08:30-05:00",
    "liga": "Eredivisie",
@@ -201,84 +244,32 @@
    "en_contra": []
   },
   {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Middlesbrough FC vs Portsmouth FC",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 4.5,
-   "prob_pinnacle": 0.238,
-   "cuota_justa": 4.2,
-   "ventaja": 0.071,
-   "kelly": 0.02,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Middlesbrough FC",
-   "visita": "Portsmouth FC",
-   "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:00-05:00",
+   "inicio": "2026-12-20T08:30-05:00",
    "liga": "Eredivisie",
-   "partido": "Telstar vs Willem II",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.9,
-   "prob_pinnacle": 0.218,
-   "cuota_justa": 4.59,
-   "ventaja": 0.068,
-   "kelly": 0.017,
-   "idea": "visita",
+   "partido": "Feyenoord vs Twente",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 5.5",
+   "cuota_betplay": 6.25,
+   "prob_pinnacle": 0.172,
+   "cuota_justa": 5.81,
+   "ventaja": 0.075,
+   "kelly": 0.014,
+   "idea": "goles-OT_OVER",
    "clave": [
-    "1x2",
-    "OT_TWO",
-    null
+    "goles",
+    "OT_OVER",
+    5.5
    ],
-   "local": "Telstar",
-   "visita": "Willem II",
-   "fecha": "2026-12-18",
+   "local": "Feyenoord",
+   "visita": "Twente",
+   "fecha": "2026-12-20",
    "senales": {
-    "modelo": 0.173,
-    "rachas": 0.2
+    "modelo": 0.145,
+    "rachas": 0.1,
+    "cruces": 0.333
    },
    "veredicto": "sin datos suficientes",
    "en_contra": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Middlesbrough vs Portsmouth",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 4.5,
-   "prob_pinnacle": 0.237,
-   "cuota_justa": 4.22,
-   "ventaja": 0.067,
-   "kelly": 0.019,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Middlesbrough",
-   "visita": "Portsmouth",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.283,
-    "rachas": 0.375,
-    "cruces": 0.667
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
   },
   {
    "inicio": "2026-12-20T08:30-05:00",
@@ -305,150 +296,114 @@
    "en_contra": []
   },
   {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Escocia",
-   "partido": "Hibernian vs St Johnstone",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.9,
-   "prob_pinnacle": 0.217,
-   "cuota_justa": 4.61,
-   "ventaja": 0.063,
-   "kelly": 0.016,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Hibernian",
-   "visita": "St Johnstone",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.27,
-    "rachas": 0.567,
-    "cruces": 0.333
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-19T08:00-05:00",
-   "liga": "LaLiga",
-   "partido": "Sevilla vs Santander",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 5.75,
-   "prob_pinnacle": 0.184,
-   "cuota_justa": 5.43,
-   "ventaja": 0.058,
-   "kelly": 0.012,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Sevilla",
-   "visita": "Santander",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.231,
-    "rachas": 0.3
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Escocia",
-   "partido": "Hibernian vs St Johnstone",
-   "mercado": "Resultado Final",
-   "seleccion": "X",
-   "cuota_betplay": 4.25,
-   "prob_pinnacle": 0.249,
-   "cuota_justa": 4.02,
-   "ventaja": 0.058,
-   "kelly": 0.018,
-   "idea": "otro",
-   "clave": [
-    "1x2",
-    "OT_CROSS",
-    null
-   ],
-   "local": "Hibernian",
-   "visita": "St Johnstone",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.239,
-    "rachas": 0.083,
-    "cruces": 0.333
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2026-12-19T12:30-05:00",
-   "liga": "Bundesliga",
-   "partido": "RB Leipzig vs Borussia Dortmund",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 3.15,
-   "prob_pinnacle": 0.335,
-   "cuota_justa": 2.99,
-   "ventaja": 0.055,
-   "kelly": 0.026,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "RB Leipzig",
-   "visita": "Borussia Dortmund",
-   "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:45-05:00",
+   "inicio": "2026-12-19T09:30-05:00",
    "liga": "Copas nacionales",
-   "partido": "Stade Bordelais vs FC Lorient",
-   "mercado": "Total de goles de Lorient",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 2.05,
-   "prob_pinnacle": 0.512,
-   "cuota_justa": 1.95,
-   "ventaja": 0.05,
-   "kelly": 0.048,
-   "idea": "goles_v-OT_UNDER",
+   "partido": "FC Chambly Oise vs Epinal",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 3.95,
+   "prob_pinnacle": 0.268,
+   "cuota_justa": 3.73,
+   "ventaja": 0.059,
+   "kelly": 0.02,
+   "idea": "visita",
    "clave": [
-    "goles_v",
-    "OT_UNDER",
-    2.5
+    "1x2",
+    "OT_TWO",
+    null
    ],
-   "local": "Stade Bordelais",
-   "visita": "FC Lorient",
-   "fecha": "2026-12-18",
+   "local": "FC Chambly Oise",
+   "visita": "Epinal",
+   "fecha": "2026-12-19",
    "senales": {},
    "veredicto": "sin datos suficientes",
    "en_contra": []
   },
   {
-   "inicio": "2026-12-18T12:30-05:00",
-   "liga": "Serie A",
-   "partido": "Frosinone vs Lazio",
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "partido": "Besiktas Istanbul vs Caykur Rizespor",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 5.5",
+   "cuota_betplay": 6.0,
+   "prob_pinnacle": 0.176,
+   "cuota_justa": 5.68,
+   "ventaja": 0.056,
+   "kelly": 0.011,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    5.5
+   ],
+   "local": "Besiktas Istanbul",
+   "visita": "Caykur Rizespor",
+   "fecha": "2026-12-20",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "partido": "Besiktas Istanbul vs Caykur Rizespor",
    "mercado": "Total de goles",
    "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.15,
-   "prob_pinnacle": 0.332,
-   "cuota_justa": 3.01,
-   "ventaja": 0.046,
+   "cuota_betplay": 3.4,
+   "prob_pinnacle": 0.31,
+   "cuota_justa": 3.23,
+   "ventaja": 0.054,
+   "kelly": 0.023,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "local": "Besiktas Istanbul",
+   "visita": "Caykur Rizespor",
+   "fecha": "2026-12-20",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "Cambuur vs Groningen",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 5.5",
+   "cuota_betplay": 6.75,
+   "prob_pinnacle": 0.156,
+   "cuota_justa": 6.41,
+   "ventaja": 0.053,
+   "kelly": 0.009,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    5.5
+   ],
+   "local": "Cambuur",
+   "visita": "Groningen",
+   "fecha": "2026-12-20",
+   "senales": {
+    "modelo": 0.313,
+    "rachas": 0.375
+   },
+   "veredicto": "respaldado",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "partido": "Besiktas vs Rizespor",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "cuota_betplay": 3.4,
+   "prob_pinnacle": 0.309,
+   "cuota_justa": 3.24,
+   "ventaja": 0.051,
    "kelly": 0.021,
    "idea": "goles-OT_OVER",
    "clave": [
@@ -456,63 +411,42 @@
     "OT_OVER",
     4.5
    ],
-   "local": "Frosinone",
-   "visita": "Lazio",
-   "fecha": "2026-12-18",
+   "local": "Besiktas",
+   "visita": "Rizespor",
+   "fecha": "2026-12-20",
    "senales": {
-    "modelo": 0.324,
-    "rachas": 0.425
+    "modelo": 0.263,
+    "rachas": 0.2,
+    "cruces": 0.0
    },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
+   "veredicto": "en contra",
+   "en_contra": [
+    "rachas",
+    "cruces"
+   ]
   },
   {
-   "inicio": "2026-12-19T12:30-05:00",
-   "liga": "Bundesliga",
-   "partido": "RB Leipzig vs Borussia Dortmund",
-   "mercado": "Apuesta sin empate",
-   "seleccion": "2",
-   "cuota_betplay": 2.4,
-   "prob_pinnacle": 0.435,
-   "cuota_justa": 2.3,
-   "ventaja": 0.044,
-   "kelly": 0.032,
-   "idea": "visita",
-   "clave": [
-    "dnb",
-    "OT_TWO",
-    null
-   ],
-   "local": "RB Leipzig",
-   "visita": "Borussia Dortmund",
-   "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-19T15:00-05:00",
-   "liga": "Eredivisie",
-   "partido": "Utrecht vs Heerenveen",
+   "inicio": "2026-12-20T11:00-05:00",
+   "liga": "Turquía",
+   "partido": "Besiktas vs Rizespor",
    "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 6.25,
-   "prob_pinnacle": 0.167,
-   "cuota_justa": 5.99,
-   "ventaja": 0.044,
-   "kelly": 0.008,
-   "idea": "goles-OT_UNDER",
+   "seleccion": "Más de 5.5",
+   "cuota_betplay": 6.0,
+   "prob_pinnacle": 0.175,
+   "cuota_justa": 5.71,
+   "ventaja": 0.05,
+   "kelly": 0.01,
+   "idea": "goles-OT_OVER",
    "clave": [
     "goles",
-    "OT_UNDER",
-    1.5
+    "OT_OVER",
+    5.5
    ],
-   "local": "Utrecht",
-   "visita": "Heerenveen",
-   "fecha": "2026-12-19",
+   "local": "Besiktas",
+   "visita": "Rizespor",
+   "fecha": "2026-12-20",
    "senales": {
-    "modelo": 0.137,
+    "modelo": 0.135,
     "rachas": 0.1,
     "cruces": 0.0
    },
@@ -522,49 +456,25 @@
    ]
   },
   {
-   "inicio": "2026-12-19T15:00-05:00",
-   "liga": "Eredivisie",
-   "partido": "FC Utrecht vs SC Heerenveen",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 6.25,
-   "prob_pinnacle": 0.167,
-   "cuota_justa": 5.99,
-   "ventaja": 0.044,
-   "kelly": 0.008,
-   "idea": "goles-OT_UNDER",
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Bundesliga",
+   "partido": "RB Leipzig vs Borussia Dortmund",
+   "mercado": "Total de goles de RB Leipzig",
+   "seleccion": "Menos de 2.5",
+   "cuota_betplay": 1.52,
+   "prob_pinnacle": 0.69,
+   "cuota_justa": 1.45,
+   "ventaja": 0.049,
+   "kelly": 0.094,
+   "idea": "goles_l-OT_UNDER",
    "clave": [
-    "goles",
+    "goles_l",
     "OT_UNDER",
-    1.5
+    2.5
    ],
-   "local": "FC Utrecht",
-   "visita": "SC Heerenveen",
+   "local": "RB Leipzig",
+   "visita": "Borussia Dortmund",
    "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:45-05:00",
-   "liga": "Copas nacionales",
-   "partido": "Stade Bordelais vs FC Lorient",
-   "mercado": "Total de goles de Lorient",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 3.95,
-   "prob_pinnacle": 0.263,
-   "cuota_justa": 3.81,
-   "ventaja": 0.037,
-   "kelly": 0.013,
-   "idea": "goles_v-OT_UNDER",
-   "clave": [
-    "goles_v",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Stade Bordelais",
-   "visita": "FC Lorient",
-   "fecha": "2026-12-18",
    "senales": {},
    "veredicto": "sin datos suficientes",
    "en_contra": []
@@ -572,29 +482,109 @@
   {
    "inicio": "2026-12-19T10:00-05:00",
    "liga": "Championship",
-   "partido": "Southampton vs Blackburn",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 5.1,
-   "prob_pinnacle": 0.203,
-   "cuota_justa": 4.93,
-   "ventaja": 0.035,
-   "kelly": 0.009,
-   "idea": "visita",
+   "partido": "Middlesbrough FC vs Portsmouth FC",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 4.4,
+   "prob_pinnacle": 0.238,
+   "cuota_justa": 4.2,
+   "ventaja": 0.047,
+   "kelly": 0.014,
+   "idea": "goles-OT_UNDER",
    "clave": [
-    "1x2",
-    "OT_TWO",
-    null
+    "goles",
+    "OT_UNDER",
+    1.5
    ],
-   "local": "Southampton",
-   "visita": "Blackburn",
+   "local": "Middlesbrough FC",
+   "visita": "Portsmouth FC",
    "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.165,
-    "rachas": 0.125
-   },
+   "senales": {},
    "veredicto": "sin datos suficientes",
    "en_contra": []
+  },
+  {
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "Cambuur vs Groningen",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "cuota_betplay": 3.65,
+   "prob_pinnacle": 0.286,
+   "cuota_justa": 3.5,
+   "ventaja": 0.044,
+   "kelly": 0.017,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "local": "Cambuur",
+   "visita": "Groningen",
+   "fecha": "2026-12-20",
+   "senales": {
+    "modelo": 0.485,
+    "rachas": 0.375
+   },
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": [
+    "Más de 5.5"
+   ]
+  },
+  {
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "SC Cambuur vs FC Groningen",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 4.5",
+   "cuota_betplay": 3.65,
+   "prob_pinnacle": 0.286,
+   "cuota_justa": 3.5,
+   "ventaja": 0.044,
+   "kelly": 0.017,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    4.5
+   ],
+   "local": "SC Cambuur",
+   "visita": "FC Groningen",
+   "fecha": "2026-12-20",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-19T10:00-05:00",
+   "liga": "Championship",
+   "partido": "Middlesbrough vs Portsmouth",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 4.4,
+   "prob_pinnacle": 0.236,
+   "cuota_justa": 4.24,
+   "ventaja": 0.038,
+   "kelly": 0.011,
+   "idea": "goles-OT_UNDER",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    1.5
+   ],
+   "local": "Middlesbrough",
+   "visita": "Portsmouth",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.283,
+    "rachas": 0.375,
+    "cruces": 0.667
+   },
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": []
   },
   {
    "inicio": "2026-12-19T10:00-05:00",
@@ -621,39 +611,44 @@
    "en_contra": []
   },
   {
-   "inicio": "2026-12-19T12:30-05:00",
-   "liga": "Bundesliga",
-   "partido": "RB Leipzig vs Borussia Dortmund",
-   "mercado": "Doble Oportunidad",
-   "seleccion": "X2",
-   "cuota_betplay": 1.83,
-   "prob_pinnacle": 0.565,
-   "cuota_justa": 1.77,
+   "inicio": "2026-12-19T14:45-05:00",
+   "liga": "Bélgica",
+   "partido": "Lommel SK vs RAAL La Louviere",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 2.88,
+   "prob_pinnacle": 0.359,
+   "cuota_justa": 2.79,
    "ventaja": 0.034,
-   "kelly": 0.041,
+   "kelly": 0.018,
    "idea": "visita",
    "clave": [
-    "dc",
-    "OT_CROSS_OR_TWO",
+    "1x2",
+    "OT_TWO",
     null
    ],
-   "local": "RB Leipzig",
-   "visita": "Borussia Dortmund",
+   "local": "Lommel SK",
+   "visita": "RAAL La Louviere",
    "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
+   "senales": {
+    "modelo": 0.202,
+    "rachas": 0.4
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo"
+   ]
   },
   {
-   "inicio": "2026-12-20T08:30-05:00",
+   "inicio": "2026-12-19T15:00-05:00",
    "liga": "Eredivisie",
-   "partido": "SC Cambuur vs FC Groningen",
+   "partido": "FC Utrecht vs SC Heerenveen",
    "mercado": "Total de goles",
    "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.6,
-   "prob_pinnacle": 0.286,
-   "cuota_justa": 3.5,
-   "ventaja": 0.03,
+   "cuota_betplay": 3.85,
+   "prob_pinnacle": 0.268,
+   "cuota_justa": 3.73,
+   "ventaja": 0.032,
    "kelly": 0.011,
    "idea": "goles-OT_OVER",
    "clave": [
@@ -661,9 +656,125 @@
     "OT_OVER",
     4.5
    ],
-   "local": "SC Cambuur",
-   "visita": "FC Groningen",
-   "fecha": "2026-12-20",
+   "local": "FC Utrecht",
+   "visita": "SC Heerenveen",
+   "fecha": "2026-12-19",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-19T10:00-05:00",
+   "liga": "Escocia",
+   "partido": "St Mirren vs Falkirk",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 2.38,
+   "prob_pinnacle": 0.433,
+   "cuota_justa": 2.31,
+   "ventaja": 0.031,
+   "kelly": 0.022,
+   "idea": "local",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "local": "St Mirren",
+   "visita": "Falkirk",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.242,
+    "rachas": 0.3,
+    "cruces": 0.75
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2026-12-19T12:30-05:00",
+   "liga": "Premier League",
+   "partido": "Liverpool vs Tottenham",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 3.5",
+   "cuota_betplay": 2.4,
+   "prob_pinnacle": 0.429,
+   "cuota_justa": 2.33,
+   "ventaja": 0.03,
+   "kelly": 0.021,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    3.5
+   ],
+   "local": "Liverpool",
+   "visita": "Tottenham",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.319,
+    "rachas": 0.083,
+    "cruces": 0.5
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2026-12-19T12:15-05:00",
+   "liga": "Bélgica",
+   "partido": "Cercle Brugge vs Waregem",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 3.05,
+   "prob_pinnacle": 0.337,
+   "cuota_justa": 2.97,
+   "ventaja": 0.028,
+   "kelly": 0.014,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "Cercle Brugge",
+   "visita": "Waregem",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.357,
+    "rachas": 0.4,
+    "cruces": 0.25
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
+   ]
+  },
+  {
+   "inicio": "2026-12-19T09:30-05:00",
+   "liga": "Copas nacionales",
+   "partido": "Saint-Pryve Saint-Hilaire FC vs US Orleans",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 4.8,
+   "prob_pinnacle": 0.214,
+   "cuota_justa": 4.67,
+   "ventaja": 0.027,
+   "kelly": 0.007,
+   "idea": "local",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "local": "Saint-Pryve Saint-Hilaire FC",
+   "visita": "US Orleans",
+   "fecha": "2026-12-19",
    "senales": {},
    "veredicto": "sin datos suficientes",
    "en_contra": []
@@ -671,79 +782,58 @@
   {
    "inicio": "2026-12-19T12:30-05:00",
    "liga": "Bundesliga",
-   "partido": "RB Leipzig vs Borussia Dortmund",
-   "mercado": "Total de goles de RB Leipzig",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 2.45,
-   "prob_pinnacle": 0.42,
-   "cuota_justa": 2.38,
-   "ventaja": 0.028,
-   "kelly": 0.02,
-   "idea": "goles_l-OT_UNDER",
+   "partido": "RB Leipzig vs Dortmund",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 1.86,
+   "prob_pinnacle": 0.552,
+   "cuota_justa": 1.81,
+   "ventaja": 0.027,
+   "kelly": 0.031,
+   "idea": "local",
    "clave": [
-    "goles_l",
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "local": "RB Leipzig",
+   "visita": "Dortmund",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.344,
+    "rachas": 0.375,
+    "cruces": 0.333
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas",
+    "cruces"
+   ]
+  },
+  {
+   "inicio": "2026-12-19T12:45-05:00",
+   "liga": "Eredivisie",
+   "partido": "For Sittard vs Sparta Rotterdam",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 4.8,
+   "prob_pinnacle": 0.214,
+   "cuota_justa": 4.67,
+   "ventaja": 0.027,
+   "kelly": 0.007,
+   "idea": "goles-OT_UNDER",
+   "clave": [
+    "goles",
     "OT_UNDER",
     1.5
    ],
-   "local": "RB Leipzig",
-   "visita": "Borussia Dortmund",
-   "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Escocia",
-   "partido": "Motherwell vs Dundee",
-   "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 4.5,
-   "prob_pinnacle": 0.228,
-   "cuota_justa": 4.39,
-   "ventaja": 0.026,
-   "kelly": 0.007,
-   "idea": "visita",
-   "clave": [
-    "1x2",
-    "OT_TWO",
-    null
-   ],
-   "local": "Motherwell",
-   "visita": "Dundee",
+   "local": "For Sittard",
+   "visita": "Sparta Rotterdam",
    "fecha": "2026-12-19",
    "senales": {
-    "modelo": 0.227,
-    "rachas": 0.3,
-    "cruces": 0.4
-   },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Escocia",
-   "partido": "Dundee United vs Kilmarnock",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 4.5",
-   "cuota_betplay": 3.65,
-   "prob_pinnacle": 0.281,
-   "cuota_justa": 3.56,
-   "ventaja": 0.026,
-   "kelly": 0.01,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    4.5
-   ],
-   "local": "Dundee United",
-   "visita": "Kilmarnock",
-   "fecha": "2026-12-19",
-   "senales": {
-    "modelo": 0.234,
-    "rachas": 0.3,
+    "modelo": 0.196,
+    "rachas": 0.2,
     "cruces": 0.0
    },
    "veredicto": "en contra",
@@ -752,76 +842,34 @@
    ]
   },
   {
-   "inicio": "2026-12-18T12:00-05:00",
-   "liga": "Copas nacionales",
-   "partido": "Stade Reims vs FC Rouen",
+   "inicio": "2026-12-19T10:00-05:00",
+   "liga": "Escocia",
+   "partido": "Hibernian vs St Johnstone",
    "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 5.3,
-   "prob_pinnacle": 0.193,
-   "cuota_justa": 5.18,
-   "ventaja": 0.023,
-   "kelly": 0.005,
-   "idea": "visita",
+   "seleccion": "X",
+   "cuota_betplay": 4.25,
+   "prob_pinnacle": 0.241,
+   "cuota_justa": 4.15,
+   "ventaja": 0.024,
+   "kelly": 0.007,
+   "idea": "otro",
    "clave": [
     "1x2",
-    "OT_TWO",
+    "OT_CROSS",
     null
    ],
-   "local": "Stade Reims",
-   "visita": "FC Rouen",
-   "fecha": "2026-12-18",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:45-05:00",
-   "liga": "Copas nacionales",
-   "partido": "Stade Bordelais vs FC Lorient",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 2.75,
-   "prob_pinnacle": 0.372,
-   "cuota_justa": 2.69,
-   "ventaja": 0.023,
-   "kelly": 0.013,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    2.5
-   ],
-   "local": "Stade Bordelais",
-   "visita": "FC Lorient",
-   "fecha": "2026-12-18",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:45-05:00",
-   "liga": "Copas nacionales",
-   "partido": "Stade Bordelais vs FC Lorient",
-   "mercado": "Total de goles de Lorient",
-   "seleccion": "Menos de 3.5",
-   "cuota_betplay": 1.4,
-   "prob_pinnacle": 0.731,
-   "cuota_justa": 1.37,
-   "ventaja": 0.023,
-   "kelly": 0.057,
-   "idea": "goles_v-OT_UNDER",
-   "clave": [
-    "goles_v",
-    "OT_UNDER",
-    3.5
-   ],
-   "local": "Stade Bordelais",
-   "visita": "FC Lorient",
-   "fecha": "2026-12-18",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
+   "local": "Hibernian",
+   "visita": "St Johnstone",
+   "fecha": "2026-12-19",
+   "senales": {
+    "modelo": 0.239,
+    "rachas": 0.083,
+    "cruces": 0.333
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "rachas"
+   ]
   },
   {
    "inicio": "2026-12-20T08:30-05:00",
@@ -848,132 +896,94 @@
    "en_contra": []
   },
   {
-   "inicio": "2026-12-18T14:00-05:00",
-   "liga": "Eredivisie",
-   "partido": "Telstar vs Willem II",
-   "mercado": "Apuesta sin empate",
+   "inicio": "2026-12-19T10:00-05:00",
+   "liga": "Escocia",
+   "partido": "Dundee United vs Kilmarnock",
+   "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 3.55,
-   "prob_pinnacle": 0.288,
-   "cuota_justa": 3.47,
+   "cuota_betplay": 3.6,
+   "prob_pinnacle": 0.284,
+   "cuota_justa": 3.52,
    "ventaja": 0.022,
    "kelly": 0.009,
    "idea": "visita",
    "clave": [
-    "dnb",
+    "1x2",
     "OT_TWO",
     null
    ],
-   "local": "Telstar",
-   "visita": "Willem II",
-   "fecha": "2026-12-18",
-   "senales": {
-    "modelo": 0.221,
-    "rachas": 0.333
-   },
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-18T14:45-05:00",
-   "liga": "Copas nacionales",
-   "partido": "Stade Bordelais vs FC Lorient",
-   "mercado": "Total de goles de Stade Bordelais",
-   "seleccion": "Más de 0.5",
-   "cuota_betplay": 2.2,
-   "prob_pinnacle": 0.465,
-   "cuota_justa": 2.15,
-   "ventaja": 0.022,
-   "kelly": 0.019,
-   "idea": "goles_l-OT_OVER",
-   "clave": [
-    "goles_l",
-    "OT_OVER",
-    0.5
-   ],
-   "local": "Stade Bordelais",
-   "visita": "FC Lorient",
-   "fecha": "2026-12-18",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Middlesbrough vs Portsmouth",
-   "mercado": "Total de goles de Middlesbrough",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 2.6,
-   "prob_pinnacle": 0.393,
-   "cuota_justa": 2.55,
-   "ventaja": 0.021,
-   "kelly": 0.013,
-   "idea": "goles_l-OT_UNDER",
-   "clave": [
-    "goles_l",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Middlesbrough",
-   "visita": "Portsmouth",
+   "local": "Dundee United",
+   "visita": "Kilmarnock",
    "fecha": "2026-12-19",
    "senales": {
-    "modelo": 0.496,
-    "rachas": 0.625,
-    "cruces": 1.0
+    "modelo": 0.32,
+    "rachas": 0.4,
+    "cruces": 0.4
    },
    "veredicto": "respaldado",
    "en_contra": [],
    "misma_idea": []
   },
   {
-   "inicio": "2026-12-19T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Middlesbrough FC vs Portsmouth FC",
-   "mercado": "Total de goles de Middlesbrough",
+   "inicio": "2026-12-19T05:30-05:00",
+   "liga": "Turquía",
+   "partido": "Konyaspor vs Eyupspor",
+   "mercado": "Total de goles",
    "seleccion": "Menos de 1.5",
-   "cuota_betplay": 2.6,
-   "prob_pinnacle": 0.393,
-   "cuota_justa": 2.55,
-   "ventaja": 0.021,
-   "kelly": 0.013,
-   "idea": "goles_l-OT_UNDER",
+   "cuota_betplay": 4.0,
+   "prob_pinnacle": 0.255,
+   "cuota_justa": 3.92,
+   "ventaja": 0.02,
+   "kelly": 0.007,
+   "idea": "goles-OT_UNDER",
    "clave": [
-    "goles_l",
+    "goles",
     "OT_UNDER",
     1.5
    ],
-   "local": "Middlesbrough FC",
-   "visita": "Portsmouth FC",
+   "local": "Konyaspor",
+   "visita": "Eyupspor",
    "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
+   "senales": {
+    "modelo": 0.308,
+    "rachas": 0.3,
+    "cruces": 0.0
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
+   ]
   },
   {
-   "inicio": "2026-12-19T08:00-05:00",
-   "liga": "Turquía",
-   "partido": "Istanbul Basaksehir vs Erzurumspor FK",
+   "inicio": "2026-12-20T08:30-05:00",
+   "liga": "Eredivisie",
+   "partido": "Feyenoord vs Twente",
    "mercado": "Total de goles",
    "seleccion": "Más de 4.5",
-   "cuota_betplay": 5.0,
-   "prob_pinnacle": 0.204,
-   "cuota_justa": 4.9,
+   "cuota_betplay": 3.4,
+   "prob_pinnacle": 0.3,
+   "cuota_justa": 3.33,
    "ventaja": 0.02,
-   "kelly": 0.005,
+   "kelly": 0.008,
    "idea": "goles-OT_OVER",
    "clave": [
     "goles",
     "OT_OVER",
     4.5
    ],
-   "local": "Istanbul Basaksehir",
-   "visita": "Erzurumspor FK",
-   "fecha": "2026-12-19",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
+   "local": "Feyenoord",
+   "visita": "Twente",
+   "fecha": "2026-12-20",
+   "senales": {
+    "modelo": 0.278,
+    "rachas": 0.4,
+    "cruces": 0.333
+   },
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": [
+    "Más de 5.5"
+   ]
   }
  ]
 }
