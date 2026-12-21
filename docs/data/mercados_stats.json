@@ -1,113 +1,32 @@
 {
- "actualizado": "2026-12-21T03:36-05:00",
- "revisados": 12,
+ "actualizado": "2026-12-21T15:05-05:00",
+ "revisados": 6,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
-  {
-   "inicio": "2026-12-21 12:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Ittihad (KSA) - Al Shabab",
-   "mercado": "Total de tiros a puerta por parte de Al Ittihad (KSA) (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.32,
-   "esperado": 3.53,
-   "prob": 0.915,
-   "cuota_minima": 1.14,
-   "ventaja": 0.207,
-   "kelly": 0.648,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.83,
-     "tiros_puerta_contra": 4.33,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.17,
-     "tiros_puerta_contra": 3.17,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Número total de tiros por parte de Chelsea (Resuelta usando Opta Data)",
-   "seleccion": "Más de 14.5",
-   "cuota": 1.65,
-   "esperado": 17.83,
-   "prob": 0.705,
-   "cuota_minima": 1.48,
-   "ventaja": 0.163,
-   "kelly": 0.25,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.6,
-     "tiros_contra": 11.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 13.9,
-     "tiros_contra": 16.6,
-     "n": 10
-    }
-   }
-  },
   {
    "inicio": "2026-12-21 15:45",
    "liga": "Portugal",
    "partido": "Famalicão - FC Porto",
-   "mercado": "Total de Tiros de Esquina a favor de FC Porto",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.5,
-   "esperado": 4.7,
-   "prob": 0.769,
-   "cuota_minima": 1.35,
-   "ventaja": 0.154,
-   "kelly": 0.308,
-   "clave": "corners",
+   "mercado": "Total de tiros a puerta por parte de FC Porto (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.34,
+   "esperado": 4.04,
+   "prob": 0.915,
+   "cuota_minima": 1.14,
+   "ventaja": 0.227,
+   "kelly": 0.666,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 6.8,
-     "corners_contra": 3.0,
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 3.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 6.9,
-     "corners_contra": 3.0,
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 3.3,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 09:45",
-   "liga": "Arabia Saudita",
-   "partido": "Al Riyadh - Al Hilal",
-   "mercado": "Total de tiros a puerta por parte de Al Riyadh (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.44,
-   "esperado": 3.18,
-   "prob": 0.799,
-   "cuota_minima": 1.3,
-   "ventaja": 0.151,
-   "kelly": 0.343,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.71,
-     "tiros_puerta_contra": 5.57,
-     "n": 7
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.57,
-     "tiros_puerta_contra": 3.57,
-     "n": 7
     }
    }
   },
@@ -115,52 +34,25 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.54,
-   "esperado": 4.02,
-   "prob": 0.737,
-   "cuota_minima": 1.41,
-   "ventaja": 0.135,
-   "kelly": 0.25,
-   "clave": "atajadas",
+   "mercado": "Número total de tiros por parte de Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.53,
+   "esperado": 9.37,
+   "prob": 0.783,
+   "cuota_minima": 1.33,
+   "ventaja": 0.198,
+   "kelly": 0.375,
+   "clave": "tiros",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "atajadas": 2.2,
-     "atajadas_contra": null,
+     "tiros": 20.3,
+     "tiros_contra": 9.1,
      "n": 10
     },
     "visita_fuera": {
-     "atajadas": 3.7,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "LaLiga",
-   "partido": "Athletic Bilbao - Real Betis",
-   "mercado": "Total de Tiros de Esquina a favor de Athletic Bilbao",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.44,
-   "esperado": 7.3,
-   "prob": 0.786,
-   "cuota_minima": 1.32,
-   "ventaja": 0.132,
-   "kelly": 0.3,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.7,
-     "corners_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 6.8,
+     "tiros": 12.9,
+     "tiros_contra": 12.7,
      "n": 10
     }
    }
@@ -171,12 +63,12 @@
    "partido": "S.C. Braga - Académico Viseu",
    "mercado": "Total de Tiros de Esquina a favor de Académico Viseu",
    "seleccion": "Menos de 3.5",
-   "cuota": 1.47,
+   "cuota": 1.49,
    "esperado": 2.33,
    "prob": 0.77,
    "cuota_minima": 1.35,
-   "ventaja": 0.132,
-   "kelly": 0.28,
+   "ventaja": 0.147,
+   "kelly": 0.3,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -193,55 +85,55 @@
    }
   },
   {
-   "inicio": "2026-12-21 13:45",
-   "liga": "Portugal",
-   "partido": "Rio Ave - Benfica",
-   "mercado": "Total de Tiros de Esquina a favor de Benfica",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.48,
-   "esperado": 6.56,
-   "prob": 0.75,
-   "cuota_minima": 1.39,
-   "ventaja": 0.11,
-   "kelly": 0.23,
-   "clave": "corners",
-   "lado": "v",
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tarjetas - Inter",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.21,
+   "esperado": 1.58,
+   "prob": 0.923,
+   "cuota_minima": 1.13,
+   "ventaja": 0.117,
+   "kelly": 0.558,
+   "clave": "tarjetas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.2,
-     "corners_contra": 5.8,
+     "tarjetas": 0.9,
+     "tarjetas_contra": 1.4,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.6,
-     "corners_contra": 2.6,
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.6,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Número total de tiros por parte de Aston Villa (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 1.54,
-   "esperado": 13.83,
-   "prob": 0.719,
-   "cuota_minima": 1.45,
-   "ventaja": 0.107,
-   "kelly": 0.197,
-   "clave": "tiros",
-   "lado": "v",
+   "inicio": "2026-12-21 15:45",
+   "liga": "Portugal",
+   "partido": "Famalicão - FC Porto",
+   "mercado": "Total de tiros a puerta por parte de Famalicão (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.37,
+   "esperado": 3.27,
+   "prob": 0.812,
+   "cuota_minima": 1.28,
+   "ventaja": 0.112,
+   "kelly": 0.303,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 15.6,
-     "tiros_contra": 11.9,
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 3.2,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 13.9,
-     "tiros_contra": 16.6,
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 3.3,
      "n": 10
     }
    }
@@ -250,133 +142,133 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.62,
-   "esperado": 5.94,
-   "prob": 0.682,
-   "cuota_minima": 1.52,
-   "ventaja": 0.105,
-   "kelly": 0.17,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.8,
-     "tiros_puerta_contra": 3.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 4.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 25.5",
-   "cuota": 1.48,
-   "esperado": 29.85,
-   "prob": 0.741,
-   "cuota_minima": 1.4,
-   "ventaja": 0.097,
-   "kelly": 0.203,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.6,
-     "tiros_contra": 11.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 13.9,
-     "tiros_contra": 16.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "LaLiga",
-   "partido": "Athletic Bilbao - Real Betis",
-   "mercado": "Total de tarjetas - Real Betis",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.65,
-   "esperado": 2.05,
-   "prob": 0.664,
-   "cuota_minima": 1.57,
-   "ventaja": 0.095,
-   "kelly": 0.147,
-   "clave": "tarjetas",
+   "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.5,
+   "esperado": 4.02,
+   "prob": 0.737,
+   "cuota_minima": 1.41,
+   "ventaja": 0.106,
+   "kelly": 0.211,
+   "clave": "atajadas",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.4,
+     "atajadas": 2.2,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.7,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-21 15:45",
+   "liga": "Portugal",
+   "partido": "Famalicão - FC Porto",
+   "mercado": "Total de Tiros de Esquina a favor de FC Porto",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.3,
+   "esperado": 4.7,
+   "prob": 0.85,
+   "cuota_minima": 1.22,
+   "ventaja": 0.105,
+   "kelly": 0.351,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.8,
+     "corners_contra": 3.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.9,
+     "corners_contra": 3.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 14:45",
+   "liga": "League One",
+   "partido": "Mansfield Town - Leyton Orient",
+   "mercado": "Total de Tiros de Esquina a favor de Leyton Orient",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.36,
+   "esperado": 3.57,
+   "prob": 0.809,
+   "cuota_minima": 1.29,
+   "ventaja": 0.1,
+   "kelly": 0.277,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.9,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.6,
+     "corners_contra": 6.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.1,
+   "esperado": 3.27,
+   "prob": 0.994,
+   "cuota_minima": 1.05,
+   "ventaja": 0.093,
+   "kelly": 0.929,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.9,
+     "tarjetas_contra": 1.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
      "tarjetas_contra": 2.6,
      "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 1.9,
-     "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-21 15:00",
-   "liga": "LaLiga",
-   "partido": "Athletic Bilbao - Real Betis",
-   "mercado": "Total de Tiros de Esquina a favor de Real Betis",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.66,
-   "esperado": 3.86,
-   "prob": 0.654,
-   "cuota_minima": 1.59,
-   "ventaja": 0.085,
-   "kelly": 0.129,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 6.7,
-     "corners_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 6.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 13:45",
+   "inicio": "2026-12-21 15:45",
    "liga": "Portugal",
-   "partido": "Rio Ave - Benfica",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.32,
-   "esperado": 9.46,
-   "prob": 0.821,
-   "cuota_minima": 1.27,
-   "ventaja": 0.084,
-   "kelly": 0.263,
-   "clave": "corners",
+   "partido": "Famalicão - FC Porto",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.46,
+   "esperado": 7.65,
+   "prob": 0.745,
+   "cuota_minima": 1.4,
+   "ventaja": 0.088,
+   "kelly": 0.192,
+   "clave": "tiros_puerta",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 4.2,
-     "corners_contra": 5.8,
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 3.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.6,
-     "corners_contra": 2.6,
+     "tiros_puerta": 4.8,
+     "tiros_puerta_contra": 3.3,
      "n": 10
     }
    }
@@ -386,13 +278,13 @@
    "liga": "Serie A",
    "partido": "Inter - Lazio",
    "mercado": "Total de Tiros de Esquina a favor de Lazio",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.22,
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.96,
    "esperado": 3.55,
-   "prob": 0.886,
-   "cuota_minima": 1.17,
-   "ventaja": 0.081,
-   "kelly": 0.37,
+   "prob": 0.554,
+   "cuota_minima": 1.88,
+   "ventaja": 0.086,
+   "kelly": 0.089,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -436,83 +328,56 @@
    }
   },
   {
-   "inicio": "2026-12-22 14:45",
-   "liga": "League One",
-   "partido": "Mansfield Town - Leyton Orient",
-   "mercado": "Total de Tiros de Esquina a favor de Leyton Orient",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.33,
-   "esperado": 3.57,
-   "prob": 0.809,
-   "cuota_minima": 1.29,
-   "ventaja": 0.076,
-   "kelly": 0.229,
-   "clave": "corners",
-   "lado": "v",
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.58,
+   "esperado": 5.94,
+   "prob": 0.682,
+   "cuota_minima": 1.52,
+   "ventaja": 0.078,
+   "kelly": 0.135,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 3.9,
+     "tiros_puerta": 6.8,
+     "tiros_puerta_contra": 3.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.6,
-     "corners_contra": 6.1,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-21 09:45",
-   "liga": "Arabia Saudita",
-   "partido": "Al Riyadh - Al Hilal",
-   "mercado": "Total de tiros a puerta por parte de Al Hilal (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 1.83,
-   "esperado": 8.53,
-   "prob": 0.586,
-   "cuota_minima": 1.77,
-   "ventaja": 0.073,
-   "kelly": 0.087,
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de tiros a puerta por parte de Académico Viseu (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.85,
+   "esperado": 3.14,
+   "prob": 0.377,
+   "cuota_minima": 2.76,
+   "ventaja": 0.075,
+   "kelly": 0.041,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 3.71,
-     "tiros_puerta_contra": 5.57,
-     "n": 7
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 2.6,
+     "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 8.57,
-     "tiros_puerta_contra": 3.57,
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 5.86,
      "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 12:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Ittihad (KSA) - Al Shabab",
-   "mercado": "Total de tiros a puerta por parte de Al Shabab (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 3.0,
-   "esperado": 4.83,
-   "prob": 0.357,
-   "cuota_minima": 2.91,
-   "ventaja": 0.07,
-   "kelly": 0.035,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.83,
-     "tiros_puerta_contra": 4.33,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.17,
-     "tiros_puerta_contra": 3.17,
-     "n": 6
     }
    }
   },
@@ -520,16 +385,97 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
+   "mercado": "Total de tarjetas - Lazio",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.08,
+   "esperado": 1.61,
+   "prob": 0.994,
+   "cuota_minima": 1.05,
+   "ventaja": 0.073,
+   "kelly": 0.917,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.9,
+     "tarjetas_contra": 1.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.33,
+   "esperado": 6.09,
+   "prob": 0.796,
+   "cuota_minima": 1.31,
+   "ventaja": 0.059,
+   "kelly": 0.177,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 2.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
    "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.23,
-   "esperado": 9.65,
-   "prob": 0.869,
-   "cuota_minima": 1.2,
-   "ventaja": 0.069,
-   "kelly": 0.3,
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.24,
+   "esperado": 9.05,
+   "prob": 0.853,
+   "cuota_minima": 1.22,
+   "ventaja": 0.057,
+   "kelly": 0.239,
    "clave": "corners",
    "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 2.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de Tiros de Esquina a favor de Inter",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.46,
+   "esperado": 6.64,
+   "prob": 0.724,
+   "cuota_minima": 1.44,
+   "ventaja": 0.057,
+   "kelly": 0.123,
+   "clave": "corners",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "corners": 6.7,
@@ -544,326 +490,29 @@
    }
   },
   {
-   "inicio": "2026-12-21 15:00",
-   "liga": "LaLiga",
-   "partido": "Athletic Bilbao - Real Betis",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.43,
-   "esperado": 4.24,
-   "prob": 0.746,
-   "cuota_minima": 1.39,
-   "ventaja": 0.067,
-   "kelly": 0.156,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 2.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.4,
-     "tarjetas_contra": 1.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 12:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Ittihad (KSA) - Al Shabab",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.5,
-   "esperado": 8.87,
-   "prob": 0.711,
-   "cuota_minima": 1.46,
-   "ventaja": 0.066,
-   "kelly": 0.132,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.83,
-     "tiros_puerta_contra": 4.33,
-     "n": 6
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.17,
-     "tiros_puerta_contra": 3.17,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 09:45",
-   "liga": "Arabia Saudita",
-   "partido": "Al Riyadh - Al Hilal",
-   "mercado": "Total de Tiros de Esquina a favor de Al Hilal",
-   "seleccion": "Más de 8.5",
-   "cuota": 2.28,
-   "esperado": 8.56,
-   "prob": 0.467,
-   "cuota_minima": 2.23,
-   "ventaja": 0.064,
-   "kelly": 0.05,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 2.71,
-     "corners_contra": 6.86,
-     "n": 7
-    },
-    "visita_fuera": {
-     "corners": 7.43,
-     "corners_contra": 3.57,
-     "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tarjetas - Chelsea",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.12,
-   "esperado": 2.0,
-   "prob": 0.947,
-   "cuota_minima": 1.1,
-   "ventaja": 0.061,
-   "kelly": 0.505,
-   "clave": "tarjetas",
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 14.5",
+   "cuota": 1.55,
+   "esperado": 17.46,
+   "prob": 0.682,
+   "cuota_minima": 1.53,
+   "ventaja": 0.057,
+   "kelly": 0.103,
+   "clave": "tiros",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 3.9,
+     "tiros": 20.3,
+     "tiros_contra": 9.1,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.0,
+     "tiros": 12.9,
+     "tiros_contra": 12.7,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 12:00",
-   "liga": "Turquía",
-   "partido": "Trabzonspor - Kocaelispor",
-   "mercado": "Total de Tiros de Esquina a favor de Kocaelispor",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.08,
-   "esperado": 3.92,
-   "prob": 0.509,
-   "cuota_minima": 2.04,
-   "ventaja": 0.059,
-   "kelly": 0.054,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.8,
-     "corners_contra": 3.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.1,
-     "corners_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tiros a puerta por parte de Chelsea (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.6,
-   "esperado": 6.1,
-   "prob": 0.407,
-   "cuota_minima": 2.55,
-   "ventaja": 0.059,
-   "kelly": 0.037,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.5,
-     "tiros_puerta_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.5,
-     "tiros_puerta_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.11,
-   "esperado": 4.63,
-   "prob": 0.953,
-   "cuota_minima": 1.09,
-   "ventaja": 0.058,
-   "kelly": 0.529,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.72,
-   "esperado": 9.72,
-   "prob": 0.615,
-   "cuota_minima": 1.69,
-   "ventaja": 0.058,
-   "kelly": 0.081,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 6.2,
-     "corners_contra": 4.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.3,
-     "corners_contra": 5.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 12:00",
-   "liga": "Arabia Saudita",
-   "partido": "Al Ittihad (KSA) - Al Shabab",
-   "mercado": "Total de Tiros de Esquina a favor de Al Ittihad (KSA)",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.88,
-   "esperado": 6.35,
-   "prob": 0.563,
-   "cuota_minima": 1.85,
-   "ventaja": 0.058,
-   "kelly": 0.066,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.0,
-     "corners_contra": 5.0,
-     "n": 6
-    },
-    "visita_fuera": {
-     "corners": 5.33,
-     "corners_contra": 6.17,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 09:45",
-   "liga": "Arabia Saudita",
-   "partido": "Al Riyadh - Al Hilal",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 2.12,
-   "esperado": 10.71,
-   "prob": 0.497,
-   "cuota_minima": 2.09,
-   "ventaja": 0.054,
-   "kelly": 0.048,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.71,
-     "tiros_puerta_contra": 5.57,
-     "n": 7
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.57,
-     "tiros_puerta_contra": 3.57,
-     "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 13:45",
-   "liga": "Portugal",
-   "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.81,
-   "esperado": 9.05,
-   "prob": 0.582,
-   "cuota_minima": 1.79,
-   "ventaja": 0.053,
-   "kelly": 0.066,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 2.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 2.43,
-     "corners_contra": 6.57,
-     "n": 7
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 13:45",
-   "liga": "Portugal",
-   "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
-   "seleccion": "Menos de 5.5",
-   "cuota": 2.23,
-   "esperado": 6.09,
-   "prob": 0.471,
-   "cuota_minima": 2.21,
-   "ventaja": 0.05,
-   "kelly": 0.041,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 2.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 2.43,
-     "corners_contra": 6.57,
-     "n": 7
     }
    }
   }
