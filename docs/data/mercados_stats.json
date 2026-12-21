@@ -1,128 +1,20 @@
 {
- "actualizado": "2026-12-20T10:58-05:00",
- "revisados": 22,
+ "actualizado": "2026-12-21T00:56-05:00",
+ "revisados": 12,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de tiros a puerta por parte de PEC Zwolle (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.67,
-   "esperado": 4.57,
-   "prob": 0.784,
-   "cuota_minima": 1.33,
-   "ventaja": 0.31,
-   "kelly": 0.462,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 8.2,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 6.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Total de tiros a puerta por parte de TSG Hoffenheim (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.49,
-   "esperado": 3.95,
-   "prob": 0.861,
-   "cuota_minima": 1.21,
-   "ventaja": 0.283,
-   "kelly": 0.578,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.7,
-     "tiros_puerta_contra": 4.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.7,
-     "tiros_puerta_contra": 5.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Número total de tiros por parte de TSG Hoffenheim (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 18.5",
-   "cuota": 1.56,
-   "esperado": 14.39,
-   "prob": 0.791,
-   "cuota_minima": 1.32,
-   "ventaja": 0.234,
-   "kelly": 0.417,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 16.5,
-     "tiros_contra": 13.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 14.3,
-     "tiros_contra": 14.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:15",
-   "liga": "Serie B",
-   "partido": "Palermo - Virtus Entella",
-   "mercado": "Total de Tiros de Esquina a favor de Palermo",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.76,
-   "esperado": 4.41,
-   "prob": 0.7,
-   "cuota_minima": 1.49,
-   "ventaja": 0.232,
-   "kelly": 0.306,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.6,
-     "corners_contra": 5.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.5,
-     "n": 10
-    }
-   }
-  },
   {
    "inicio": "2026-12-21 15:00",
    "liga": "Premier League",
    "partido": "Chelsea - Aston Villa",
    "mercado": "Número total de tiros por parte de Chelsea (Resuelta usando Opta Data)",
    "seleccion": "Más de 14.5",
-   "cuota": 1.73,
+   "cuota": 1.75,
    "esperado": 17.83,
    "prob": 0.705,
    "cuota_minima": 1.48,
-   "ventaja": 0.219,
-   "kelly": 0.3,
+   "ventaja": 0.233,
+   "kelly": 0.311,
    "clave": "tiros",
    "lado": "l",
    "datos": {
@@ -134,60 +26,6 @@
     "visita_fuera": {
      "tiros": 13.9,
      "tiros_contra": 16.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Paradas del Portero - PSV Eindhoven (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.5,
-   "esperado": 3.47,
-   "prob": 0.812,
-   "cuota_minima": 1.28,
-   "ventaja": 0.218,
-   "kelly": 0.436,
-   "clave": "atajadas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "atajadas": 4.5,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.4,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Paradas del Portero - TSG Hoffenheim (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.64,
-   "esperado": 4.01,
-   "prob": 0.737,
-   "cuota_minima": 1.41,
-   "ventaja": 0.208,
-   "kelly": 0.326,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.6,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 3.5,
-     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -220,98 +58,17 @@
    }
   },
   {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Total de tiros a puerta por parte de 1. FC Union Berlin (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.48,
-   "esperado": 5.72,
-   "prob": 0.796,
-   "cuota_minima": 1.31,
-   "ventaja": 0.178,
-   "kelly": 0.371,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.7,
-     "tiros_puerta_contra": 4.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.7,
-     "tiros_puerta_contra": 5.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Número total de tiros por parte de Manchester United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 1.64,
-   "esperado": 13.83,
-   "prob": 0.718,
-   "cuota_minima": 1.45,
-   "ventaja": 0.178,
-   "kelly": 0.278,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.8,
-     "tiros_contra": 10.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.9,
-     "tiros_contra": 14.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de Tiros de Esquina a favor de PEC Zwolle",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.3,
-   "esperado": 4.72,
-   "prob": 0.902,
-   "cuota_minima": 1.15,
-   "ventaja": 0.173,
-   "kelly": 0.575,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.6,
-     "corners_contra": 4.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.9,
-     "corners_contra": 6.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-21 15:45",
    "liga": "Portugal",
    "partido": "Famalicão - FC Porto",
    "mercado": "Total de Tiros de Esquina a favor de FC Porto",
    "seleccion": "Menos de 6.5",
-   "cuota": 1.52,
+   "cuota": 1.5,
    "esperado": 4.7,
    "prob": 0.769,
    "cuota_minima": 1.35,
-   "ventaja": 0.169,
-   "kelly": 0.326,
+   "ventaja": 0.154,
+   "kelly": 0.308,
    "clave": "corners",
    "lado": "v",
    "datos": {
@@ -328,110 +85,83 @@
    }
   },
   {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Número total de tiros por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 19.5",
-   "cuota": 1.52,
-   "esperado": 15.88,
-   "prob": 0.765,
-   "cuota_minima": 1.36,
-   "ventaja": 0.163,
-   "kelly": 0.314,
-   "clave": "tiros",
+   "inicio": "2026-12-21 09:45",
+   "liga": "Arabia Saudita",
+   "partido": "Al Riyadh - Al Hilal",
+   "mercado": "Total de tiros a puerta por parte de Al Riyadh (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.44,
+   "esperado": 3.18,
+   "prob": 0.799,
+   "cuota_minima": 1.3,
+   "ventaja": 0.151,
+   "kelly": 0.343,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 15.8,
-     "tiros_contra": 10.4,
+     "tiros_puerta": 3.71,
+     "tiros_puerta_contra": 5.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "tiros_puerta": 8.57,
+     "tiros_puerta_contra": 3.57,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.54,
+   "esperado": 4.02,
+   "prob": 0.737,
+   "cuota_minima": 1.41,
+   "ventaja": 0.135,
+   "kelly": 0.25,
+   "clave": "atajadas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.2,
+     "atajadas_contra": null,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 15.9,
-     "tiros_contra": 14.6,
+     "atajadas": 3.7,
+     "atajadas_contra": null,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-20 13:00",
+   "inicio": "2026-12-22 13:45",
    "liga": "Portugal",
-   "partido": "CF Estrela - Marítimo Funchal",
-   "mercado": "Total de Tiros de Esquina a favor de Marítimo Funchal",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.58,
-   "esperado": 5.55,
-   "prob": 0.734,
-   "cuota_minima": 1.42,
-   "ventaja": 0.16,
-   "kelly": 0.276,
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de Tiros de Esquina a favor de Académico Viseu",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.47,
+   "esperado": 2.33,
+   "prob": 0.77,
+   "cuota_minima": 1.35,
+   "ventaja": 0.132,
+   "kelly": 0.28,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 3.6,
-     "corners_contra": 7.1,
+     "corners": 5.2,
+     "corners_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.67,
-     "corners_contra": 4.33,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 15:00",
-   "liga": "LaLiga 2",
-   "partido": "CD Castellón - Granada",
-   "mercado": "Total de Tiros de Esquina a favor de CD Castellón",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.37,
-   "esperado": 4.82,
-   "prob": 0.84,
-   "cuota_minima": 1.24,
-   "ventaja": 0.151,
-   "kelly": 0.408,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.9,
-     "corners_contra": 3.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.3,
-     "corners_contra": 4.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Número total de tiros por parte de 1. FC Union Berlin (Resuelta usando Opta Data)",
-   "seleccion": "Más de 12.5",
-   "cuota": 1.76,
-   "esperado": 14.87,
-   "prob": 0.652,
-   "cuota_minima": 1.59,
-   "ventaja": 0.148,
-   "kelly": 0.195,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 16.5,
-     "tiros_contra": 13.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 14.3,
-     "tiros_contra": 14.4,
-     "n": 10
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
     }
    }
   },
@@ -441,12 +171,12 @@
    "partido": "Athletic Bilbao - Real Betis",
    "mercado": "Total de Tiros de Esquina a favor de Athletic Bilbao",
    "seleccion": "Más de 4.5",
-   "cuota": 1.45,
+   "cuota": 1.43,
    "esperado": 7.3,
    "prob": 0.786,
    "cuota_minima": 1.32,
-   "ventaja": 0.14,
-   "kelly": 0.311,
+   "ventaja": 0.124,
+   "kelly": 0.289,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -458,168 +188,6 @@
     "visita_fuera": {
      "corners": 4.3,
      "corners_contra": 6.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Alaves - Elche",
-   "mercado": "Total de Faltas Cometidas por Alaves (Resuelta usando Opta Data)",
-   "seleccion": "Más de 13.5",
-   "cuota": 1.61,
-   "esperado": 16.05,
-   "prob": 0.707,
-   "cuota_minima": 1.47,
-   "ventaja": 0.139,
-   "kelly": 0.228,
-   "clave": "faltas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "faltas": 13.9,
-     "faltas_contra": 12.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "faltas": 12.7,
-     "faltas_contra": 15.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 13:00",
-   "liga": "Portugal",
-   "partido": "CF Estrela - Marítimo Funchal",
-   "mercado": "Total de Tiros de Esquina a favor de CF Estrela",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.44,
-   "esperado": 3.77,
-   "prob": 0.785,
-   "cuota_minima": 1.32,
-   "ventaja": 0.13,
-   "kelly": 0.296,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 3.6,
-     "corners_contra": 7.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.67,
-     "corners_contra": 4.33,
-     "n": 6
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Total de tiros a puerta por parte de Levante (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.9,
-   "esperado": 3.32,
-   "prob": 0.589,
-   "cuota_minima": 1.77,
-   "ventaja": 0.118,
-   "kelly": 0.131,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.5,
-     "tiros_puerta_contra": 4.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.8,
-     "tiros_puerta_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Número total de tiros por parte de Aston Villa (Resuelta usando Opta Data)",
-   "seleccion": "Más de 10.5",
-   "cuota": 1.55,
-   "esperado": 13.83,
-   "prob": 0.719,
-   "cuota_minima": 1.45,
-   "ventaja": 0.114,
-   "kelly": 0.207,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.6,
-     "tiros_contra": 11.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 13.9,
-     "tiros_contra": 16.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Número total de tiros por parte de Levante (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.45,
-   "esperado": 10.48,
-   "prob": 0.766,
-   "cuota_minima": 1.36,
-   "ventaja": 0.11,
-   "kelly": 0.245,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 12.2,
-     "tiros_contra": 12.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 16.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "Grecia",
-   "partido": "Aris Thessaloniki - AEK Atenas",
-   "mercado": "Total de Tiros de Esquina a favor de AEK Atenas",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.46,
-   "esperado": 3.96,
-   "prob": 0.76,
-   "cuota_minima": 1.37,
-   "ventaja": 0.11,
-   "kelly": 0.239,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.5,
-     "corners_contra": 2.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 3.6,
      "n": 10
     }
    }
@@ -652,46 +220,19 @@
    }
   },
   {
-   "inicio": "2026-12-20 13:15",
-   "liga": "Bélgica",
-   "partido": "Westerlo - KAA Gent",
-   "mercado": "Total de tarjetas - Westerlo",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.1,
-   "esperado": 1.59,
-   "prob": 0.529,
-   "cuota_minima": 1.97,
-   "ventaja": 0.11,
-   "kelly": 0.1,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 1.3,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-21 15:00",
    "liga": "Premier League",
    "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 24.5",
-   "cuota": 1.4,
-   "esperado": 29.85,
-   "prob": 0.792,
-   "cuota_minima": 1.31,
-   "ventaja": 0.109,
-   "kelly": 0.273,
+   "mercado": "Número total de tiros por parte de Aston Villa (Resuelta usando Opta Data)",
+   "seleccion": "Más de 11.5",
+   "cuota": 1.72,
+   "esperado": 13.83,
+   "prob": 0.643,
+   "cuota_minima": 1.62,
+   "ventaja": 0.106,
+   "kelly": 0.147,
    "clave": "tiros",
-   "lado": "t",
+   "lado": "v",
    "datos": {
     "local_casa": {
      "tiros": 15.6,
@@ -706,28 +247,28 @@
    }
   },
   {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tiros a puerta por parte de Chelsea (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.0,
-   "esperado": 6.1,
-   "prob": 0.554,
-   "cuota_minima": 1.88,
-   "ventaja": 0.108,
-   "kelly": 0.108,
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.62,
+   "esperado": 5.94,
+   "prob": 0.682,
+   "cuota_minima": 1.52,
+   "ventaja": 0.105,
+   "kelly": 0.17,
    "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 6.5,
-     "tiros_puerta_contra": 4.3,
+     "tiros_puerta": 6.8,
+     "tiros_puerta_contra": 3.3,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.5,
-     "tiros_puerta_contra": 4.7,
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 4.5,
      "n": 10
     }
    }
@@ -760,87 +301,6 @@
    }
   },
   {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Número total de tiros por parte de PEC Zwolle (Resuelta usando Opta Data)",
-   "seleccion": "Más de 8.5",
-   "cuota": 2.08,
-   "esperado": 9.32,
-   "prob": 0.531,
-   "cuota_minima": 1.96,
-   "ventaja": 0.103,
-   "kelly": 0.096,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 20.1,
-     "tiros_contra": 10.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.4,
-     "tiros_contra": 18.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Total de Tiros de Esquina a favor de Arsenal",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.24,
-   "esperado": 5.01,
-   "prob": 0.885,
-   "cuota_minima": 1.17,
-   "ventaja": 0.098,
-   "kelly": 0.408,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.1,
-     "corners_contra": 4.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Total de tiros a puerta por parte de Manchester United (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.94,
-   "esperado": 3.45,
-   "prob": 0.565,
-   "cuota_minima": 1.84,
-   "ventaja": 0.097,
-   "kelly": 0.103,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.4,
-     "tiros_puerta_contra": 2.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.7,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-21 15:00",
    "liga": "LaLiga",
    "partido": "Athletic Bilbao - Real Betis",
@@ -868,83 +328,56 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
+   "inicio": "2026-12-21 15:00",
+   "liga": "Premier League",
+   "partido": "Chelsea - Aston Villa",
    "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 28.5",
-   "cuota": 1.46,
-   "esperado": 24.73,
-   "prob": 0.749,
-   "cuota_minima": 1.39,
-   "ventaja": 0.094,
-   "kelly": 0.203,
+   "seleccion": "Más de 24.5",
+   "cuota": 1.37,
+   "esperado": 29.85,
+   "prob": 0.792,
+   "cuota_minima": 1.31,
+   "ventaja": 0.085,
+   "kelly": 0.231,
    "clave": "tiros",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros": 12.2,
-     "tiros_contra": 12.1,
+     "tiros": 15.6,
+     "tiros_contra": 11.9,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 16.5,
+     "tiros": 13.9,
+     "tiros_contra": 16.6,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
+   "inicio": "2026-12-21 15:00",
    "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Total de tarjetas - Getafe",
+   "partido": "Athletic Bilbao - Real Betis",
+   "mercado": "Total de Tiros de Esquina a favor de Real Betis",
    "seleccion": "Menos de 4.5",
-   "cuota": 1.2,
-   "esperado": 2.38,
-   "prob": 0.907,
-   "cuota_minima": 1.15,
-   "ventaja": 0.088,
-   "kelly": 0.44,
-   "clave": "tarjetas",
-   "lado": "l",
+   "cuota": 1.66,
+   "esperado": 3.86,
+   "prob": 0.654,
+   "cuota_minima": 1.59,
+   "ventaja": 0.085,
+   "kelly": 0.129,
+   "clave": "corners",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 3.4,
-     "tarjetas_contra": 2.5,
+     "corners": 6.7,
+     "corners_contra": 3.6,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 1.7,
+     "corners": 4.3,
+     "corners_contra": 6.8,
      "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 09:45",
-   "liga": "Arabia Saudita",
-   "partido": "Al Riyadh - Al Hilal",
-   "mercado": "Total de tiros a puerta por parte de Al Riyadh (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.36,
-   "esperado": 3.18,
-   "prob": 0.799,
-   "cuota_minima": 1.3,
-   "ventaja": 0.087,
-   "kelly": 0.242,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.71,
-     "tiros_puerta_contra": 5.57,
-     "n": 7
-    },
-    "visita_fuera": {
-     "tiros_puerta": 8.57,
-     "tiros_puerta_contra": 3.57,
-     "n": 7
     }
    }
   },
@@ -976,55 +409,28 @@
    }
   },
   {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Total de Tiros de Esquina a favor de Manchester United",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.41,
-   "esperado": 4.61,
-   "prob": 0.769,
-   "cuota_minima": 1.35,
-   "ventaja": 0.084,
-   "kelly": 0.204,
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de Tiros de Esquina a favor de Lazio",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.22,
+   "esperado": 3.55,
+   "prob": 0.886,
+   "cuota_minima": 1.17,
+   "ventaja": 0.081,
+   "kelly": 0.37,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 3.4,
+     "corners": 6.7,
+     "corners_contra": 3.1,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 6.1,
-     "corners_contra": 4.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.74,
-   "esperado": 11.56,
-   "prob": 0.622,
-   "cuota_minima": 1.67,
-   "ventaja": 0.083,
-   "kelly": 0.112,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 8.2,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 6.4,
+     "corners": 4.4,
+     "corners_contra": 5.6,
      "n": 10
     }
    }
@@ -1057,218 +463,56 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:00",
-   "liga": "Serie A",
-   "partido": "Genoa - Udinese",
-   "mercado": "Número total de tiros por parte de Udinese (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.76,
-   "esperado": 13.43,
-   "prob": 0.613,
-   "cuota_minima": 1.7,
-   "ventaja": 0.079,
-   "kelly": 0.105,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 11.9,
-     "tiros_contra": 14.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.6,
-     "tiros_contra": 16.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 28.5",
-   "cuota": 2.1,
-   "esperado": 28.58,
-   "prob": 0.514,
-   "cuota_minima": 2.02,
-   "ventaja": 0.079,
-   "kelly": 0.072,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.8,
-     "tiros_contra": 10.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.9,
-     "tiros_contra": 14.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:00",
-   "liga": "Serie A",
-   "partido": "Genoa - Udinese",
-   "mercado": "Total de tiros a puerta por parte de Udinese (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.65,
-   "esperado": 4.23,
-   "prob": 0.407,
-   "cuota_minima": 2.56,
-   "ventaja": 0.078,
-   "kelly": 0.048,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 4.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Premier League",
-   "partido": "Arsenal - Manchester United",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.3,
-   "esperado": 9.37,
-   "prob": 0.829,
-   "cuota_minima": 1.26,
-   "ventaja": 0.077,
-   "kelly": 0.257,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.4,
-     "tiros_puerta_contra": 2.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 5.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:15",
-   "liga": "Serie B",
-   "partido": "Palermo - Virtus Entella",
-   "mercado": "Total de Tiros de Esquina a favor de Virtus Entella",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.94,
-   "esperado": 4.21,
-   "prob": 0.554,
-   "cuota_minima": 1.88,
-   "ventaja": 0.075,
-   "kelly": 0.08,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 4.6,
-     "corners_contra": 5.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.4,
-     "corners_contra": 4.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:00",
-   "liga": "Serie A",
-   "partido": "Genoa - Udinese",
-   "mercado": "Total de tiros a puerta por parte de Genoa (Resuelta usando Opta Data)",
+   "inicio": "2026-12-22 14:45",
+   "liga": "League One",
+   "partido": "Mansfield Town - Leyton Orient",
+   "mercado": "Total de Tiros de Esquina a favor de Leyton Orient",
    "seleccion": "Menos de 5.5",
-   "cuota": 1.29,
-   "esperado": 3.56,
-   "prob": 0.833,
-   "cuota_minima": 1.25,
-   "ventaja": 0.074,
-   "kelly": 0.256,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 4.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de tarjetas - PSV Eindhoven",
-   "seleccion": "Más de 0.5",
-   "cuota": 1.54,
-   "esperado": 1.19,
-   "prob": 0.697,
-   "cuota_minima": 1.49,
-   "ventaja": 0.074,
-   "kelly": 0.136,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.2,
-     "tarjetas_contra": 1.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.3,
-     "tarjetas_contra": 0.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 13:15",
-   "liga": "Bélgica",
-   "partido": "Westerlo - KAA Gent",
-   "mercado": "Total de Tiros de Esquina a favor de Westerlo",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.77,
-   "esperado": 4.18,
-   "prob": 0.605,
-   "cuota_minima": 1.72,
-   "ventaja": 0.071,
-   "kelly": 0.092,
+   "cuota": 1.33,
+   "esperado": 3.57,
+   "prob": 0.809,
+   "cuota_minima": 1.29,
+   "ventaja": 0.076,
+   "kelly": 0.229,
    "clave": "corners",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 3.6,
-     "corners_contra": 5.1,
+     "corners": 5.9,
+     "corners_contra": 3.9,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.1,
-     "corners_contra": 5.3,
+     "corners": 3.6,
+     "corners_contra": 6.1,
      "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-21 09:45",
+   "liga": "Arabia Saudita",
+   "partido": "Al Riyadh - Al Hilal",
+   "mercado": "Total de tiros a puerta por parte de Al Hilal (Resuelta usando Opta Data)",
+   "seleccion": "Más de 7.5",
+   "cuota": 1.83,
+   "esperado": 8.53,
+   "prob": 0.586,
+   "cuota_minima": 1.77,
+   "ventaja": 0.073,
+   "kelly": 0.087,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.71,
+     "tiros_puerta_contra": 5.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "tiros_puerta": 8.57,
+     "tiros_puerta_contra": 3.57,
+     "n": 7
     }
    }
   },
@@ -1300,28 +544,28 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Alaves - Elche",
-   "mercado": "Total de tiros a puerta por parte de Elche (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.95,
-   "esperado": 3.96,
-   "prob": 0.362,
-   "cuota_minima": 2.87,
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 13.5",
+   "cuota": 1.23,
+   "esperado": 9.65,
+   "prob": 0.869,
+   "cuota_minima": 1.2,
    "ventaja": 0.069,
-   "kelly": 0.035,
-   "clave": "tiros_puerta",
-   "lado": "v",
+   "kelly": 0.3,
+   "clave": "corners",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.4,
-     "tiros_puerta_contra": 4.0,
+     "corners": 6.7,
+     "corners_contra": 3.1,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.9,
-     "tiros_puerta_contra": 4.8,
+     "corners": 4.4,
+     "corners_contra": 5.6,
      "n": 10
     }
    }
@@ -1354,28 +598,28 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Alaves - Elche",
-   "mercado": "Número total de tiros por parte de Elche (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 2.0,
-   "esperado": 9.64,
-   "prob": 0.533,
-   "cuota_minima": 1.95,
+   "inicio": "2026-12-21 15:00",
+   "liga": "Premier League",
+   "partido": "Chelsea - Aston Villa",
+   "mercado": "Total de tarjetas - Chelsea",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.58,
+   "esperado": 2.0,
+   "prob": 0.676,
+   "cuota_minima": 1.54,
    "ventaja": 0.067,
-   "kelly": 0.067,
-   "clave": "tiros",
-   "lado": "v",
+   "kelly": 0.116,
+   "clave": "tarjetas",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros": 14.8,
-     "tiros_contra": 11.6,
+     "tarjetas": 2.1,
+     "tarjetas_contra": 3.9,
      "n": 10
     },
     "visita_fuera": {
-     "tiros": 9.4,
-     "tiros_contra": 15.6,
+     "tarjetas": 1.9,
+     "tarjetas_contra": 2.0,
      "n": 10
     }
    }
@@ -1408,137 +652,29 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Número total de tiros por parte de Getafe (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.95,
-   "esperado": 13.36,
-   "prob": 0.547,
-   "cuota_minima": 1.9,
-   "ventaja": 0.066,
-   "kelly": 0.069,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 12.2,
-     "tiros_contra": 12.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 9.8,
-     "tiros_contra": 16.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-21 15:00",
-   "liga": "Premier League",
-   "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.18,
-   "esperado": 4.63,
-   "prob": 0.902,
-   "cuota_minima": 1.15,
-   "ventaja": 0.065,
-   "kelly": 0.359,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 3.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de Tiros de Esquina a favor de PSV Eindhoven",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.35,
-   "esperado": 7.85,
-   "prob": 0.788,
-   "cuota_minima": 1.32,
+   "inicio": "2026-12-21 09:45",
+   "liga": "Arabia Saudita",
+   "partido": "Al Riyadh - Al Hilal",
+   "mercado": "Total de Tiros de Esquina a favor de Al Hilal",
+   "seleccion": "Más de 8.5",
+   "cuota": 2.28,
+   "esperado": 8.56,
+   "prob": 0.467,
+   "cuota_minima": 2.23,
    "ventaja": 0.064,
-   "kelly": 0.182,
+   "kelly": 0.05,
    "clave": "corners",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 7.6,
-     "corners_contra": 4.4,
-     "n": 10
+     "corners": 2.71,
+     "corners_contra": 6.86,
+     "n": 7
     },
     "visita_fuera": {
-     "corners": 4.9,
-     "corners_contra": 6.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:00",
-   "liga": "Turquía",
-   "partido": "Beşiktaş - Çaykur Rizespor",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.92,
-   "esperado": 9.28,
-   "prob": 0.554,
-   "cuota_minima": 1.88,
-   "ventaja": 0.063,
-   "kelly": 0.069,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 6.4,
-     "corners_contra": 2.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.5,
-     "corners_contra": 5.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 11:30",
-   "liga": "Bundesliga",
-   "partido": "1. FC Union Berlin - TSG Hoffenheim",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 31.5",
-   "cuota": 1.62,
-   "esperado": 29.2,
-   "prob": 0.655,
-   "cuota_minima": 1.59,
-   "ventaja": 0.062,
-   "kelly": 0.1,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 16.5,
-     "tiros_contra": 13.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 14.3,
-     "tiros_contra": 14.4,
-     "n": 10
+     "corners": 7.43,
+     "corners_contra": 3.57,
+     "n": 7
     }
    }
   },
@@ -1565,141 +701,6 @@
     "visita_fuera": {
      "corners": 4.1,
      "corners_contra": 6.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga 2",
-   "partido": "FC Andorra - Cadiz",
-   "mercado": "Total de Tiros de Esquina a favor de Cadiz",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.32,
-   "esperado": 2.85,
-   "prob": 0.804,
-   "cuota_minima": 1.29,
-   "ventaja": 0.061,
-   "kelly": 0.191,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 3.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 2.7,
-     "corners_contra": 5.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Alaves - Elche",
-   "mercado": "Total de Tiros de Esquina a favor de Elche",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.32,
-   "esperado": 4.58,
-   "prob": 0.457,
-   "cuota_minima": 2.27,
-   "ventaja": 0.061,
-   "kelly": 0.046,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Alaves - Elche",
-   "mercado": "Total de Tiros de Esquina a favor de Alaves",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.7,
-   "esperado": 4.97,
-   "prob": 0.624,
-   "cuota_minima": 1.67,
-   "ventaja": 0.06,
-   "kelly": 0.086,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.1,
-   "esperado": 4.44,
-   "prob": 0.962,
-   "cuota_minima": 1.08,
-   "ventaja": 0.059,
-   "kelly": 0.585,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 3.4,
-     "tarjetas_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 1.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.52,
-   "esperado": 10.83,
-   "prob": 0.697,
-   "cuota_minima": 1.49,
-   "ventaja": 0.059,
-   "kelly": 0.114,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 7.6,
-     "corners_contra": 4.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.9,
-     "corners_contra": 6.7,
      "n": 10
     }
    }
@@ -1732,73 +733,19 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:00",
-   "liga": "Serie A",
-   "partido": "Genoa - Udinese",
-   "mercado": "Número total de tiros por parte de Genoa (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 15.5",
-   "cuota": 1.45,
-   "esperado": 12.9,
-   "prob": 0.727,
-   "cuota_minima": 1.43,
-   "ventaja": 0.055,
-   "kelly": 0.122,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 11.9,
-     "tiros_contra": 14.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.6,
-     "tiros_contra": 16.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 14:00",
-   "liga": "Eredivisie",
-   "partido": "PSV Eindhoven - PEC Zwolle",
-   "mercado": "Total de tiros a puerta por parte de PSV Eindhoven (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.76,
-   "esperado": 8.9,
-   "prob": 0.6,
-   "cuota_minima": 1.73,
-   "ventaja": 0.055,
-   "kelly": 0.073,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 8.2,
-     "tiros_puerta_contra": 5.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 6.4,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-21 15:00",
    "liga": "Premier League",
    "partido": "Chelsea - Aston Villa",
-   "mercado": "Total de tarjetas - Chelsea",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.23,
-   "esperado": 2.0,
-   "prob": 0.856,
-   "cuota_minima": 1.21,
-   "ventaja": 0.053,
-   "kelly": 0.232,
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.17,
+   "esperado": 4.63,
+   "prob": 0.902,
+   "cuota_minima": 1.15,
+   "ventaja": 0.056,
+   "kelly": 0.327,
    "clave": "tarjetas",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
      "tarjetas": 2.1,
@@ -1813,137 +760,137 @@
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga",
-   "partido": "Getafe - Levante",
-   "mercado": "Total de Tiros de Esquina a favor de Getafe",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.32,
-   "esperado": 4.46,
-   "prob": 0.797,
-   "cuota_minima": 1.3,
-   "ventaja": 0.053,
-   "kelly": 0.164,
-   "clave": "corners",
+   "inicio": "2026-12-21 15:00",
+   "liga": "Premier League",
+   "partido": "Chelsea - Aston Villa",
+   "mercado": "Total de tiros a puerta por parte de Chelsea (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.5,
+   "esperado": 6.1,
+   "prob": 0.703,
+   "cuota_minima": 1.48,
+   "ventaja": 0.054,
+   "kelly": 0.109,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.2,
-     "corners_contra": 5.2,
+     "tiros_puerta": 6.5,
+     "tiros_puerta_contra": 4.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.7,
-     "corners_contra": 5.1,
+     "tiros_puerta": 4.5,
+     "tiros_puerta_contra": 4.7,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga 2",
-   "partido": "FC Andorra - Cadiz",
-   "mercado": "Total de Tiros de Esquina a favor de FC Andorra",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.34,
-   "esperado": 5.38,
-   "prob": 0.785,
-   "cuota_minima": 1.33,
-   "ventaja": 0.052,
-   "kelly": 0.152,
-   "clave": "corners",
-   "lado": "l",
+   "inicio": "2026-12-21 09:45",
+   "liga": "Arabia Saudita",
+   "partido": "Al Riyadh - Al Hilal",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 10.5",
+   "cuota": 2.12,
+   "esperado": 10.71,
+   "prob": 0.497,
+   "cuota_minima": 2.09,
+   "ventaja": 0.054,
+   "kelly": 0.048,
+   "clave": "tiros_puerta",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 5.6,
-     "corners_contra": 3.3,
+     "tiros_puerta": 3.71,
+     "tiros_puerta_contra": 5.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "tiros_puerta": 8.57,
+     "tiros_puerta_contra": 3.57,
+     "n": 7
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.81,
+   "esperado": 9.05,
+   "prob": 0.582,
+   "cuota_minima": 1.79,
+   "ventaja": 0.053,
+   "kelly": 0.066,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 2.7,
-     "corners_contra": 5.1,
-     "n": 10
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
     }
    }
   },
   {
    "inicio": "2026-12-21 15:00",
-   "liga": "LaLiga",
-   "partido": "Athletic Bilbao - Real Betis",
-   "mercado": "Total de Tiros de Esquina a favor de Real Betis",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.36,
-   "esperado": 3.86,
-   "prob": 0.773,
-   "cuota_minima": 1.35,
+   "liga": "Premier League",
+   "partido": "Chelsea - Aston Villa",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.71,
+   "esperado": 9.72,
+   "prob": 0.615,
+   "cuota_minima": 1.69,
    "ventaja": 0.052,
-   "kelly": 0.143,
+   "kelly": 0.073,
    "clave": "corners",
-   "lado": "v",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 6.7,
-     "corners_contra": 3.6,
+     "corners": 6.2,
+     "corners_contra": 4.2,
      "n": 10
     },
     "visita_fuera": {
      "corners": 4.3,
-     "corners_contra": 6.8,
+     "corners_contra": 5.2,
      "n": 10
     }
    }
   },
   {
-   "inicio": "2026-12-20 12:30",
-   "liga": "LaLiga 2",
-   "partido": "Sporting de Gijón - Leganés",
-   "mercado": "Total de Tiros de Esquina a favor de Sporting de Gijón",
-   "seleccion": "Menos de 4.5",
-   "cuota": 2.38,
-   "esperado": 5.28,
-   "prob": 0.442,
-   "cuota_minima": 2.36,
-   "ventaja": 0.051,
-   "kelly": 0.037,
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
+   "seleccion": "Menos de 5.5",
+   "cuota": 2.23,
+   "esperado": 6.09,
+   "prob": 0.471,
+   "cuota_minima": 2.21,
+   "ventaja": 0.05,
+   "kelly": 0.041,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.7,
-     "corners_contra": 4.8,
+     "corners": 5.2,
+     "corners_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.2,
-     "corners_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-20 13:15",
-   "liga": "Bélgica",
-   "partido": "Westerlo - KAA Gent",
-   "mercado": "Total de tiros a puerta por parte de Westerlo (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.91,
-   "esperado": 5.04,
-   "prob": 0.55,
-   "cuota_minima": 1.89,
-   "ventaja": 0.05,
-   "kelly": 0.055,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.8,
-     "tiros_puerta_contra": 6.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.3,
-     "tiros_puerta_contra": 5.2,
-     "n": 10
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
     }
    }
   }
