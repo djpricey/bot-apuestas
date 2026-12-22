@@ -8,6 +8,7 @@ Uso:
   python -m src.espn                 # actualiza los últimos 4 días y recalcula promedios
   python -m src.espn desde=20260701  # recarga desde esa fecha (primera vez)
 """
+from .datos import contar_tarjetas
 import json
 import os
 import sys
@@ -195,7 +196,7 @@ def _a_formato_bot(prom):
         out[b], out[b + "_contra"] = prom.get(a), prom.get(a + "_contra")
     for suf in ("", "_contra"):
         am, ro = prom.get("amarillas" + suf), prom.get("rojas" + suf)
-        out["tarjetas" + suf] = round(am + (ro or 0), 2) if am is not None else None
+        out["tarjetas" + suf] = round(contar_tarjetas(am, ro), 2) if am is not None else None
     return out
 
 

@@ -96,6 +96,59 @@ def liquidar(libro, resultados):
         a["ganancia"] = round(a["stake"] * (a["cuota"] - 1), 2) if g else -a["stake"]
 
 
+RUTA_ESPN = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "espn_partidos.json")
+
+
+def liquidar_espn(libro, ruta=RUTA_ESPN):
+    """Segunda vuelta con ESPN (90 minutos, incluye copas): para lo que football-data no trae o no empareja
+    (nombres de BetPlay distintos, copas, Champions). Empareja por nombre parecido y fecha ±1 día."""
+    pend = [a for a in libro["apuestas"] if a["estado"] == "pendiente" and (a.get("inicio") or a["fecha"]) < datetime.now().isoformat()]
+    if not pend:
+        return 0
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            P = list(json.load(fh).get("partidos", {}).values())
+    except (OSError, ValueError):
+        return 0
+    from .oddspapi import parecido
+    n = 0
+    for a in pend:
+        f = pd.Timestamp(a["fecha"])
+        mejor, punt, inv = None, 0, False
+        for x in P:
+            try:
+                if abs((pd.Timestamp(x["fecha"]) - f).days) > 1:
+                    continue
+            except (KeyError, ValueError):
+                continue
+            nl = a.get("betplay_nombre", "").split(" - ") if a.get("betplay_nombre") else [a["local"], a["visita"]]
+            if len(nl) != 2:
+                nl = [a["local"], a["visita"]]
+            for loc, vis, invertido in ((nl[0], nl[1], False), (nl[1], nl[0], True)):
+                sc = min(parecido(loc, x["local"]), parecido(vis, x["visita"]))
+                sc = max(sc, min(parecido(a["local"], x["local"] if not invertido else x["visita"]),
+                                 parecido(a["visita"], x["visita"] if not invertido else x["local"])))
+                if sc > punt:
+                    mejor, punt, inv = x, sc, invertido
+        if not mejor or punt < 0.72:
+            continue
+        hg, ag = float(mejor["goles"][0]), float(mejor["goles"][1])
+        if inv:
+            hg, ag = ag, hg
+        g = _gana_clave(a["clave"], hg, ag) if a.get("clave") else _gana(a["seleccion"], hg, ag, a["local"], a["visita"])
+        if g is None:
+            continue
+        a["resultado"] = f"{int(hg)}-{int(ag)}"
+        a["liquidada_con"] = "ESPN"
+        if g == "nula":
+            a["estado"], a["ganancia"] = "nula", 0.0
+        else:
+            a["estado"] = "ganada" if g else "perdida"
+            a["ganancia"] = round(a["stake"] * (a["cuota"] - 1), 2) if g else -a["stake"]
+        n += 1
+    return n
+
+
 def apostar(libro, partidos, ahora):
     ya = {a["id"] for a in libro["apuestas"]}
     nuevas = 0
@@ -145,6 +198,7 @@ def apostar_errores(libro, errores, ahora):
             "id": pid, "origen": "error_precio", "fecha": e["fecha"], "inicio": e["inicio"], "liga": e["liga"],
             "local": e["local"], "visita": e["visita"], "mercado": e["mercado"], "seleccion": e["seleccion"],
             "clave": e["clave"], "cuota": e["cuota_betplay"], "prob": e["prob_pinnacle"], "ev": e["ventaja"],
+            "betplay_id": e.get("betplay_id"), "betplay_nombre": e.get("betplay_nombre"),
             "veredicto_detector": e.get("veredicto"), "stake": ERR_STAKE,
             "estado": "pendiente", "resultado": "", "ganancia": 0.0,
             "creada": ahora.isoformat(timespec="minutes"),
@@ -186,9 +240,18 @@ def resumen(libro):
 def correr(ruta, partidos, resultados, ahora, errores=None):
     libro = _cargar(ruta)
     liquidar(libro, resultados)
+    n_espn = liquidar_espn(libro)
+    if n_espn:
+        print(f"Libro ficticio: {n_espn} apuestas liquidadas con ESPN")
     n = apostar(libro, partidos, ahora)
     n += apostar_errores(libro, errores or [], ahora)
     libro["resumen"] = resumen(libro)
+    hace3 = (ahora - pd.Timedelta(days=3)).isoformat()
+    viejas = [f"{a['fecha']} {a['local']} vs {a['visita']} ({a['seleccion']})" for a in libro["apuestas"]
+              if a["estado"] == "pendiente" and (a.get("inicio") or a["fecha"]) < hace3]
+    libro["resumen"]["alerta_sin_liquidar"] = viejas
+    if viejas:
+        print(f"  AVISO libro: {len(viejas)} apuestas llevan más de 3 días sin liquidar: " + "; ".join(viejas[:6]))
     libro["actualizado"] = ahora.isoformat(timespec="minutes")
     with open(ruta, "w", encoding="utf-8") as fh:
         json.dump(libro, fh, ensure_ascii=False, indent=1)

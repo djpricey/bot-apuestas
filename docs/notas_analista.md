@@ -1,3 +1,26 @@
+# >>> PLAN DE MEJORAS (22-DIC, aprobado por el usuario: "arranca con todo") · MANDA SOBRE TODAS LAS REGLAS DE ABAJO <<<
+Origen: revisión externa del bot (docs: margen de BetPlay por mercado, prueba de rachas con 6.206 partidos, récord con IC).
+Hallazgos que obligan: (a) BetPlay cobra ~6 % en 1X2, 7 % en goles, 8–8.5 % en ambos marcan y goles por equipo, 9–9.5 % en córners/tarjetas/empate no apuesta y 11–11.5 % en remates y tiros a puerta; (b) la racha "7 de 8" casi no predice: aporta 0 puntos en goles, 1 en córners, ~3 en amarillas y ~5 en remates sobre el promedio de la liga; (c) 40 de 98 picks tenían cuota mínima por debajo del equilibrio (pierden por diseño); (d) "menos córners" 3 de 10.
+
+P1. **CÓMO SE CALCULA LA PROBABILIDAD (src/probabilidad.py; reemplaza "+5 sobre Pinnacle", "EV ≥ −5 %" y las rachas crudas).**
+   - Base = mercado sin margen con método POTENCIA (Pinnacle si existe; si no, BetPlay). Nunca el método proporcional en cuotas de más de 3.
+   - Racha encogida: p = (aciertos + K·promedio_liga)/(n + K), K: remates/a puerta/amarillas 30, córners 60, goles 120. "15 de 16" en remates con liga al 72 % = 80 %, no 94 %.
+   - Final = base + w·(racha encogida − promedio liga), w: goles 0, córners 0.1, amarillas 0.25, remates/a puerta 0.4; tope ±4 puntos. El análisis cualitativo (bajas, rotación, motivación) puede MOVER la base solo con un dato concreto escrito, y nunca más de 4 puntos en total.
+   - Cada pick publica TRES números: prob, equilibrio (1/cuota) y diferencia (prob − equilibrio). Usa tres_numeros().
+P2. **DOS GRUPOS EN EL REPORTE (data.json): `con_ventaja`, `del_dia` y `seguimiento`** (las llaves viejas mas_probables/valor ya no se usan en reportes nuevos; la página lee las dos).
+   - `con_ventaja`: EV ≥ 4 % con la probabilidad de P1. Puede quedar vacío; está bien. Stake 0.5–1.
+   - `del_dia`: 1 a 3 picks, los más probables, para que siempre haya algo. Decir "sin ventaja" y cuánto cuesta (EV negativo). Stake 0.5.
+   - `seguimiento` (sin plata, stake 0): remates y tiros a puerta, y "menos córners" TOTALES, hasta tener 100 con cuota de cierre cada uno.
+   - **Suspendido:** "menos córners" de UN equipo (1 de 6). No se publica ni como escalón.
+P3. **ESCALERA:** el escalón sale del grupo con_ventaja si hay algo en 1.35–1.60; si no, del del_dia y se dice "escalón sin ventaja". Publicar en `escalera`: prob, equilibrio, diferencia y `prob_completar_5` (prob^5) e `prob_completar_10`. Nada de córners ni remates como escalón mientras estén en seguimiento.
+P4. **"LO QUE LO PUEDE TUMBAR" SE ESCRIBE ANTES DE LA PROBABILIDAD.** Si ese guion es el más probable del partido (favorito que encierra al rival, final caliente, rotación), el pick no sale.
+P5. **REGISTRO PARA LA CUOTA DE CIERRE (obligatorio en cada corrida):** escribe docs/data/picks_entrada/AAAA-MM-DD.json con TODOS los picks publicados (con_ventaja, del_dia, seguimiento, escalones y patas de la soñadora) con el formato de src/cierre.py: id, fecha, inicio (ISO con -05:00), partido, local, visita, betplay_id (de hoy.json → betplay.id), grupo, mercado_en (englishLabel de Kambi: "Total Corners", "Total Goals", "Full Time", "Double Chance", "Draw No Bet", "Both Teams To Score", "Total Goals by X", "Total Cards", "Total Shots (Settled using Opta data)"...), tipo (OT_OVER/OT_UNDER/OT_ONE/OT_CROSS/OT_TWO/OT_ONE_OR_CROSS/OT_CROSS_OR_TWO/OT_YES/OT_NO), linea, seleccion, cuota_publicada, prob_publicada, publicado. Haz commit y push. El flujo cierre.yml (cada 30 min) guarda la cuota de cierre y arma docs/data/clv_resumen.json. **NO edites picks_registro.json a mano.**
+P6. **LECTURA DEL CIERRE (cada noche, en avisos):** ev_cierre = cuota_publicada × prob_cierre − 1 por grupo y mercado (clv_resumen.json). Si un mercado lleva 100 picks con ev_cierre claramente bajo cero (IC 95 % entero bajo 0), ese mercado sale. Si un mercado de seguimiento llega a 100 con IC sobre 0, vuelve a picks con plata.
+P7. **Reglas nuevas solo con 20 casos o más.** No agregar reglas por un solo partido perdido.
+P8. **Precio:** cuando el pick sea bueno pero la cuota quede justa, sugerir revisar el mismo mercado en otra casa autorizada por Coljuegos (Wplay, Rushbet, Codere, etc.): 1.45 en vez de 1.38 baja el equilibrio de 72.5 % a 69 %. Es decisión del usuario.
+P9. **Escalera, soñadora y combinadas: sin cambio de forma**, pero siempre con su probabilidad real y su equilibrio. Las patas de combinadas se calculan con P1.
+# >>> FIN PLAN DE MEJORAS <<<
+
 # >>> REGLAS VIGENTES DESDE EL 4-DIC (mandan sobre todo lo anterior que las contradiga) <<<
 Pedido del usuario: "un bot de apuestas que pasa días sin apostar no sirve". Volvemos a tener picks TODOS los días, sin inventar datos.
 1. **Más probables: todos los días, hasta 3** (mínimo 1 si existe algo razonable). Prob calibrada ≥ 68 %, EV ≥ −5 %, cuota ≥ 1.25, partidos distintos. Marcarlos como "de confianza", no "de valor". Stake 1.

@@ -11,7 +11,7 @@ from .config import DIAS_HISTORIA, XI_CANDIDATOS, EDGE_MIN
 from .datos import descargar_resultados, descargar_proximos, descargar_selecciones, leer_manual, descargar_estadisticas
 from . import estadisticas
 from .modelo import ajustar, goles_esperados, probabilidades, implicitas, logloss, resultado
-from .evaluar import walk_forward, metricas, mejor_peso
+from .evaluar import walk_forward, metricas, mejor_peso, backtest_anidado
 from .libro import correr as correr_libro
 from . import apifutbol
 from . import oddspapi
@@ -67,6 +67,7 @@ def calificar_en_vivo(resultados):
             filas.append({"fecha": p["fecha"], "liga": p["liga"], "home": p["local"], "away": p["visita"],
                           "p1": p["p1"], "px": p["px"], "p2": p["p2"], "over25": p["over25"],
                           "c1": p.get("c1"), "cx": p.get("cx"), "c2": p.get("c2"),
+                          "w": p.get("peso_modelo") if p.get("peso_modelo") is not None else 1.0,  # el peso que se usó ese día
                           "hg": float(r["hg"]), "ag": float(r["ag"])})
     return pd.DataFrame(filas).drop_duplicates(subset=["liga", "home", "away", "fecha"]) if filas else pd.DataFrame()
 
@@ -99,7 +100,12 @@ def elegir_escalera(partidos, ahora_iso=""):
     del_dia = sorted([c for c in cands if c["fecha"] == dia], key=lambda c: -c["prob"])
     elegido = dict(del_dia[0])
     elegido["alternativas"] = del_dia[1:3]
-    elegido["nota"] = "Solo estadística: revisa bajas y alineaciones antes de jugarlo."
+    from .probabilidad import tres_numeros
+    elegido.update({k: v for k, v in tres_numeros(elegido["prob"], elegido["cuota_ref"]).items() if k != "prob"})
+    elegido["prob_completar_5"] = round(elegido["prob"] ** 5, 3)
+    elegido["sin_ventaja"] = elegido["ev"] < 0.04
+    elegido["nota"] = ("Solo estadística (pick automático del modelo, no el escalón del analista): revisa bajas y alineaciones. "
+                       + ("Sin ventaja: paga menos de lo que vale." if elegido["sin_ventaja"] else ""))
     return elegido
 
 
@@ -112,6 +118,11 @@ def main():
     if res.empty:
         raise SystemExit("No se pudo descargar ningún resultado; no se actualiza nada.")
     res = res[res["fecha"] >= hoy - pd.Timedelta(days=DIAS_HISTORIA)]
+    try:
+        from .datos import cobertura_cuotas
+        print("  partidos con cuota 1X2 por liga (%):", cobertura_cuotas(res))
+    except Exception as e:  # noqa: BLE001
+        print("  cobertura de cuotas: no se pudo medir", repr(e)[:100])
     print("Descargando selecciones…")
     sel_res, sel_prox = descargar_selecciones()
     man_res, man_prox = leer_manual(os.path.join(SALIDA, "..", "selecciones_manual.csv"))
@@ -207,19 +218,16 @@ def main():
     params, evaluacion, fuerzas, todas_pred, pesos = {}, {}, {}, [], {}
     for liga, d in res.groupby("liga"):
         d = d.sort_values("fecha")
-        xi = elegir_xi(d, hoy)
+        bt, xi, w, aprendido = backtest_anidado(d, hoy, XI_CANDIDATOS, PESO_SIN_HISTORIA)
         p = ajustar(d, hoy + pd.Timedelta(days=1), xi)
         if p is None:
             continue
         params[liga] = p
-        bt = walk_forward(d, xi, hoy - pd.Timedelta(days=365), paso_dias=7)
-        w = mejor_peso(bt)
-        sin_hist = w is None
-        w = PESO_SIN_HISTORIA if sin_hist else w
+        sin_hist = not aprendido
         pesos[liga] = w
-        bt = bt.assign(w=w)
-        todas_pred.append(bt)
-        m = metricas(bt, w)
+        if not bt.empty:
+            todas_pred.append(bt)
+        m = metricas(bt, w) if not bt.empty else {"n": 0}
         m["xi"] = xi
         m["peso_aprendido"] = not sin_hist
         m["partidos_usados"] = int(len(d))
@@ -249,12 +257,9 @@ def main():
     global_bt = {"n": 0}
     if todas_pred:
         tp = pd.concat(todas_pred, ignore_index=True)
-        partes = [metricas(g, g["w"].iloc[0]) for _, g in tp.groupby("liga")]
-        tot = sum(x.get("apuestas_valor", 0) for x in partes)
-        gan = sum((x.get("roi_valor") or 0) * x.get("apuestas_valor", 0) for x in partes)
-        global_bt = metricas(tp, 1.0)
-        global_bt["apuestas_valor"] = tot
-        global_bt["roi_valor"] = round(gan / tot, 4) if tot else None
+        global_bt = metricas(tp)  # usa el peso de cada bloque (columna w)
+        global_bt["apuestas_por_liga"] = {l: {"n": x.get("apuestas_valor", 0), "roi": x.get("roi_valor"), "ic95": x.get("roi_ic95")}
+                                          for l, x in evaluacion.items() if x.get("apuestas_valor")}
         global_bt["peso_modelo_promedio"] = round(float(np.mean(list(pesos.values()))), 2) if pesos else None
 
     # ---- predicciones de los próximos 7 días

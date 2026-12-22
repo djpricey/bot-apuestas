@@ -2,6 +2,8 @@
 import json, sys, time
 from datetime import datetime, timezone, timedelta
 from . import kambi, oddspapi
+from .datos import contar_tarjetas
+from .probabilidad import quitar_margen, encoger_racha, prob_final, tres_numeros, tipo_mercado
 
 desde = datetime.now(timezone.utc)
 hasta = datetime.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else desde + timedelta(days=3)
@@ -22,6 +24,24 @@ def hist(team, lado, n=8):
         if lado == "V" and p["visita"] == team:
             out.append((p["goles"][1], p["goles"][0], p["visita_stats"], p["local_stats"]))
     return out[-n:]
+
+def liga_de(team):
+    for p in reversed(P):
+        if team in (p["local"], p["visita"]):
+            return p["liga"]
+    return None
+
+
+_LIGA = {}
+def tuplas_liga(liga):
+    """Todos los partidos de la liga vistos desde el local (x[0] goles local) y desde el visitante."""
+    if liga not in _LIGA:
+        ps = [p for p in P if p["liga"] == liga][-400:]
+        casa = [(p["goles"][0], p["goles"][1], p["local_stats"], p["visita_stats"]) for p in ps]
+        fuera = [(p["goles"][1], p["goles"][0], p["visita_stats"], p["local_stats"]) for p in ps]
+        _LIGA[liga] = (casa, fuera)
+    return _LIGA[liga]
+
 
 def tasa(h, f):
     v = [f(x) for x in h]
@@ -63,25 +83,27 @@ for e in lista:
         for lin, ops in grupos.items():
             if len(ops) != 2 and nom not in ("Double Chance",):
                 continue
-            s = sum(1 / c for _, c in ops) if len(ops) == 2 else None
-            for lab, c in ops:
+            pm = quitar_margen([c for _, c in ops], "potencia") if len(ops) == 2 else None
+            s = 1 if pm else None
+            for idx, (lab, c) in enumerate(ops):
                 if not (1.25 <= c <= 1.60):
                     continue
                 if s:
-                    pv = (1 / c) / s
+                    pv = pm[idx]
                 elif nom == "Double Chance" and p1x2:
                     pv = sum(p1x2.get(k, 0) for k in lab)
                 else:
                     continue
                 mas = (lab or "").lower().startswith(("over", "m\u00e1s"))
                 datos = ""
+                prom = None
                 f = None
                 if nom == "Total Goals" and lin:
                     f = lambda x, a=mas, L=lin: ((x[0] + x[1]) > L) == a
                 elif nom == "Total Corners" and lin:
                     f = lambda x, a=mas, L=lin: None if x[2].get("corners") is None else ((x[2]["corners"] + x[3]["corners"]) > L) == a
                 elif nom == "Total Cards" and lin:
-                    f = lambda x, a=mas, L=lin: None if x[2].get("amarillas") is None else ((x[2]["amarillas"] + x[3]["amarillas"] + 2 * (x[2].get("rojas") or 0) + 2 * (x[3].get("rojas") or 0)) > L) == a
+                    f = lambda x, a=mas, L=lin: None if x[2].get("amarillas") is None else ((contar_tarjetas(x[2]["amarillas"], x[2].get("rojas")) + contar_tarjetas(x[3]["amarillas"], x[3].get("rojas"))) > L) == a
                 elif nom.startswith("Total Goals by ") and lin:
                     eq = nom[15:]
                     if oddspapi.parecido(eq, loc) >= 0.72:
@@ -92,6 +114,11 @@ for e in lista:
                         fv = lambda x, a=mas, L=lin: (x[0] > L) == a
                     a1, n1 = tasa(hl, fl); a2, n2 = tasa(hv, fv)
                     datos = f"{a1}/{n1} {a2}/{n2}"
+                    lg = liga_de(el) if el else None
+                    if lg:
+                        casa, fuera = tuplas_liga(lg)
+                        x1, y1 = tasa(casa, fl); x2, y2 = tasa(fuera, fv)
+                        prom = (x1 + x2) / (y1 + y2) if (y1 + y2) >= 30 else None
                 elif nom == "Both Teams To Score":
                     si = (lab or "").lower().startswith(("yes", "s"))
                     f = lambda x, a=si: ((x[0] > 0 and x[1] > 0) == a)
@@ -109,6 +136,11 @@ for e in lista:
                 if f is not None:
                     a1, n1 = tasa(hl, f); a2, n2 = tasa(hv, f)
                     datos = f"{a1}/{n1} {a2}/{n2}"
+                    lg = liga_de(el) if el else (liga_de(ev) if ev else None)
+                    if lg:
+                        casa, _ = tuplas_liga(lg)
+                        x1, y1 = tasa(casa, f)
+                        prom = x1 / y1 if y1 >= 30 else None
                 if not datos:
                     continue
                 try:
@@ -116,15 +148,20 @@ for e in lista:
                 except ValueError:
                     continue
                 hit = (a1 + a2) / (n1 + n2) if n1 + n2 else None
+                tm = "goles" if nom in ("Full Time", "Draw No Bet", "Double Chance", "Both Teams To Score") else tipo_mercado(nom)
+                enc = encoger_racha(a1 + a2, n1 + n2, prom, tm) if prom is not None else None
+                pf = prob_final(pv, enc, prom, tm)
+                t3 = tres_numeros(pf, c)
                 filas.append({"inicio": e["inicio"], "partido": e["nombre"], "liga": oddspapi.liga_de_betplay(e), "mercado": nom,
                               "sel": f"{lab} {lin or ''}".strip(), "cuota": c, "p_bp": round(pv, 3), "datos": datos,
-                              "hit": round(hit, 2) if hit is not None else None, "n": n1 + n2})
+                              "hit": round(hit, 2) if hit is not None else None, "n": n1 + n2,
+                              "prom_liga": round(prom, 3) if prom is not None else None,
+                              "racha_encogida": round(enc, 3) if enc is not None else None, **t3})
 print("BRUTAS", len(filas))
-from collections import Counter
-print("MERC", Counter(f["mercado"] for f in filas).most_common(15))
-for f in filas[:15]: print("EJ", f)
-filas = [f for f in filas if f["p_bp"] >= 0.62 and f["hit"] is not None and f["n"] >= 10 and f["hit"] >= 0.75]
-filas.sort(key=lambda f: (f["inicio"], f["partido"], -(f["p_bp"] + f["hit"])))
+# Probabilidad = mercado sin margen (potencia) + ajuste chico por racha encogida (src/probabilidad.py).
+# Se listan las de 64 % o más; "diferencia" (prob − equilibrio) casi siempre sale negativa: es el costo del margen.
+filas = [f for f in filas if f["prob"] >= 0.64 and f["n"] >= 10]
+filas.sort(key=lambda f: (f["inicio"], f["partido"], -f["diferencia"]))
 for f in filas:
-    print("CAND", f["inicio"], "|", f["partido"], "|", f["liga"], "|", f["mercado"], "|", f["sel"], "@", f["cuota"], "| bp", f["p_bp"], "| datos", f["datos"], "hit", f["hit"])
+    print("CAND", f["inicio"], "|", f["partido"], "|", f["liga"], "|", f["mercado"], "|", f["sel"], "@", f["cuota"], "| bp", f["p_bp"], "| datos", f["datos"], "hit", f["hit"], "| liga", f["prom_liga"], "| prob", f["prob"], "equil", f["equilibrio"], "dif", f["diferencia"])
 json.dump(filas, open("candidatas.json", "w"), ensure_ascii=False)

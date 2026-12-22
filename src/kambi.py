@@ -226,9 +226,9 @@ def detectar(partidos, ahora, max_eventos=120):
     cand = [p for p in partidos if (p.get("inicio") or "") > ahora.isoformat(timespec="minutes")
             and (p.get("inicio") or "") < limite]
     errores, n = [], 0
+    # 1) emparejar cada partido con su evento de BetPlay
+    pares = []
     for p in cand:
-        if n >= max_eventos:
-            break
         mejor, puntaje = None, 0
         for e in lista:
             if not e.get("local") or not e.get("inicio"):
@@ -239,8 +239,30 @@ def detectar(partidos, ahora, max_eventos=120):
             s = min(op.parecido(p["local"], e["local"]), op.parecido(p["visita"], e["visita"]))
             if s > puntaje:
                 mejor, puntaje = e, s
-        if not mejor or puntaje < 0.72:
-            continue
+        if mejor and puntaje >= 0.72:
+            pares.append((p, mejor, puntaje))
+    # 2) un evento de BetPlay = un solo partido. Si salió repetido (p. ej. Leipzig–Dortmund del 19-dic con dos
+    #    precios de Pinnacle distintos), se queda el mejor emparejado; si los Pinnacle difieren más de 3 puntos,
+    #    no se usa ninguno (así no nace un "error de precio" falso).
+    por_id = {}
+    for t in pares:
+        por_id.setdefault(t[1]["id"], []).append(t)
+    unicos = []
+    for ide, grupo in por_id.items():
+        grupo.sort(key=lambda t: -t[2])
+        p0 = grupo[0][0]
+        for otro, _, _ in grupo[1:]:
+            otro["duplicado_de"] = f"{p0['local']} vs {p0['visita']}"
+            a, b = (p0.get("pinnacle") or {}).get("p1x2"), (otro.get("pinnacle") or {}).get("p1x2")
+            if a and b and max(abs(x - y) for x, y in zip(a, b)) > 0.03:
+                p0["pinnacle_conflicto"] = True
+                print(f"  betplay: Pinnacle en conflicto para {p0['local']} vs {p0['visita']} ({a} vs {b}); no se usa")
+        if p0.get("pinnacle_conflicto"):
+            p0["pinnacle_descartado"] = p0.pop("pinnacle", None)
+        unicos.append(grupo[0])
+    for p, mejor, puntaje in unicos:
+        if n >= max_eventos:
+            break
         try:
             time.sleep(0.4)
             crudo = _get(f"/betoffer/event/{mejor['id']}.json")
@@ -267,6 +289,7 @@ def detectar(partidos, ahora, max_eventos=120):
                                 "cuota_justa": round(1 / pj, 2), "ventaja": round(ev, 3),
                                 "kelly": round(ev / (m["cuota"] - 1), 3), "idea": idea(k),
                                 "clave": [k[0], k[1], k[2]], "local": p["local"], "visita": p["visita"], "fecha": p["fecha"],
+                                "betplay_id": mejor["id"], "betplay_nombre": mejor["nombre"],
                                 "senales": dict(sen), "veredicto": ver, "en_contra": contra})
     errores.sort(key=lambda x: -x["ventaja"])
     # Picks: solo errores respaldados por el análisis; una sola selección por partido y por idea (la de mejor Kelly)

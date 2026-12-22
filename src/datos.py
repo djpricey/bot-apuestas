@@ -11,10 +11,11 @@ ALIAS = {
     "away": ["AwayTeam", "Away", "AT"],
     "hg": ["FTHG", "HG"],
     "ag": ["FTAG", "AG"],
-    # cuotas de cierre (preferidas) y de apertura
-    "c1": ["PSCH", "AvgCH", "B365CH", "PSH", "AvgH", "B365H"],
-    "cx": ["PSCD", "AvgCD", "B365CD", "PSD", "AvgD", "B365D"],
-    "c2": ["PSCA", "AvgCA", "B365CA", "PSA", "AvgA", "B365A"],
+    # cuotas de cierre (preferidas) y de apertura. Sin Pinnacle: football-data avisa que sus cuotas PS*
+    # están desactualizadas desde el 23-jul-2025 (daban "valor" falso en el backtest).
+    "c1": ["AvgCH", "B365CH", "AvgH", "B365H"],
+    "cx": ["AvgCD", "B365CD", "AvgD", "B365D"],
+    "c2": ["AvgCA", "B365CA", "AvgA", "B365A"],
     "o25": ["AvgC>2.5", "Avg>2.5", "B365>2.5", "P>2.5"],
     "u25": ["AvgC<2.5", "Avg<2.5", "B365<2.5", "P<2.5"],
     # estadísticas del partido (para córners y tarjetas)
@@ -49,18 +50,41 @@ def _leer_csv(contenido):
     return pd.DataFrame()
 
 
+# Cómo cuenta BetPlay/Kambi las tarjetas en "Total de tarjetas": amarilla = 1, roja directa = 1.
+# (Si se confirma en el reglamento que la roja vale 2, cambiar solo VALOR_ROJA.)
+VALOR_ROJA = 1
+
+
+def contar_tarjetas(amarillas, rojas):
+    """Única regla de conteo de tarjetas para todo el bot (sirve con números o con columnas de pandas)."""
+    if hasattr(amarillas, "fillna"):
+        return amarillas + VALOR_ROJA * rojas.fillna(0)
+    return (amarillas or 0) + VALOR_ROJA * (rojas or 0)
+
+
+def cobertura_cuotas(df):
+    """Porcentaje de partidos con cuota 1X2 por liga (para ver en el log si se pierden cuotas)."""
+    if df.empty or "c1" not in df.columns:
+        return {}
+    g = df.assign(_c=df[["c1", "cx", "c2"]].notna().all(axis=1)).groupby("liga")["_c"].mean()
+    return {k: round(float(v) * 100) for k, v in g.items()}
+
+
 def normalizar(df, liga):
     """Convierte cualquier CSV de football-data al formato interno."""
     if df.empty:
         return pd.DataFrame()
-    out = pd.DataFrame()
+    out = pd.DataFrame(index=df.index)
     for col, opciones in ALIAS.items():
+        # se rellena FILA POR FILA: si la primera columna existe pero viene vacía, se toma la siguiente
+        val = None
         for o in opciones:
             if o in df.columns:
-                out[col] = df[o]
-                break
-        else:
-            out[col] = pd.NA
+                v = df[o]
+                if col not in ("home", "away", "arbitro"):
+                    v = pd.to_numeric(v, errors="coerce")
+                val = v if val is None else val.combine_first(v)
+        out[col] = val if val is not None else pd.NA
     out["fecha"] = pd.to_datetime(df.get("Date"), dayfirst=True, errors="coerce")
     out["hora"] = df["Time"] if "Time" in df.columns else ""
     out["liga"] = liga
@@ -68,9 +92,8 @@ def normalizar(df, liga):
     for c in ["hg", "ag", "c1", "cx", "c2", "o25", "u25", "co_l", "co_v", "am_l", "am_v", "ro_l", "ro_v",
               "ti_l", "ti_v", "tp_l", "tp_v", "fa_l", "fa_v"]:
         out[c] = pd.to_numeric(out[c], errors="coerce")
-    # tarjetas = amarillas + rojas (así cuentan la mayoría de casas)
-    out["tj_l"] = out["am_l"] + out["ro_l"].fillna(0)
-    out["tj_v"] = out["am_v"] + out["ro_v"].fillna(0)
+    out["tj_l"] = contar_tarjetas(out["am_l"], out["ro_l"])
+    out["tj_v"] = contar_tarjetas(out["am_v"], out["ro_v"])
     out["arbitro"] = out["arbitro"].where(out["arbitro"].notna(), None)
     out["home"] = out["home"].astype(str).str.strip()
     out["away"] = out["away"].astype(str).str.strip()

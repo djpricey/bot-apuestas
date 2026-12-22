@@ -291,12 +291,12 @@ def _precio(outcome):
 
 
 def sin_margen(cuotas):
-    """Probabilidades sin margen (normalización simple). None si falta algún lado."""
+    """Probabilidades sin margen con el método POTENCIA (22-dic: el proporcional le regalaba probabilidad
+    a las cuotas largas y fabricaba errores de precio falsos en colas). None si falta algún lado."""
     if not cuotas or any(c is None or c <= 1 for c in cuotas):
         return None
-    inv = [1 / c for c in cuotas]
-    s = sum(inv)
-    return [x / s for x in inv]
+    from .probabilidad import quitar_margen
+    return quitar_margen(list(cuotas), "potencia")
 
 
 def leer_fixture(fx, mercados):
