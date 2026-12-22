@@ -1,8 +1,35 @@
 {
- "actualizado": "2026-12-22T00:56-05:00",
+ "actualizado": "2026-12-22T03:38-05:00",
  "revisados": 13,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 15.5",
+   "cuota": 1.77,
+   "esperado": 18.75,
+   "prob": 0.694,
+   "cuota_minima": 1.5,
+   "ventaja": 0.229,
+   "kelly": 0.298,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 20.3,
+     "tiros_contra": 9.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 13.2,
+     "tiros_contra": 13.6,
+     "n": 10
+    }
+   }
+  },
   {
    "inicio": "2026-12-23 14:45",
    "liga": "Escocia Championship",
@@ -36,41 +63,14 @@
    "partido": "Inter - Lazio",
    "mercado": "Número total de tiros por parte de Lazio (Resuelta usando Opta Data)",
    "seleccion": "Menos de 12.5",
-   "cuota": 1.55,
+   "cuota": 1.58,
    "esperado": 9.55,
    "prob": 0.771,
    "cuota_minima": 1.35,
-   "ventaja": 0.195,
-   "kelly": 0.354,
+   "ventaja": 0.218,
+   "kelly": 0.376,
    "clave": "tiros",
    "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 20.3,
-     "tiros_contra": 9.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 13.2,
-     "tiros_contra": 13.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Lazio",
-   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 15.5",
-   "cuota": 1.72,
-   "esperado": 18.75,
-   "prob": 0.694,
-   "cuota_minima": 1.5,
-   "ventaja": 0.194,
-   "kelly": 0.27,
-   "clave": "tiros",
-   "lado": "l",
    "datos": {
     "local_casa": {
      "tiros": 20.3,
@@ -112,6 +112,33 @@
    }
   },
   {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.27,
+   "esperado": 6.78,
+   "prob": 0.885,
+   "cuota_minima": 1.18,
+   "ventaja": 0.123,
+   "kelly": 0.457,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.8,
+     "tiros_puerta_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-22 14:45",
    "liga": "League One",
    "partido": "Mansfield Town - Leyton Orient",
@@ -134,33 +161,6 @@
     "visita_fuera": {
      "corners": 3.6,
      "corners_contra": 6.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Lazio",
-   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.25,
-   "esperado": 6.78,
-   "prob": 0.885,
-   "cuota_minima": 1.18,
-   "ventaja": 0.106,
-   "kelly": 0.423,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.8,
-     "tiros_puerta_contra": 3.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 5.3,
      "n": 10
     }
    }
@@ -304,41 +304,14 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Total de tarjetas - Lazio",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.08,
-   "esperado": 1.61,
-   "prob": 0.994,
-   "cuota_minima": 1.05,
-   "ventaja": 0.073,
-   "kelly": 0.917,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 0.9,
-     "tarjetas_contra": 1.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 2.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Lazio",
    "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
    "seleccion": "Más de 1.5",
-   "cuota": 1.16,
+   "cuota": 1.17,
    "esperado": 4.4,
    "prob": 0.915,
    "cuota_minima": 1.14,
-   "ventaja": 0.062,
-   "kelly": 0.386,
+   "ventaja": 0.071,
+   "kelly": 0.418,
    "clave": "atajadas",
    "lado": "v",
    "datos": {
@@ -350,6 +323,33 @@
     "visita_fuera": {
      "atajadas": 4.3,
      "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tarjetas - Lazio",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.07,
+   "esperado": 1.61,
+   "prob": 0.994,
+   "cuota_minima": 1.05,
+   "ventaja": 0.063,
+   "kelly": 0.905,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.9,
+     "tarjetas_contra": 1.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.7,
      "n": 10
     }
    }
