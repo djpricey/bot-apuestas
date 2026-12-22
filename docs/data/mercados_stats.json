@@ -1,22 +1,22 @@
 {
- "actualizado": "2026-12-22T03:38-05:00",
- "revisados": 13,
+ "actualizado": "2026-12-22T12:51-05:00",
+ "revisados": 17,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 15.5",
-   "cuota": 1.77,
-   "esperado": 18.75,
-   "prob": 0.694,
-   "cuota_minima": 1.5,
-   "ventaja": 0.229,
-   "kelly": 0.298,
+   "mercado": "Número total de tiros por parte de Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.64,
+   "esperado": 9.55,
+   "prob": 0.771,
+   "cuota_minima": 1.35,
+   "ventaja": 0.264,
+   "kelly": 0.413,
    "clave": "tiros",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
      "tiros": 20.3,
@@ -61,16 +61,43 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Número total de tiros por parte de Lazio (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.58,
-   "esperado": 9.55,
-   "prob": 0.771,
-   "cuota_minima": 1.35,
-   "ventaja": 0.218,
-   "kelly": 0.376,
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.19,
+   "esperado": 3.3,
+   "prob": 0.98,
+   "cuota_minima": 1.06,
+   "ventaja": 0.167,
+   "kelly": 0.877,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 0.9,
+     "tarjetas_contra": 1.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 2.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Número total de tiros por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 15.5",
+   "cuota": 1.68,
+   "esperado": 18.75,
+   "prob": 0.694,
+   "cuota_minima": 1.5,
+   "ventaja": 0.167,
+   "kelly": 0.245,
    "clave": "tiros",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "tiros": 20.3,
@@ -85,46 +112,19 @@
    }
   },
   {
-   "inicio": "2026-12-22 13:45",
-   "liga": "Portugal",
-   "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de Tiros de Esquina a favor de Académico Viseu",
-   "seleccion": "Menos de 3.5",
-   "cuota": 1.49,
-   "esperado": 2.32,
-   "prob": 0.771,
-   "cuota_minima": 1.35,
-   "ventaja": 0.148,
-   "kelly": 0.302,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 2.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 2.43,
-     "corners_contra": 6.57,
-     "n": 7
-    }
-   }
-  },
-  {
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.27,
-   "esperado": 6.78,
-   "prob": 0.885,
-   "cuota_minima": 1.18,
-   "ventaja": 0.123,
-   "kelly": 0.457,
+   "mercado": "Total de tiros a puerta por parte de Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 2.23,
+   "esperado": 3.79,
+   "prob": 0.503,
+   "cuota_minima": 2.07,
+   "ventaja": 0.121,
+   "kelly": 0.098,
    "clave": "tiros_puerta",
-   "lado": "l",
+   "lado": "v",
    "datos": {
     "local_casa": {
      "tiros_puerta": 6.8,
@@ -171,12 +171,12 @@
    "partido": "Inter - Lazio",
    "mercado": "Total de tarjetas - Inter",
    "seleccion": "Menos de 3.5",
-   "cuota": 1.2,
+   "cuota": 1.21,
    "esperado": 1.61,
    "prob": 0.92,
    "cuota_minima": 1.13,
-   "ventaja": 0.104,
-   "kelly": 0.519,
+   "ventaja": 0.113,
+   "kelly": 0.538,
    "clave": "tarjetas",
    "lado": "l",
    "datos": {
@@ -188,6 +188,87 @@
     "visita_fuera": {
      "tarjetas": 1.8,
      "tarjetas_contra": 2.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de tiros a puerta por parte de Inter (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.25,
+   "esperado": 6.78,
+   "prob": 0.885,
+   "cuota_minima": 1.18,
+   "ventaja": 0.106,
+   "kelly": 0.423,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.8,
+     "tiros_puerta_contra": 3.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-23 11:00",
+   "liga": "Arabia Saudita",
+   "partido": "Al Ahli Jeddah - Al Nassr",
+   "mercado": "Total de Tiros de Esquina a favor de Al Nassr",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.6,
+   "esperado": 6.27,
+   "prob": 0.684,
+   "cuota_minima": 1.52,
+   "ventaja": 0.095,
+   "kelly": 0.158,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 3.62,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 9.38,
+     "corners_contra": 4.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-23 14:30",
+   "liga": "Escocia Championship",
+   "partido": "Arbroath - Inverness CT",
+   "mercado": "Total de Tiros de Esquina a favor de Arbroath",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.55,
+   "esperado": 3.53,
+   "prob": 0.705,
+   "cuota_minima": 1.48,
+   "ventaja": 0.093,
+   "kelly": 0.168,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.1,
+     "corners_contra": 4.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.5,
+     "corners_contra": 4.4,
      "n": 10
     }
    }
@@ -223,25 +304,25 @@
    "inicio": "2026-12-22 15:00",
    "liga": "Serie A",
    "partido": "Inter - Lazio",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.1,
-   "esperado": 3.3,
-   "prob": 0.993,
-   "cuota_minima": 1.05,
-   "ventaja": 0.092,
-   "kelly": 0.925,
-   "clave": "tarjetas",
-   "lado": "t",
+   "mercado": "Total de Tiros de Esquina a favor de Lazio",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.61,
+   "esperado": 3.73,
+   "prob": 0.674,
+   "cuota_minima": 1.54,
+   "ventaja": 0.085,
+   "kelly": 0.139,
+   "clave": "corners",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 0.9,
-     "tarjetas_contra": 1.4,
+     "corners": 6.7,
+     "corners_contra": 3.1,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 2.7,
+     "corners": 4.8,
+     "corners_contra": 4.9,
      "n": 10
     }
    }
@@ -250,80 +331,53 @@
    "inicio": "2026-12-22 13:45",
    "liga": "Portugal",
    "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de tiros a puerta por parte de Académico Viseu (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.9,
-   "esperado": 3.13,
-   "prob": 0.375,
-   "cuota_minima": 2.77,
-   "ventaja": 0.087,
-   "kelly": 0.046,
-   "clave": "tiros_puerta",
+   "mercado": "Total de Tiros de Esquina a favor de Académico Viseu",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.24,
+   "esperado": 2.32,
+   "prob": 0.872,
+   "cuota_minima": 1.19,
+   "ventaja": 0.081,
+   "kelly": 0.339,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.4,
-     "tiros_puerta_contra": 2.6,
+     "corners": 5.2,
+     "corners_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 5.86,
+     "corners": 2.43,
+     "corners_contra": 6.57,
      "n": 7
     }
    }
   },
   {
-   "inicio": "2026-12-23 14:30",
-   "liga": "Escocia Championship",
-   "partido": "Arbroath - Inverness CT",
-   "mercado": "Total de Tiros de Esquina a favor de Arbroath",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.53,
-   "esperado": 3.53,
-   "prob": 0.705,
-   "cuota_minima": 1.48,
-   "ventaja": 0.078,
-   "kelly": 0.148,
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.25,
+   "esperado": 9.04,
+   "prob": 0.853,
+   "cuota_minima": 1.22,
+   "ventaja": 0.067,
+   "kelly": 0.267,
    "clave": "corners",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 3.1,
-     "corners_contra": 4.6,
+     "corners": 5.2,
+     "corners_contra": 2.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 5.5,
-     "corners_contra": 4.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-22 15:00",
-   "liga": "Serie A",
-   "partido": "Inter - Lazio",
-   "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.17,
-   "esperado": 4.4,
-   "prob": 0.915,
-   "cuota_minima": 1.14,
-   "ventaja": 0.071,
-   "kelly": 0.418,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.2,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.3,
-     "atajadas_contra": null,
-     "n": 10
+     "corners": 2.43,
+     "corners_contra": 6.57,
+     "n": 7
     }
    }
   },
@@ -355,28 +409,82 @@
    }
   },
   {
-   "inicio": "2026-12-22 13:45",
-   "liga": "Portugal",
-   "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.33,
-   "esperado": 6.08,
-   "prob": 0.797,
-   "cuota_minima": 1.3,
-   "ventaja": 0.06,
-   "kelly": 0.183,
-   "clave": "corners",
-   "lado": "l",
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Paradas del Portero - Lazio (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.16,
+   "esperado": 4.4,
+   "prob": 0.915,
+   "cuota_minima": 1.14,
+   "ventaja": 0.062,
+   "kelly": 0.386,
+   "clave": "atajadas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 5.2,
-     "corners_contra": 2.3,
+     "atajadas": 2.2,
+     "atajadas_contra": null,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 2.43,
-     "corners_contra": 6.57,
+     "atajadas": 4.3,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 15:00",
+   "liga": "Serie A",
+   "partido": "Inter - Lazio",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.3,
+   "esperado": 9.54,
+   "prob": 0.815,
+   "cuota_minima": 1.28,
+   "ventaja": 0.059,
+   "kelly": 0.198,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 6.7,
+     "corners_contra": 3.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.8,
+     "corners_contra": 4.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-22 13:45",
+   "liga": "Portugal",
+   "partido": "S.C. Braga - Académico Viseu",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 2.43,
+   "esperado": 8.25,
+   "prob": 0.433,
+   "cuota_minima": 2.4,
+   "ventaja": 0.053,
+   "kelly": 0.037,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 2.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 5.86,
      "n": 7
     }
    }
@@ -385,16 +493,16 @@
    "inicio": "2026-12-22 13:45",
    "liga": "Portugal",
    "partido": "S.C. Braga - Académico Viseu",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.24,
-   "esperado": 9.04,
-   "prob": 0.853,
-   "cuota_minima": 1.22,
-   "ventaja": 0.058,
-   "kelly": 0.242,
+   "mercado": "Total de Tiros de Esquina a favor de S.C. Braga",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.32,
+   "esperado": 6.08,
+   "prob": 0.797,
+   "cuota_minima": 1.3,
+   "ventaja": 0.052,
+   "kelly": 0.163,
    "clave": "corners",
-   "lado": "t",
+   "lado": "l",
    "datos": {
     "local_casa": {
      "corners": 5.2,
