@@ -379,3 +379,12 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - ERROR DE LECTURA (otra vez, 22-dic): al pasarle datos a un investigador copié a mano las columnas de eq.py y en las filas 'A' tomé la cifra del rival. eq.py imprime SIEMPRE propio/rival (ya invierte las filas de visitante); no volver a invertir a mano. Mejor: pegar la salida cruda de eq.py al agente.
 - eq.py: "Braga" por subcadena también agarra a Red Bull Bragantino; usar "=Braga" (nombre exacto).
 - Horas de Marruecos en BetPlay (lista) salían 1 hora tarde según el revisor (Berkane 10:00 a. m., FAR 2:00 p. m.): verificar con lematin.
+
+## 23-dic (corrida de la 1 a. m.)
+- Liquidado 22-dic: confianza 0/1 (Braga–Viseu u11.5 córners ❌ 15, 3-2), escalón A ❌, soñadora mar–mié ❌. Sombra 22-dic 6/6 confirmados ✅ (Lazio +3.5 córners, Estoril +1.5 a puerta, Inter–Lazio o8.5 córners, Konyaspor, Sporting, Mansfield +4.5 córners); Abu Qir–Wadi Degla sin marcador. Lección: el pick publicado era el que más se alejaba del mercado (72 vs 66): P1 ya lo impide.
+- resultados_hoy.yml fallaba (src.datos importa pandas): arreglado instalando pandas.
+- Sin Pinnacle (hoy.json vacío: miércoles sin ligas del modelo). Base = BetPlay sin margen. Picks 23-dic: del día Alajuelense–Cartaginés u3.5 @1.28 (77.5 %) = escalón A (reto nuevo 20 mil, sin B). Seguimiento: Arbroath–Inverness u10.5 córners @1.47, Ayr–Morton u11.5 @1.44. Con ventaja: ninguno. Sin soñadora (la mar–mié ya salió).
+- Primer archivo de picks_entrada (P5): 2026-12-23.json (betplay_id null: cierre.py lo busca por nombre). Los picks del 22-dic no se registraron.
+- Pendiente liquidar el 24-dic: lo anterior + sombra 23-dic (Olympiakos–AEK u3.5 @1.28, PAOK–Larissa u4.5 @1.28, Al Ahli–Al Nassr o2.5 @1.40, FAR–Tiznit u3.5 @1.29, Berkane gana @1.40, Pyramids gana @1.54). Libro del bot: 5 de copas (16–19 dic) siguen sin liquidar.
+- Horas de Marruecos: desde el 20-sep Marruecos está en GMT; BetPlay estaba bien hoy (Berkane 11:00, FAR 3:00 p. m.).
+- Método: parse.py (log todo:@24 → ev.json; esta vez solo 65 partidos y ~9 mercados en la mayoría), eq.py, 3 investigadores en paralelo + revisor.
