@@ -1,6 +1,88 @@
 {
- "actualizado": "2026-12-24T03:30-05:00",
+ "actualizado": "2026-12-24T12:34-05:00",
  "revisados": 1,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
- "candidatos": []
+ "candidatos": [
+  {
+   "inicio": "2026-12-26 03:40",
+   "liga": "A-League",
+   "partido": "Western Sydney Wanderers - Newcastle Jets FC",
+   "mercado": "Total de Tiros de Esquina a favor de Newcastle Jets FC",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.44,
+   "esperado": 6.93,
+   "prob": 0.856,
+   "cuota_minima": 1.21,
+   "ventaja": 0.233,
+   "kelly": 0.529,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.25,
+     "corners_contra": 4.5,
+     "n": 4
+    },
+    "visita_fuera": {
+     "corners": 7.75,
+     "corners_contra": 6.0,
+     "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-26 03:40",
+   "liga": "A-League",
+   "partido": "Western Sydney Wanderers - Newcastle Jets FC",
+   "mercado": "Total de tiros a puerta por parte de Newcastle Jets FC (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.08,
+   "esperado": 4.94,
+   "prob": 0.521,
+   "cuota_minima": 2.0,
+   "ventaja": 0.084,
+   "kelly": 0.077,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.5,
+     "tiros_puerta_contra": 4.0,
+     "n": 4
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.5,
+     "tiros_puerta_contra": 4.25,
+     "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-26 03:40",
+   "liga": "A-League",
+   "partido": "Western Sydney Wanderers - Newcastle Jets FC",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.71,
+   "esperado": 9.64,
+   "prob": 0.625,
+   "cuota_minima": 1.66,
+   "ventaja": 0.068,
+   "kelly": 0.096,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.5,
+     "tiros_puerta_contra": 4.0,
+     "n": 4
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.5,
+     "tiros_puerta_contra": 4.25,
+     "n": 4
+    }
+   }
+  }
+ ]
 }
