@@ -703,9 +703,9 @@
    "ev": 0.187,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "1-1 (Mafra pasó por penales)",
+   "ganancia": 0.86,
    "creada": "2026-12-16T08:17-05:00"
   },
   {
@@ -753,9 +753,9 @@
    "ev": 0.055,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-2",
+   "ganancia": -1.0,
    "creada": "2026-12-16T15:09-05:00"
   },
   {
@@ -803,9 +803,9 @@
    "ev": 0.075,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "Excelsior marcó (sombra 17-dic)",
+   "ganancia": 0.7,
    "creada": "2026-12-17T03:12-05:00"
   },
   {
@@ -906,9 +906,9 @@
    "ev": 0.069,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "1-5",
+   "ganancia": 1.06,
    "creada": "2026-12-17T17:11-05:00"
   },
   {
@@ -1126,9 +1126,9 @@
    "ev": 0.059,
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "4-0",
+   "ganancia": -1.0,
    "creada": "2026-12-19T00:56-05:00"
   },
   {
@@ -1244,12 +1244,12 @@
   }
  ],
  "resumen": {
-  "bankroll": 88.11,
-  "ganancia": -11.89,
-  "roi": -0.1872,
-  "cerradas": 50,
-  "ganadas": 16,
-  "pendientes": 5,
+  "bankroll": 88.73,
+  "ganancia": -11.27,
+  "roi": -0.1645,
+  "cerradas": 55,
+  "ganadas": 19,
+  "pendientes": 0,
   "por_origen": {
    "modelo": {
     "ganancia": -5.33,
@@ -1259,20 +1259,13 @@
     "pendientes": 0
    },
    "error_precio": {
-    "ganancia": -6.56,
-    "roi": -0.2523,
-    "cerradas": 26,
-    "ganadas": 7,
-    "pendientes": 5
+    "ganancia": -5.94,
+    "roi": -0.1916,
+    "cerradas": 31,
+    "ganadas": 10,
+    "pendientes": 0
    }
-  },
-  "alerta_sin_liquidar": [
-   "2026-12-16 SC Vianense vs CD Mafra (1X)",
-   "2026-12-18 CA Pontarlier vs AS Saint-Etienne (Más de 3.5)",
-   "2026-12-17 Excelsior ´31 vs NEC Nijmegen (Más de 0.5)",
-   "2026-12-18 Stade Bordelais vs FC Lorient (Más de 3.5)",
-   "2026-12-19 FC Chambly Oise vs Epinal (2)"
-  ]
+  }
  },
  "actualizado": "2026-12-24T00:56-05:00"
 }

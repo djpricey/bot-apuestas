@@ -32,7 +32,7 @@ RUTA = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "picks_regi
 DIR_ENTRADA = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "picks_entrada")
 RUTA_RES = os.path.join(os.path.dirname(__file__), "..", "docs", "data", "clv_resumen.json")
 COL = timezone(timedelta(hours=-5))
-VENTANA_MIN = 90
+VENTANA_MIN = 360  # el cron de GitHub corre cada 4-5 h en vez de cada 30 min: con 90 min casi nunca había foto (24-dic)
 
 
 def _cargar():
@@ -146,6 +146,15 @@ def main():
                 c, pc = p["cuota_cierre"], p.get("prob_cierre")
                 p["clv"] = round(p["cuota_publicada"] / c - 1, 4)
                 p["ev_cierre"] = round(p["cuota_publicada"] * pc - 1, 4) if pc else None
+                try:
+                    hc = datetime.fromisoformat(p["hora_cierre"])
+                    p["horas_antes_cierre"] = round((ini - hc).total_seconds() / 3600, 1)
+                except (KeyError, TypeError, ValueError):
+                    pass
+                cambios += 1
+            elif ini < ahora - timedelta(hours=3):
+                p["cerrado"] = True
+                p["nota_cierre"] = f"sin foto en las {VENTANA_MIN // 60} h previas al inicio (no cuenta en el CLV)"
                 cambios += 1
             continue
         primera = not p.get("prob_mercado")

@@ -388,3 +388,10 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Pendiente liquidar el 24-dic: lo anterior + sombra 23-dic (Olympiakos–AEK u3.5 @1.28, PAOK–Larissa u4.5 @1.28, Al Ahli–Al Nassr o2.5 @1.40, FAR–Tiznit u3.5 @1.29, Berkane gana @1.40, Pyramids gana @1.54). Libro del bot: 5 de copas (16–19 dic) siguen sin liquidar.
 - Horas de Marruecos: desde el 20-sep Marruecos está en GMT; BetPlay estaba bien hoy (Berkane 11:00, FAR 3:00 p. m.).
 - Método: parse.py (log todo:@24 → ev.json; esta vez solo 65 partidos y ~9 mercados en la mayoría), eq.py, 3 investigadores en paralelo + revisor.
+
+## 24-dic (corrida de la 1 a. m.)
+- Liquidado 23-dic: del día 1/1 (Alajuelense–Cartaginés u3.5 ✅ 1-0), escalón ✅ (20 → 25.6 mil, sin reto en la base). Seguimiento "menos córners" totales 0/2 (Arbroath 11, Ayr 12: los dos por el favorito volcado). Sombra: Olympiakos–AEK u3.5 ✅, Al Ahli–Al Nassr o2.5 ✅ (2-2). Libro del bot: las 5 de copas liquidadas a mano (3 ganadas).
+- CLV ROTO Y ARREGLADO: cierre.yml (cron cada 30 min) en la práctica corre cada 4–5 h en GitHub; con VENTANA_MIN = 90 ningún pick tenía foto de cierre. Subí la ventana a 360 min, guardo horas_antes_cierre y marco "sin cierre" los que empezaron sin foto. Si sigue sin fotos, disparar cierre.yml a mano cerca de los partidos o mover el cierre a un servicio externo (decisión del usuario).
+- Nochebuena: 26 partidos en BetPlay, ninguno con córners/remates/tarjetas, margen ~10 % en todo, sin Pinnacle. Picks 24-dic (del día, sin ventaja): Ceramica–Al Ahly u3.5 @1.26 (74.4 %), Dodoma–Yanga u3.5 @1.35 (72 %, = escalón), Raja–Wydad u2.5 @1.45 (66.7 %). Revisor tumbó Al-Ittihad–ZED u2.5.
+- Pendiente liquidar el 25-dic: lo anterior + sombra 24-dic (Al-Ittihad–ZED u2.5, Göztepe gana, Al Ahly DNB, Trabzon o3.5, Beşiktaş u6.5, Ratchaburi DNB).
+- Türkiye Kupası 2026-27: la 5.ª ronda es eliminatoria a partido único (no grupos). Çorum FK está en Süper Lig.
