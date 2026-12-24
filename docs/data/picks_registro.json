@@ -109,7 +109,11 @@
    "hora_primera_foto": "2026-12-24T04:13-05:00",
    "cuota_cierre": 1.24,
    "prob_cierre": 0.7438,
-   "hora_cierre": "2026-12-24T11:46-05:00"
+   "hora_cierre": "2026-12-24T11:46-05:00",
+   "cerrado": true,
+   "clv": 0.0161,
+   "ev_cierre": -0.0628,
+   "horas_antes_cierre": 1.2
   },
   {
    "id": "1224-dod-yan-u35",
@@ -132,7 +136,11 @@
    "hora_primera_foto": "2026-12-24T04:13-05:00",
    "cuota_cierre": 1.38,
    "prob_cierre": 0.6576,
-   "hora_cierre": "2026-12-24T11:46-05:00"
+   "hora_cierre": "2026-12-24T11:46-05:00",
+   "cerrado": true,
+   "clv": -0.0217,
+   "ev_cierre": -0.1122,
+   "horas_antes_cierre": 0.7
   },
   {
    "id": "1224-raj-wyd-u25",
@@ -155,7 +163,11 @@
    "hora_primera_foto": "2026-12-24T04:13-05:00",
    "cuota_cierre": 1.44,
    "prob_cierre": 0.6327,
-   "hora_cierre": "2026-12-24T11:46-05:00"
+   "hora_cierre": "2026-12-24T11:46-05:00",
+   "cerrado": true,
+   "clv": 0.0069,
+   "ev_cierre": -0.0826,
+   "horas_antes_cierre": 1.2
   },
   {
    "id": "1224-dod-yan-u35-esc",
@@ -178,9 +190,59 @@
    "hora_primera_foto": "2026-12-24T04:13-05:00",
    "cuota_cierre": 1.38,
    "prob_cierre": 0.6576,
-   "hora_cierre": "2026-12-24T11:46-05:00"
+   "hora_cierre": "2026-12-24T11:46-05:00",
+   "cerrado": true,
+   "clv": -0.0217,
+   "ev_cierre": -0.1122,
+   "horas_antes_cierre": 0.7
   }
  ],
- "resumen": {},
- "actualizado": "2026-12-24T11:46-05:00"
+ "resumen": {
+  "grupo:del_dia": {
+   "n": 3,
+   "ev_cierre_medio": -0.0859,
+   "ic95": [
+    -0.114,
+    -0.0577
+   ],
+   "clv_medio": 0.0004,
+   "a_favor": 2,
+   "igual": 0,
+   "en_contra": 1
+  },
+  "mercado:Total Goals": {
+   "n": 4,
+   "ev_cierre_medio": -0.0925,
+   "ic95": [
+    -0.1162,
+    -0.0687
+   ],
+   "clv_medio": -0.0051,
+   "a_favor": 2,
+   "igual": 0,
+   "en_contra": 2
+  },
+  "todos": {
+   "n": 4,
+   "ev_cierre_medio": -0.0925,
+   "ic95": [
+    -0.1162,
+    -0.0687
+   ],
+   "clv_medio": -0.0051,
+   "a_favor": 2,
+   "igual": 0,
+   "en_contra": 2
+  },
+  "grupo:escalon": {
+   "n": 1,
+   "ev_cierre_medio": -0.1122,
+   "ic95": null,
+   "clv_medio": -0.0217,
+   "a_favor": 0,
+   "igual": 0,
+   "en_contra": 1
+  }
+ },
+ "actualizado": "2026-12-24T16:55-05:00"
 }
