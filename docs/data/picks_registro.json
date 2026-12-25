@@ -217,7 +217,11 @@
    "hora_primera_foto": "2026-12-25T04:24-05:00",
    "cuota_cierre": 1.35,
    "prob_cierre": 0.6667,
-   "hora_cierre": "2026-12-25T04:24-05:00"
+   "hora_cierre": "2026-12-25T04:24-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.1,
+   "horas_antes_cierre": 3.1
   },
   {
    "id": "1225-del-man-o15-esc",
@@ -240,7 +244,11 @@
    "hora_primera_foto": "2026-12-25T04:24-05:00",
    "cuota_cierre": 1.35,
    "prob_cierre": 0.6667,
-   "hora_cierre": "2026-12-25T04:24-05:00"
+   "hora_cierre": "2026-12-25T04:24-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.1,
+   "horas_antes_cierre": 3.1
   },
   {
    "id": "1225-het-qwa-hm",
@@ -263,7 +271,11 @@
    "hora_primera_foto": "2026-12-25T04:24-05:00",
    "cuota_cierre": 1.3,
    "prob_cierre": 0.6905,
-   "hora_cierre": "2026-12-25T04:24-05:00"
+   "hora_cierre": "2026-12-25T04:24-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.1023,
+   "horas_antes_cierre": 3.2
   },
   {
    "id": "1225-mud-afi-o15",
@@ -448,50 +460,62 @@
  ],
  "resumen": {
   "grupo:del_dia": {
-   "n": 3,
-   "ev_cierre_medio": -0.0859,
+   "n": 5,
+   "ev_cierre_medio": -0.092,
    "ic95": [
-    -0.114,
-    -0.0577
+    -0.1091,
+    -0.0749
    ],
-   "clv_medio": 0.0004,
+   "clv_medio": 0.0003,
    "a_favor": 2,
-   "igual": 0,
+   "igual": 2,
    "en_contra": 1
   },
   "mercado:Total Goals": {
-   "n": 4,
-   "ev_cierre_medio": -0.0925,
+   "n": 6,
+   "ev_cierre_medio": -0.095,
    "ic95": [
-    -0.1162,
-    -0.0687
+    -0.1103,
+    -0.0796
    ],
-   "clv_medio": -0.0051,
+   "clv_medio": -0.0034,
    "a_favor": 2,
-   "igual": 0,
+   "igual": 2,
    "en_contra": 2
   },
   "todos": {
-   "n": 4,
-   "ev_cierre_medio": -0.0925,
+   "n": 7,
+   "ev_cierre_medio": -0.096,
    "ic95": [
-    -0.1162,
-    -0.0687
+    -0.1091,
+    -0.0829
    ],
-   "clv_medio": -0.0051,
+   "clv_medio": -0.0029,
    "a_favor": 2,
-   "igual": 0,
+   "igual": 3,
    "en_contra": 2
   },
   "grupo:escalon": {
-   "n": 1,
-   "ev_cierre_medio": -0.1122,
-   "ic95": null,
-   "clv_medio": -0.0217,
+   "n": 2,
+   "ev_cierre_medio": -0.1061,
+   "ic95": [
+    -0.1181,
+    -0.0941
+   ],
+   "clv_medio": -0.0109,
    "a_favor": 0,
-   "igual": 0,
+   "igual": 1,
    "en_contra": 1
+  },
+  "mercado:Total Goals by Hetten FC": {
+   "n": 1,
+   "ev_cierre_medio": -0.1023,
+   "ic95": null,
+   "clv_medio": 0.0,
+   "a_favor": 0,
+   "igual": 1,
+   "en_contra": 0
   }
  },
- "actualizado": "2026-12-25T04:24-05:00"
+ "actualizado": "2026-12-25T11:47-05:00"
 }
