@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:56-05:00",
+ "actualizado": "2026-12-25T03:45-05:00",
  "revisados": 45,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -1030,6 +1030,33 @@
    }
   },
   {
+   "inicio": "2026-12-26 10:00",
+   "liga": "Premier League",
+   "partido": "Tottenham - AFC Bournemouth",
+   "mercado": "Total de Tiros de Esquina a favor de AFC Bournemouth",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.37,
+   "esperado": 3.44,
+   "prob": 0.825,
+   "cuota_minima": 1.26,
+   "ventaja": 0.13,
+   "kelly": 0.351,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 8.4,
+     "corners_contra": 3.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-26 07:30",
    "liga": "Championship",
    "partido": "Bolton - Burnley",
@@ -1760,33 +1787,6 @@
   },
   {
    "inicio": "2026-12-26 10:00",
-   "liga": "Premier League",
-   "partido": "Tottenham - AFC Bournemouth",
-   "mercado": "Total de Tiros de Esquina a favor de AFC Bournemouth",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.32,
-   "esperado": 3.44,
-   "prob": 0.825,
-   "cuota_minima": 1.26,
-   "ventaja": 0.089,
-   "kelly": 0.277,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 8.4,
-     "corners_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-26 10:00",
    "liga": "League One",
    "partido": "Milton Keynes Dons - Leyton Orient",
    "mercado": "Total de Tiros de Esquina a favor de Milton Keynes Dons",
@@ -2461,6 +2461,33 @@
    }
   },
   {
+   "inicio": "2026-12-26 10:00",
+   "liga": "Premier League",
+   "partido": "Tottenham - AFC Bournemouth",
+   "mercado": "Total de Tiros de Esquina a favor de Tottenham",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.75,
+   "esperado": 6.73,
+   "prob": 0.609,
+   "cuota_minima": 1.71,
+   "ventaja": 0.066,
+   "kelly": 0.088,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 8.4,
+     "corners_contra": 3.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 4.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-26 12:45",
    "liga": "Escocia",
    "partido": "Kilmarnock - Rangers FC",
@@ -2699,33 +2726,6 @@
     "visita_fuera": {
      "tiros_puerta": 4.5,
      "tiros_puerta_contra": 4.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-26 10:00",
-   "liga": "Premier League",
-   "partido": "Tottenham - AFC Bournemouth",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.33,
-   "esperado": 9.74,
-   "prob": 0.798,
-   "cuota_minima": 1.3,
-   "ventaja": 0.061,
-   "kelly": 0.186,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 8.4,
-     "corners_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.0,
-     "corners_contra": 4.7,
      "n": 10
     }
    }
@@ -3056,27 +3056,27 @@
   },
   {
    "inicio": "2026-12-26 10:00",
-   "liga": "Championship",
-   "partido": "Preston North End - Derby County",
-   "mercado": "Total de Tiros de Esquina a favor de Derby County",
-   "seleccion": "Menos de 4.5",
-   "cuota": 2.17,
-   "esperado": 4.97,
-   "prob": 0.486,
-   "cuota_minima": 2.14,
-   "ventaja": 0.055,
-   "kelly": 0.047,
+   "liga": "Premier League",
+   "partido": "Tottenham - AFC Bournemouth",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 12.5",
+   "cuota": 1.32,
+   "esperado": 9.74,
+   "prob": 0.798,
+   "cuota_minima": 1.3,
+   "ventaja": 0.054,
+   "kelly": 0.167,
    "clave": "corners",
-   "lado": "v",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 6.0,
-     "corners_contra": 6.3,
+     "corners": 8.4,
+     "corners_contra": 3.2,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 3.8,
-     "corners_contra": 6.1,
+     "corners": 4.0,
+     "corners_contra": 4.7,
      "n": 10
     }
    }
@@ -3104,33 +3104,6 @@
     "visita_fuera": {
      "tiros_puerta": 4.2,
      "tiros_puerta_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-26 10:00",
-   "liga": "Championship",
-   "partido": "Preston North End - Derby County",
-   "mercado": "Total de Tiros de Esquina a favor de Preston North End",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.32,
-   "esperado": 6.17,
-   "prob": 0.797,
-   "cuota_minima": 1.31,
-   "ventaja": 0.052,
-   "kelly": 0.162,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.0,
-     "corners_contra": 6.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.8,
-     "corners_contra": 6.1,
      "n": 10
     }
    }
