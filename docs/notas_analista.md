@@ -395,3 +395,13 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Nochebuena: 26 partidos en BetPlay, ninguno con córners/remates/tarjetas, margen ~10 % en todo, sin Pinnacle. Picks 24-dic (del día, sin ventaja): Ceramica–Al Ahly u3.5 @1.26 (74.4 %), Dodoma–Yanga u3.5 @1.35 (72 %, = escalón), Raja–Wydad u2.5 @1.45 (66.7 %). Revisor tumbó Al-Ittihad–ZED u2.5.
 - Pendiente liquidar el 25-dic: lo anterior + sombra 24-dic (Al-Ittihad–ZED u2.5, Göztepe gana, Al Ahly DNB, Trabzon o3.5, Beşiktaş u6.5, Ratchaburi DNB).
 - Türkiye Kupası 2026-27: la 5.ª ronda es eliminatoria a partido único (no grupos). Çorum FK está en Süper Lig.
+
+## 25-dic (corrida de la 1 a. m., Navidad)
+- Liquidado 24-dic: del día 0/3 (Ceramica–Al Ahly 2-2, Dodoma–Yanga 0-5, Raja–Wydad 3-2), escalón ❌ (Dodoma). Sombra 24-dic: Al-Ittihad–ZED u2.5 ✅ 2-0, Trabzon o3.5 ✅ 4-1, Beşiktaş u6.5 ✅ 5-0, Ratchaburi DNB ✅ 2-3, Göztepe ❌ (0-0 a los 90'), Al Ahly DNB nula.
+- SOSPECHA (1 caso, no regla): no sumar puntos al "menos goles" cuando el favorito goleó en sus últimos 3 (Yanga 7-0 → 0-5 a Dodoma).
+- CLV (clv_resumen 24-dic): del día n=3, ev_cierre −8.6 %; escalón n=1, −11.2 %; Total Goals n=4, −9.3 %.
+- Navidad: 31 partidos en BetPlay (solo goles/resultado), sin Pinnacle, margen ~10 %. Picks 25-dic (del día, sin ventaja): Delta United–Mansoura o1.5 @1.35 (72.7 %, = escalón A, reto nuevo 20 mil), Hetten marca @1.30 (73 %), Mudhar–Afief o1.5 @1.28 (76.5 %). Escalón B Baish–Al-Safa u3.5 @1.32 (72 %). Soñadora vie–dom 7 patas del sábado con Pinnacle @24.3 (~4.1 %): Stoke u2.5, Celtic u4.5, Liverpool gana en Hull, La Louvière o1.5, Portsmouth gana, Lincoln u2.5, Union SG gana. Liquidarla el domingo 27.
+- Pendiente liquidar el 26-dic: lo anterior + sombra 25-dic (USMA–MCA u2.5 @1.50, Mudhar DNB @1.37, Al-Sahel u3.5 @1.25, Singida o1.5 @1.32, Netanya u4.5 @1.34).
+- Kawkab–FUS Rabat: BetPlay 16:00 UTC vs prensa 20:00 GMT (sin resolver).
+- Fuente útil para Arabia 2.ª: betexplorer.com/football/saudi-arabia/division-2/results/ (horas en CET). Egipto 2.ª: futbol24 + footballpredictions.ai ("Delta United" = "Mega Sport").
+- Scripts (scratchpad): parse.py (log todo:@24 → ev.json), scan.py (BetPlay sin margen potencia, todos los mercados), scanp.py (Pinnacle de hoy.json vs mercados embebidos de BetPlay para la soñadora), build.py.
