@@ -379,7 +379,10 @@
    "publicado": "2026-12-25T01:55-05:00",
    "prob_mercado": 0.6166,
    "cuota_primera_foto": 1.55,
-   "hora_primera_foto": "2026-12-25T04:24-05:00"
+   "hora_primera_foto": "2026-12-25T04:24-05:00",
+   "cuota_cierre": 1.49,
+   "prob_cierre": 0.6388,
+   "hora_cierre": "2026-12-26T10:37-05:00"
   },
   {
    "id": "1225-son-lal-bev-o15",
@@ -399,7 +402,10 @@
    "publicado": "2026-12-25T01:55-05:00",
    "prob_mercado": 0.7419,
    "cuota_primera_foto": 1.27,
-   "hora_primera_foto": "2026-12-25T04:24-05:00"
+   "hora_primera_foto": "2026-12-25T04:24-05:00",
+   "cuota_cierre": 1.26,
+   "prob_cierre": 0.746,
+   "hora_cierre": "2026-12-26T10:37-05:00"
   },
   {
    "id": "1225-son-por-wat-1",
@@ -459,7 +465,10 @@
    "publicado": "2026-12-25T01:55-05:00",
    "prob_mercado": 0.6393,
    "cuota_primera_foto": 1.52,
-   "hora_primera_foto": "2026-12-25T04:24-05:00"
+   "hora_primera_foto": "2026-12-25T04:24-05:00",
+   "cuota_cierre": 1.48,
+   "prob_cierre": 0.6552,
+   "hora_cierre": "2026-12-26T10:37-05:00"
   },
   {
    "id": "1226-shu-mid-u35",
@@ -482,7 +491,11 @@
    "hora_primera_foto": "2026-12-26T03:57-05:00",
    "cuota_cierre": 1.36,
    "prob_cierre": 0.6845,
-   "hora_cierre": "2026-12-26T03:57-05:00"
+   "hora_cierre": "2026-12-26T03:57-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.0691,
+   "horas_antes_cierre": 3.5
   },
   {
    "id": "1226-shu-mid-u35-esc",
@@ -505,7 +518,11 @@
    "hora_primera_foto": "2026-12-26T03:57-05:00",
    "cuota_cierre": 1.36,
    "prob_cierre": 0.6845,
-   "hora_cierre": "2026-12-26T03:57-05:00"
+   "hora_cierre": "2026-12-26T03:57-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.0691,
+   "horas_antes_cierre": 3.5
   },
   {
    "id": "1226-lin-wba-u35",
@@ -565,7 +582,10 @@
    "publicado": "2026-12-26T02:10-05:00",
    "prob_mercado": 0.7419,
    "cuota_primera_foto": 1.27,
-   "hora_primera_foto": "2026-12-26T03:57-05:00"
+   "hora_primera_foto": "2026-12-26T03:57-05:00",
+   "cuota_cierre": 1.26,
+   "prob_cierre": 0.746,
+   "hora_cierre": "2026-12-26T10:37-05:00"
   },
   {
    "id": "1226-raal-bev-o15-esc",
@@ -585,7 +605,10 @@
    "publicado": "2026-12-26T02:10-05:00",
    "prob_mercado": 0.7419,
    "cuota_primera_foto": 1.27,
-   "hora_primera_foto": "2026-12-26T03:57-05:00"
+   "hora_primera_foto": "2026-12-26T03:57-05:00",
+   "cuota_cierre": 1.26,
+   "prob_cierre": 0.746,
+   "hora_cierre": "2026-12-26T10:37-05:00"
   },
   {
    "id": "1226-eve-sun-rem-o235",
@@ -630,51 +653,51 @@
  ],
  "resumen": {
   "grupo:del_dia": {
-   "n": 5,
-   "ev_cierre_medio": -0.092,
+   "n": 6,
+   "ev_cierre_medio": -0.0882,
    "ic95": [
-    -0.1091,
-    -0.0749
+    -0.104,
+    -0.0723
    ],
-   "clv_medio": 0.0003,
+   "clv_medio": 0.0002,
    "a_favor": 2,
-   "igual": 2,
+   "igual": 3,
    "en_contra": 1
   },
   "mercado:Total Goals": {
-   "n": 6,
-   "ev_cierre_medio": -0.095,
+   "n": 8,
+   "ev_cierre_medio": -0.0885,
    "ic95": [
-    -0.1103,
-    -0.0796
+    -0.1024,
+    -0.0746
    ],
-   "clv_medio": -0.0034,
+   "clv_medio": -0.0026,
    "a_favor": 2,
-   "igual": 2,
+   "igual": 4,
    "en_contra": 2
   },
   "todos": {
-   "n": 7,
-   "ev_cierre_medio": -0.096,
+   "n": 9,
+   "ev_cierre_medio": -0.09,
    "ic95": [
-    -0.1091,
-    -0.0829
+    -0.1027,
+    -0.0774
    ],
-   "clv_medio": -0.0029,
+   "clv_medio": -0.0023,
    "a_favor": 2,
-   "igual": 3,
+   "igual": 5,
    "en_contra": 2
   },
   "grupo:escalon": {
-   "n": 2,
-   "ev_cierre_medio": -0.1061,
+   "n": 3,
+   "ev_cierre_medio": -0.0938,
    "ic95": [
-    -0.1181,
-    -0.0941
+    -0.1189,
+    -0.0686
    ],
-   "clv_medio": -0.0109,
+   "clv_medio": -0.0072,
    "a_favor": 0,
-   "igual": 1,
+   "igual": 2,
    "en_contra": 1
   },
   "mercado:Total Goals by Hetten FC": {
@@ -687,5 +710,5 @@
    "en_contra": 0
   }
  },
- "actualizado": "2026-12-26T03:57-05:00"
+ "actualizado": "2026-12-26T10:37-05:00"
 }
