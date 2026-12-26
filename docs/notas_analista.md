@@ -405,3 +405,10 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Kawkab–FUS Rabat: BetPlay 16:00 UTC vs prensa 20:00 GMT (sin resolver).
 - Fuente útil para Arabia 2.ª: betexplorer.com/football/saudi-arabia/division-2/results/ (horas en CET). Egipto 2.ª: futbol24 + footballpredictions.ai ("Delta United" = "Mega Sport").
 - Scripts (scratchpad): parse.py (log todo:@24 → ev.json), scan.py (BetPlay sin margen potencia, todos los mercados), scanp.py (Pinnacle de hoy.json vs mercados embebidos de BetPlay para la soñadora), build.py.
+
+## 26-dic (corrida de la 1 a. m., Boxing Day)
+- Liquidado 25-dic: del día 3/3 (Delta 0-2 Mansoura, Hetten 2-1, Mudhar 1-1), escalón A ✅ (20 → 27 mil), B Baish–Al-Safa u3.5 ❌ 3-3. Sombra 25-dic 5/5 + 1 nula (USMA–MCA u2.5 ✅, Al-Sahel u3.5 ✅, Singida o1.5 ✅, Netanya u4.5 ✅, Hetten u3.5 ✅; Mudhar DNB nula).
+- 164 partidos en BetPlay, 28 con Pinnacle. Con ventaja: ninguno (máx. +2.2 %). Picks 26-dic (del día): Sheffield–Boro u3.5 @1.36 (72.5 %) = escalón A, Lincoln–WBA u3.5 @1.26 (79.3 %) = B, La Louvière–Beveren o1.5 @1.27 (78.6 %) = C. Seguimiento: Everton–Sunderland o23.5 remates @1.32, Ipswich–Brentford u11.5 córners @1.41.
+- Pendiente liquidar el 27-dic: lo anterior + soñadora vie–dom (7 patas del sábado) + sombra 26-dic (St Johnstone gana @2.55, Cercle gana @2.80, Lincoln u2.5 @1.73, Kilmarnock u4.5 @1.30, Fulham u1.5 propios @1.36, Hull marca @1.45, Celtic–Motherwell o9.5 a puerta @1.38).
+- LECCIÓN DE MÉTODO: el Poisson ajustado a Pinnacle inventó ventajas en 1X2 y ambos marcan (St Johnstone +4.9 %, Lincoln BTTS no +3.6 %) que con el precio DIRECTO de Pinnacle (potencia) eran +2 %. En 1X2, totales de líneas que Pinnacle publica y ambos marcan, usa siempre el precio directo; el Poisson solo para mercados que Pinnacle no da (goles por equipo, DNB).
+- Script nuevo (scratchpad): scan.py (Poisson + override directo de Pinnacle), props.py (ESPN casa/fuera + encoger_racha/prob_final), build.py, final.py. ESPN: "Bolton" → Bolton Wanderers, "Brighton" → Brighton & Hove Albion (difflib emparejaba Bologna); Beveren no tiene datos de Pro League en ESPN.
