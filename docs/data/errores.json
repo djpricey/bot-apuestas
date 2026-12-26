@@ -1,37 +1,70 @@
 {
- "actualizado": "2026-12-26T03:22-05:00",
+ "actualizado": "2026-12-26T11:46-05:00",
  "umbral": 0.02,
  "picks": [],
  "errores": [
   {
-   "inicio": "2026-12-26T10:00-05:00",
+   "inicio": "2026-12-27T07:30-05:00",
    "liga": "Bélgica",
-   "partido": "Kortrijk vs Cercle Brugge",
+   "partido": "Anderlecht vs St Truiden",
    "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 2.8,
-   "prob_pinnacle": 0.376,
-   "cuota_justa": 2.66,
-   "ventaja": 0.053,
-   "kelly": 0.029,
+   "cuota_betplay": 4.3,
+   "prob_pinnacle": 0.241,
+   "cuota_justa": 4.15,
+   "ventaja": 0.036,
+   "kelly": 0.011,
    "idea": "visita",
    "clave": [
     "1x2",
     "OT_TWO",
     null
    ],
-   "local": "Kortrijk",
-   "visita": "Cercle Brugge",
-   "fecha": "2026-12-26",
-   "betplay_id": 1028157144,
-   "betplay_nombre": "Kortrijk - Cercle Brugge",
+   "local": "Anderlecht",
+   "visita": "St Truiden",
+   "fecha": "2026-12-27",
+   "betplay_id": 1028157155,
+   "betplay_nombre": "Anderlecht - Sint-Truiden",
    "senales": {
-    "modelo": 0.443,
-    "rachas": 0.35,
+    "modelo": 0.315,
+    "rachas": 0.0,
+    "cruces": 0.25
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2026-12-27T10:30-05:00",
+   "liga": "Portugal",
+   "partido": "Santa Clara vs Estrela",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 1.97,
+   "prob_pinnacle": 0.518,
+   "cuota_justa": 1.93,
+   "ventaja": 0.02,
+   "kelly": 0.021,
+   "idea": "local",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "local": "Santa Clara",
+   "visita": "Estrela",
+   "fecha": "2026-12-27",
+   "betplay_id": 1028239226,
+   "betplay_nombre": "Santa Clara - CF Estrela",
+   "senales": {
+    "modelo": 0.504,
+    "rachas": 0.3,
     "cruces": 0.0
    },
    "veredicto": "en contra",
    "en_contra": [
+    "rachas",
     "cruces"
    ]
   }
