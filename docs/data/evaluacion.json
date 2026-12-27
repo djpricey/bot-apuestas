@@ -1,91 +1,91 @@
 {
- "actualizado": "2026-12-27T03:29-05:00",
+ "actualizado": "2026-12-27T12:17-05:00",
  "edge_min": 0.05,
  "en_vivo": {
-  "n": 666,
+  "n": 574,
   "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-  "logloss_modelo_todos": 0.9755,
-  "logloss_modelo": 0.8668,
-  "logloss_mercado": 0.8188,
-  "logloss_modelo_mismos": 0.8668,
-  "logloss_combinado": 0.82,
-  "peso_modelo": 0.052,
-  "n_con_cuotas": 85,
+  "logloss_modelo_todos": 0.994,
+  "logloss_modelo": 0.6675,
+  "logloss_mercado": 0.3865,
+  "logloss_modelo_mismos": 0.6675,
+  "logloss_combinado": 0.4896,
+  "peso_modelo": 0.057,
+  "n_con_cuotas": 1,
   "apuestas_valor": 1,
   "roi_valor": -1.0,
   "roi_ic95": null,
   "calibracion": [
    {
     "rango": "0-10%",
-    "esperado": 0.07,
-    "real": 0.087,
-    "n": 46
+    "esperado": 0.073,
+    "real": 0.118,
+    "n": 34
    },
    {
     "rango": "10-20%",
-    "esperado": 0.159,
-    "real": 0.14,
-    "n": 272
+    "esperado": 0.16,
+    "real": 0.15,
+    "n": 227
    },
    {
     "rango": "20-30%",
     "esperado": 0.253,
-    "real": 0.243,
-    "n": 786
+    "real": 0.245,
+    "n": 694
    },
    {
     "rango": "30-40%",
-    "esperado": 0.344,
-    "real": 0.33,
-    "n": 327
+    "esperado": 0.345,
+    "real": 0.336,
+    "n": 280
    },
    {
     "rango": "40-50%",
-    "esperado": 0.448,
-    "real": 0.498,
-    "n": 245
+    "esperado": 0.447,
+    "real": 0.5,
+    "n": 216
    },
    {
     "rango": "50-60%",
-    "esperado": 0.548,
-    "real": 0.533,
-    "n": 165
+    "esperado": 0.546,
+    "real": 0.514,
+    "n": 142
    },
    {
     "rango": "60-70%",
     "esperado": 0.645,
-    "real": 0.737,
-    "n": 99
+    "real": 0.735,
+    "n": 83
    },
    {
     "rango": "70-80%",
-    "esperado": 0.746,
-    "real": 0.689,
-    "n": 45
+    "esperado": 0.745,
+    "real": 0.611,
+    "n": 36
    },
    {
     "rango": "80-90%",
-    "esperado": 0.842,
-    "real": 0.833,
-    "n": 12
+    "esperado": 0.848,
+    "real": 0.8,
+    "n": 10
    },
    {
     "rango": "90-100%",
-    "esperado": 0.945,
-    "real": 1.0,
-    "n": 1
+    "esperado": null,
+    "real": null,
+    "n": 0
    }
   ]
  },
  "backtest_global": {
-  "n": 6418,
+  "n": 5422,
   "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-  "logloss_modelo_todos": 0.9945,
+  "logloss_modelo_todos": 1.0131,
   "logloss_modelo": 1.0131,
   "logloss_mercado": 0.9878,
   "logloss_modelo_mismos": 1.0131,
   "logloss_combinado": 0.9882,
-  "peso_modelo": 0.04,
+  "peso_modelo": 0.048,
   "n_con_cuotas": 5422,
   "apuestas_valor": 65,
   "roi_valor": -0.11,
@@ -96,63 +96,63 @@
   "calibracion": [
    {
     "rango": "0-10%",
-    "esperado": 0.07,
-    "real": 0.054,
-    "n": 497
+    "esperado": 0.074,
+    "real": 0.071,
+    "n": 310
    },
    {
     "rango": "10-20%",
-    "esperado": 0.16,
-    "real": 0.162,
-    "n": 2352
+    "esperado": 0.161,
+    "real": 0.172,
+    "n": 1876
    },
    {
     "rango": "20-30%",
-    "esperado": 0.254,
-    "real": 0.255,
-    "n": 7374
+    "esperado": 0.255,
+    "real": 0.258,
+    "n": 6411
    },
    {
     "rango": "30-40%",
-    "esperado": 0.343,
+    "esperado": 0.344,
     "real": 0.337,
-    "n": 3790
+    "n": 3274
    },
    {
     "rango": "40-50%",
     "esperado": 0.446,
-    "real": 0.446,
-    "n": 2354
+    "real": 0.447,
+    "n": 2065
    },
    {
     "rango": "50-60%",
     "esperado": 0.546,
-    "real": 0.536,
-    "n": 1512
+    "real": 0.52,
+    "n": 1274
    },
    {
     "rango": "60-70%",
     "esperado": 0.643,
-    "real": 0.676,
-    "n": 824
+    "real": 0.674,
+    "n": 684
    },
    {
     "rango": "70-80%",
-    "esperado": 0.742,
-    "real": 0.762,
-    "n": 404
+    "esperado": 0.741,
+    "real": 0.738,
+    "n": 286
    },
    {
     "rango": "80-90%",
-    "esperado": 0.839,
-    "real": 0.847,
-    "n": 131
+    "esperado": 0.837,
+    "real": 0.775,
+    "n": 80
    },
    {
     "rango": "90-100%",
-    "esperado": 0.924,
-    "real": 0.875,
-    "n": 16
+    "esperado": 0.916,
+    "real": 0.667,
+    "n": 6
    }
   ],
   "apuestas_por_liga": {
@@ -205,7 +205,7 @@
     ]
    }
   },
-  "peso_modelo_promedio": 0.04
+  "peso_modelo_promedio": 0.05
  },
  "por_liga": {
   "Argentina": {
@@ -1252,85 +1252,6 @@
    "xi": 0.001,
    "peso_aprendido": true,
    "partidos_usados": 743
-  },
-  "Selecciones": {
-   "n": 996,
-   "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.8932,
-   "logloss_modelo": null,
-   "logloss_mercado": null,
-   "logloss_modelo_mismos": null,
-   "logloss_combinado": null,
-   "peso_modelo": 0.0,
-   "n_con_cuotas": 0,
-   "apuestas_valor": 0,
-   "roi_valor": null,
-   "roi_ic95": null,
-   "calibracion": [
-    {
-     "rango": "0-10%",
-     "esperado": 0.065,
-     "real": 0.027,
-     "n": 187
-    },
-    {
-     "rango": "10-20%",
-     "esperado": 0.155,
-     "real": 0.124,
-     "n": 476
-    },
-    {
-     "rango": "20-30%",
-     "esperado": 0.253,
-     "real": 0.236,
-     "n": 963
-    },
-    {
-     "rango": "30-40%",
-     "esperado": 0.342,
-     "real": 0.343,
-     "n": 516
-    },
-    {
-     "rango": "40-50%",
-     "esperado": 0.446,
-     "real": 0.443,
-     "n": 289
-    },
-    {
-     "rango": "50-60%",
-     "esperado": 0.549,
-     "real": 0.622,
-     "n": 238
-    },
-    {
-     "rango": "60-70%",
-     "esperado": 0.644,
-     "real": 0.686,
-     "n": 140
-    },
-    {
-     "rango": "70-80%",
-     "esperado": 0.747,
-     "real": 0.822,
-     "n": 118
-    },
-    {
-     "rango": "80-90%",
-     "esperado": 0.843,
-     "real": 0.961,
-     "n": 51
-    },
-    {
-     "rango": "90-100%",
-     "esperado": 0.929,
-     "real": 1.0,
-     "n": 10
-    }
-   ],
-   "xi": 0.001,
-   "peso_aprendido": false,
-   "partidos_usados": 4286
   },
   "Serie A": {
    "n": 383,
