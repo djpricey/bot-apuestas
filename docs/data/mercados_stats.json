@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-27T00:56-05:00",
- "revisados": 20,
+ "actualizado": "2026-12-27T03:29-05:00",
+ "revisados": 19,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
   {
@@ -9,12 +9,12 @@
    "partido": "Manchester United - Nottingham Forest",
    "mercado": "Número total de tiros por parte de Manchester United (Resuelta usando Opta Data)",
    "seleccion": "Más de 15.5",
-   "cuota": 1.58,
+   "cuota": 1.62,
    "esperado": 21.01,
    "prob": 0.812,
    "cuota_minima": 1.28,
-   "ventaja": 0.284,
-   "kelly": 0.489,
+   "ventaja": 0.316,
+   "kelly": 0.51,
    "clave": "tiros",
    "lado": "l",
    "datos": {
@@ -36,12 +36,12 @@
    "partido": "Adelaide United - Central Coast Mariners",
    "mercado": "Total de tiros a puerta por parte de Central Coast Mariners (Resuelta usando Opta Data)",
    "seleccion": "Más de 3.5",
-   "cuota": 1.72,
+   "cuota": 1.71,
    "esperado": 5.42,
    "prob": 0.74,
    "cuota_minima": 1.41,
-   "ventaja": 0.272,
-   "kelly": 0.378,
+   "ventaja": 0.265,
+   "kelly": 0.373,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -166,33 +166,6 @@
    }
   },
   {
-   "inicio": "2026-12-27 13:15",
-   "liga": "Bélgica",
-   "partido": "KV Mechelen - Zulte Waregem",
-   "mercado": "Total de tiros a puerta por parte de Zulte Waregem (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.41,
-   "esperado": 6.3,
-   "prob": 0.828,
-   "cuota_minima": 1.26,
-   "ventaja": 0.168,
-   "kelly": 0.409,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-28 13:45",
    "liga": "Portugal",
    "partido": "Gil Vicente - Arouca",
@@ -274,28 +247,55 @@
    }
   },
   {
-   "inicio": "2026-12-27 14:00",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - Arsenal",
-   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.63,
-   "esperado": 5.26,
-   "prob": 0.707,
-   "cuota_minima": 1.47,
-   "ventaja": 0.153,
-   "kelly": 0.243,
+   "inicio": "2026-12-27 13:15",
+   "liga": "Bélgica",
+   "partido": "KV Mechelen - Zulte Waregem",
+   "mercado": "Total de tiros a puerta por parte de Zulte Waregem (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.37,
+   "esperado": 6.3,
+   "prob": 0.828,
+   "cuota_minima": 1.26,
+   "ventaja": 0.135,
+   "kelly": 0.364,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.3,
+     "tiros_puerta": 3.0,
      "tiros_puerta_contra": 6.1,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 3.8,
-     "tiros_puerta_contra": 2.7,
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-27 11:30",
+   "liga": "Premier League",
+   "partido": "Manchester United - Nottingham Forest",
+   "mercado": "Total de tiros a puerta por parte de Manchester United (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.47,
+   "esperado": 6.68,
+   "prob": 0.77,
+   "cuota_minima": 1.35,
+   "ventaja": 0.132,
+   "kelly": 0.282,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 7.0,
+     "tiros_puerta_contra": 4.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 4.9,
      "n": 10
     }
    }
@@ -493,25 +493,25 @@
    "inicio": "2026-12-27 11:30",
    "liga": "Premier League",
    "partido": "Manchester United - Nottingham Forest",
-   "mercado": "Total de tiros a puerta por parte de Manchester United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.43,
-   "esperado": 6.68,
-   "prob": 0.77,
-   "cuota_minima": 1.35,
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 29.5",
+   "cuota": 1.79,
+   "esperado": 31.73,
+   "prob": 0.616,
+   "cuota_minima": 1.69,
    "ventaja": 0.102,
-   "kelly": 0.236,
-   "clave": "tiros_puerta",
-   "lado": "l",
+   "kelly": 0.13,
+   "clave": "tiros",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 7.0,
-     "tiros_puerta_contra": 4.3,
+     "tiros": 21.2,
+     "tiros_contra": 10.7,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 4.9,
+     "tiros": 15.0,
+     "tiros_contra": 14.6,
      "n": 10
     }
    }
@@ -521,13 +521,13 @@
    "liga": "A-League",
    "partido": "Adelaide United - Central Coast Mariners",
    "mercado": "Total de Tiros de Esquina a favor de Adelaide United",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.38,
+   "seleccion": "Más de 6.5",
+   "cuota": 1.95,
    "esperado": 7.4,
-   "prob": 0.795,
-   "cuota_minima": 1.31,
-   "ventaja": 0.097,
-   "kelly": 0.254,
+   "prob": 0.564,
+   "cuota_minima": 1.84,
+   "ventaja": 0.1,
+   "kelly": 0.105,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -540,6 +540,33 @@
      "corners": 3.75,
      "corners_contra": 5.5,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-27 14:00",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Arsenal",
+   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.55,
+   "esperado": 5.26,
+   "prob": 0.707,
+   "cuota_minima": 1.47,
+   "ventaja": 0.096,
+   "kelly": 0.175,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.8,
+     "tiros_puerta_contra": 2.7,
+     "n": 10
     }
    }
   },
@@ -620,33 +647,6 @@
     "visita_fuera": {
      "tarjetas": 2.0,
      "tarjetas_contra": 2.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 14:00",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - Arsenal",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.7,
-   "esperado": 8.57,
-   "prob": 0.639,
-   "cuota_minima": 1.63,
-   "ventaja": 0.086,
-   "kelly": 0.123,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.8,
-     "tiros_puerta_contra": 2.7,
      "n": 10
     }
    }
@@ -787,87 +787,6 @@
    }
   },
   {
-   "inicio": "2026-12-27 04:00",
-   "liga": "A-League",
-   "partido": "Adelaide United - Central Coast Mariners",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 7.5",
-   "cuota": 2.06,
-   "esperado": 7.89,
-   "prob": 0.521,
-   "cuota_minima": 2.0,
-   "ventaja": 0.073,
-   "kelly": 0.069,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.5,
-     "atajadas_contra": 5.5,
-     "n": 4
-    },
-    "visita_fuera": {
-     "atajadas": 3.25,
-     "atajadas_contra": 3.5,
-     "n": 4
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 11:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Nottingham Forest",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 29.5",
-   "cuota": 1.74,
-   "esperado": 31.73,
-   "prob": 0.616,
-   "cuota_minima": 1.69,
-   "ventaja": 0.072,
-   "kelly": 0.097,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 21.2,
-     "tiros_contra": 10.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.0,
-     "tiros_contra": 14.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 04:00",
-   "liga": "A-League",
-   "partido": "Adelaide United - Central Coast Mariners",
-   "mercado": "Total de tiros a puerta por parte de Adelaide United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 1.83,
-   "esperado": 7.37,
-   "prob": 0.586,
-   "cuota_minima": 1.78,
-   "ventaja": 0.072,
-   "kelly": 0.087,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.5,
-     "tiros_puerta_contra": 5.0,
-     "n": 4
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 5.75,
-     "n": 4
-    }
-   }
-  },
-  {
    "inicio": "2026-12-27 14:00",
    "liga": "Premier League",
    "partido": "Crystal Palace - Arsenal",
@@ -917,6 +836,33 @@
     "visita_fuera": {
      "corners": 5.4,
      "corners_contra": 5.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-27 14:00",
+   "liga": "Premier League",
+   "partido": "Crystal Palace - Arsenal",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 8.5",
+   "cuota": 2.05,
+   "esperado": 8.57,
+   "prob": 0.52,
+   "cuota_minima": 2.0,
+   "ventaja": 0.067,
+   "kelly": 0.063,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.8,
+     "tiros_puerta_contra": 2.7,
      "n": 10
     }
    }
@@ -1003,6 +949,33 @@
    }
   },
   {
+   "inicio": "2026-12-27 04:00",
+   "liga": "A-League",
+   "partido": "Adelaide United - Central Coast Mariners",
+   "mercado": "Total de tiros a puerta por parte de Adelaide United (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 1.81,
+   "esperado": 7.37,
+   "prob": 0.586,
+   "cuota_minima": 1.78,
+   "ventaja": 0.06,
+   "kelly": 0.075,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.5,
+     "tiros_puerta_contra": 5.0,
+     "n": 4
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.0,
+     "tiros_puerta_contra": 5.75,
+     "n": 4
+    }
+   }
+  },
+  {
    "inicio": "2026-12-27 09:00",
    "liga": "Serie B",
    "partido": "Arezzo - Vicenza",
@@ -1030,6 +1003,33 @@
    }
   },
   {
+   "inicio": "2026-12-27 13:15",
+   "liga": "Bélgica",
+   "partido": "KV Mechelen - Zulte Waregem",
+   "mercado": "Total de tiros a puerta por parte de KV Mechelen (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 2.2,
+   "esperado": 3.84,
+   "prob": 0.481,
+   "cuota_minima": 2.16,
+   "ventaja": 0.057,
+   "kelly": 0.048,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.0,
+     "tiros_puerta_contra": 6.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 5.9,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-27 07:00",
    "liga": "Escocia",
    "partido": "Hearts - Hibernian",
@@ -1052,87 +1052,6 @@
     "visita_fuera": {
      "corners": 4.6,
      "corners_contra": 5.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 14:00",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - Arsenal",
-   "mercado": "Total de Tiros de Esquina a favor de Crystal Palace",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.95,
-   "esperado": 4.12,
-   "prob": 0.541,
-   "cuota_minima": 1.92,
-   "ventaja": 0.055,
-   "kelly": 0.058,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 4.1,
-     "corners_contra": 6.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.8,
-     "corners_contra": 4.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 13:15",
-   "liga": "Bélgica",
-   "partido": "KV Mechelen - Zulte Waregem",
-   "mercado": "Total de tiros a puerta por parte de KV Mechelen (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.6,
-   "esperado": 3.84,
-   "prob": 0.658,
-   "cuota_minima": 1.58,
-   "ventaja": 0.052,
-   "kelly": 0.087,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.0,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-27 14:00",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - Arsenal",
-   "mercado": "Número total de tiros por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 15.5",
-   "cuota": 2.1,
-   "esperado": 16.0,
-   "prob": 0.5,
-   "cuota_minima": 2.08,
-   "ventaja": 0.05,
-   "kelly": 0.046,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 12.5,
-     "tiros_contra": 15.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 12.0,
-     "tiros_contra": 12.2,
      "n": 10
     }
    }
