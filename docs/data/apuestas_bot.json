@@ -1254,9 +1254,9 @@
    "prob": 0.344,
    "ev": 0.08,
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-0",
+   "ganancia": -1.0,
    "creada": "2026-12-24T12:34-05:00"
   },
   {
@@ -1271,9 +1271,9 @@
    "prob": 0.456,
    "ev": 0.116,
    "stake": 2.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "1-1",
+   "ganancia": 2.9,
    "creada": "2026-12-24T12:34-05:00"
   },
   {
@@ -1315,36 +1315,35 @@
    "betplay_nombre": "Kortrijk - Cercle Brugge",
    "veredicto_detector": "en contra",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "0-1",
+   "ganancia": 1.8,
    "creada": "2026-12-26T03:22-05:00"
   }
  ],
  "resumen": {
-  "bankroll": 88.73,
-  "ganancia": -11.27,
-  "roi": -0.1645,
-  "cerradas": 55,
-  "ganadas": 19,
-  "pendientes": 4,
+  "bankroll": 92.43,
+  "ganancia": -7.57,
+  "roi": -0.1044,
+  "cerradas": 58,
+  "ganadas": 21,
+  "pendientes": 1,
   "por_origen": {
    "modelo": {
-    "ganancia": -5.33,
-    "roi": -0.1421,
-    "cerradas": 24,
-    "ganadas": 9,
-    "pendientes": 3
-   },
-   "error_precio": {
-    "ganancia": -5.94,
-    "roi": -0.1916,
-    "cerradas": 31,
+    "ganancia": -3.43,
+    "roi": -0.0847,
+    "cerradas": 26,
     "ganadas": 10,
     "pendientes": 1
+   },
+   "error_precio": {
+    "ganancia": -4.14,
+    "roi": -0.1294,
+    "cerradas": 32,
+    "ganadas": 11,
+    "pendientes": 0
    }
-  },
-  "alerta_sin_liquidar": []
+  }
  },
  "actualizado": "2026-12-27T00:56-05:00"
 }
