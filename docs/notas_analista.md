@@ -419,3 +419,11 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Pendiente liquidar el 28-dic: lo anterior + sombra 27-dic (Hibs u1.5, Mechelen u3.5, Chelsea DNB, Mechelen X, Santa Clara DNB, gana Hearts) + libro del bot (Palace–Arsenal u2.5 @2.40).
 - espn_partidos.json venía del 22-dic (sin la jornada del 26): sumé a mano el log de resultados_hoy en el script de props.
 - Scripts (scratchpad): parse.py (log todo:@24 → ev.json con quitar_margen potencia), scan.py (Pinnacle directo vs BetPlay), pois.py (goles por equipo), props.py (ESPN casa/fuera + encoger_racha/prob_final), build.py.
+
+## 28-dic (corrida de la 1 a. m.)
+- Liquidado 27-dic: del día 1/2 (Genk–Lommel u4.5 ✅ 0-1, gana Arsenal ❌ 1-1). Escalón A ✅ (20 → 27.2 mil), B ❌ (sin reto en la base). Seguimiento 2/2 (Gent–Antwerp o7.5 a puerta ✅ 10, Palace–Arsenal u11.5 córners ✅ 10). Sombra 27-dic 5/6 (solo Mechelen X ❌). Libro del bot: Palace–Arsenal u2.5 @2.40 liquidada a mano ✅.
+- Lunes corto: 53 partidos en BetPlay, Pinnacle solo para 3 (Liga Portugal). Con ventaja: ninguno. Picks 28-dic: del día Porto–Nacional u4.5 @1.37 (69.8 %) = escalón A (reto nuevo 20 mil), sin B. Seguimiento: Marítimo–Braga u10.5 córners @1.33. Revisor bajó Arouca u1.5 propios de 73 a 71 % por el cara a cara (Gil Vicente 0 victorias en 19): fuera.
+- errores.json: Benfica–Sporting (29-dic) emparejado con "SL Benfica B - Sporting CP B" → +32 % falso. El filtro de filiales (EXCLUIR_KAMBI) no atrapa " B " al final del nombre. Pendiente arreglar en el código; mientras, ignorar errores con betplay_nombre que tenga " B ".
+- Pendiente liquidar el 29-dic: lo anterior + sombra 28-dic (Arouca u1.5 @1.30, Gil–Arouca u3.5 @1.24, Marítimo–Braga o1.5 @1.23 y u3.5 @1.30).
+- Mañana martes 29: sale la soñadora mar–jue (Benfica–Sporting, Premier, Championship, Liga 1/2).
+- Scripts (scratchpad): parse.py (log todo:@24 → ev.json), pois.py, eq.py (ESPN partido a partido, propio/rival), build.py + rep.py (liquida, partidos[], otros_partidos[] y reporte).
