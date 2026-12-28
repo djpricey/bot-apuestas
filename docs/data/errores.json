@@ -1,36 +1,201 @@
 {
- "actualizado": "2026-12-27T12:17-05:00",
+ "actualizado": "2026-12-28T00:56-05:00",
  "umbral": 0.02,
  "picks": [],
  "errores": [
   {
-   "inicio": "2026-12-28T13:00-05:00",
+   "inicio": "2026-12-29T15:45-05:00",
    "liga": "Portugal",
-   "partido": "Maritimo vs Sp Braga",
+   "partido": "SL Benfica vs Sporting CP",
    "mercado": "Resultado Final",
    "seleccion": "1",
-   "cuota_betplay": 5.4,
-   "prob_pinnacle": 0.189,
-   "cuota_justa": 5.29,
-   "ventaja": 0.021,
-   "kelly": 0.005,
+   "cuota_betplay": 2.28,
+   "prob_pinnacle": 0.578,
+   "cuota_justa": 1.73,
+   "ventaja": 0.318,
+   "kelly": 0.248,
    "idea": "local",
    "clave": [
     "1x2",
     "OT_ONE",
     null
    ],
-   "local": "Maritimo",
-   "visita": "Sp Braga",
-   "fecha": "2026-12-28",
-   "betplay_id": 1028239142,
-   "betplay_nombre": "Marítimo Funchal - S.C. Braga",
-   "senales": {
-    "modelo": 0.164,
-    "rachas": 0.2
-   },
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "senales": {},
    "veredicto": "sin datos suficientes",
    "en_contra": []
+  },
+  {
+   "inicio": "2026-12-29T15:45-05:00",
+   "liga": "Portugal",
+   "partido": "SL Benfica vs Sporting CP",
+   "mercado": "Apuesta sin empate",
+   "seleccion": "1",
+   "cuota_betplay": 1.68,
+   "prob_pinnacle": 0.738,
+   "cuota_justa": 1.35,
+   "ventaja": 0.24,
+   "kelly": 0.353,
+   "idea": "local",
+   "clave": [
+    "dnb",
+    "OT_ONE",
+    null
+   ],
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-29T15:45-05:00",
+   "liga": "Portugal",
+   "partido": "SL Benfica vs Sporting CP",
+   "mercado": "Total de goles de SL Benfica B",
+   "seleccion": "Más de 1.5",
+   "cuota_betplay": 1.93,
+   "prob_pinnacle": 0.614,
+   "cuota_justa": 1.63,
+   "ventaja": 0.185,
+   "kelly": 0.199,
+   "idea": "goles_l-OT_OVER",
+   "clave": [
+    "goles_l",
+    "OT_OVER",
+    1.5
+   ],
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-29T15:45-05:00",
+   "liga": "Portugal",
+   "partido": "SL Benfica vs Sporting CP",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "1X",
+   "cuota_betplay": 1.35,
+   "prob_pinnacle": 0.796,
+   "cuota_justa": 1.26,
+   "ventaja": 0.075,
+   "kelly": 0.213,
+   "idea": "local",
+   "clave": [
+    "dc",
+    "OT_ONE_OR_CROSS",
+    null
+   ],
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-29T15:45-05:00",
+   "liga": "Portugal",
+   "partido": "SL Benfica vs Sporting CP",
+   "mercado": "Total de goles de Sporting CP B",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 1.56,
+   "prob_pinnacle": 0.672,
+   "cuota_justa": 1.49,
+   "ventaja": 0.048,
+   "kelly": 0.085,
+   "idea": "goles_v-OT_UNDER",
+   "clave": [
+    "goles_v",
+    "OT_UNDER",
+    1.5
+   ],
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2026-12-29T14:45-05:00",
+   "liga": "Championship",
+   "partido": "Millwall vs Portsmouth",
+   "mercado": "Total de goles de Portsmouth",
+   "seleccion": "Menos de 0.5",
+   "cuota_betplay": 2.8,
+   "prob_pinnacle": 0.368,
+   "cuota_justa": 2.72,
+   "ventaja": 0.03,
+   "kelly": 0.017,
+   "idea": "goles_v-OT_UNDER",
+   "clave": [
+    "goles_v",
+    "OT_UNDER",
+    0.5
+   ],
+   "local": "Millwall",
+   "visita": "Portsmouth",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028142820,
+   "betplay_nombre": "Millwall - Portsmouth",
+   "senales": {
+    "modelo": 0.375,
+    "rachas": 0.3,
+    "cruces": 0.2
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
+   ]
+  },
+  {
+   "inicio": "2026-12-29T14:45-05:00",
+   "liga": "Championship",
+   "partido": "West Brom vs Preston",
+   "mercado": "Ambos Equipos Marcarán",
+   "seleccion": "No",
+   "cuota_betplay": 1.81,
+   "prob_pinnacle": 0.564,
+   "cuota_justa": 1.77,
+   "ventaja": 0.021,
+   "kelly": 0.026,
+   "idea": "btts-OT_NO",
+   "clave": [
+    "btts",
+    "OT_NO",
+    null
+   ],
+   "local": "West Brom",
+   "visita": "Preston",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028142858,
+   "betplay_nombre": "West Bromwich - Preston North End",
+   "senales": {
+    "modelo": 0.5549999999999999,
+    "rachas": 0.5,
+    "cruces": 0.25
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "cruces"
+   ]
   }
  ]
 }

@@ -1319,6 +1319,50 @@
    "resultado": "0-1",
    "ganancia": 1.8,
    "creada": "2026-12-26T03:22-05:00"
+  },
+  {
+   "id": "2026-12-29|Premier League|Tottenham|Brighton|Visita",
+   "fecha": "2026-12-29",
+   "inicio": "2026-12-29T14:30-05:00",
+   "liga": "Premier League",
+   "local": "Tottenham",
+   "visita": "Brighton",
+   "seleccion": "Visita",
+   "cuota": 2.54,
+   "prob": 0.421,
+   "ev": 0.07,
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-28T00:56-05:00"
+  },
+  {
+   "id": "2026-12-29|Portugal|SL Benfica|Sporting CP|ERR|1",
+   "origen": "error_precio",
+   "fecha": "2026-12-29",
+   "inicio": "2026-12-29T15:45-05:00",
+   "liga": "Portugal",
+   "local": "SL Benfica",
+   "visita": "Sporting CP",
+   "mercado": "Apuesta sin empate",
+   "seleccion": "1",
+   "clave": [
+    "dnb",
+    "OT_ONE",
+    null
+   ],
+   "cuota": 1.68,
+   "prob": 0.738,
+   "ev": 0.24,
+   "betplay_id": 1028239501,
+   "betplay_nombre": "SL Benfica B - Sporting CP B",
+   "veredicto_detector": "sin datos suficientes",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-28T00:56-05:00"
   }
  ],
  "resumen": {
@@ -1327,24 +1371,24 @@
   "roi": -0.1044,
   "cerradas": 58,
   "ganadas": 21,
-  "pendientes": 1,
+  "pendientes": 3,
   "por_origen": {
    "modelo": {
     "ganancia": -3.43,
     "roi": -0.0847,
     "cerradas": 26,
     "ganadas": 10,
-    "pendientes": 1
+    "pendientes": 2
    },
    "error_precio": {
     "ganancia": -4.14,
     "roi": -0.1294,
     "cerradas": 32,
     "ganadas": 11,
-    "pendientes": 0
+    "pendientes": 1
    }
   },
   "alerta_sin_liquidar": []
  },
- "actualizado": "2026-12-27T12:17-05:00"
+ "actualizado": "2026-12-28T00:56-05:00"
 }
