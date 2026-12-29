@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T00:56-05:00",
+ "actualizado": "2026-12-29T04:16-05:00",
  "revisados": 45,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
@@ -134,6 +134,33 @@
     "visita_fuera": {
      "tiros_puerta": 3.5,
      "tiros_puerta_contra": 4.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Número total de tiros por parte de Tottenham (Resuelta usando Opta Data)",
+   "seleccion": "Más de 12.5",
+   "cuota": 1.82,
+   "esperado": 15.26,
+   "prob": 0.68,
+   "cuota_minima": 1.53,
+   "ventaja": 0.238,
+   "kelly": 0.29,
+   "clave": "tiros",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.9,
+     "tiros_contra": 10.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 16.0,
+     "tiros_contra": 12.6,
      "n": 10
     }
    }
@@ -274,33 +301,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Brighton",
-   "mercado": "Número total de tiros por parte de Tottenham (Resuelta usando Opta Data)",
-   "seleccion": "Más de 12.5",
-   "cuota": 1.76,
-   "esperado": 15.26,
-   "prob": 0.68,
-   "cuota_minima": 1.53,
-   "ventaja": 0.197,
-   "kelly": 0.259,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 17.9,
-     "tiros_contra": 10.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 16.0,
-     "tiros_contra": 12.6,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-29 15:15",
    "liga": "Championship",
    "partido": "Southampton - West Ham",
@@ -323,33 +323,6 @@
     "visita_fuera": {
      "tarjetas": 2.4,
      "tarjetas_contra": 1.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Norwich City - Charlton Athletic",
-   "mercado": "Total de tarjetas - Norwich City",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.93,
-   "esperado": 2.06,
-   "prob": 0.61,
-   "cuota_minima": 1.7,
-   "ventaja": 0.178,
-   "kelly": 0.191,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.5,
-     "tarjetas_contra": 1.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.8,
-     "tarjetas_contra": 1.8,
      "n": 10
     }
    }
@@ -382,6 +355,33 @@
    }
   },
   {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Norwich City - Charlton Athletic",
+   "mercado": "Total de tarjetas - Norwich City",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.92,
+   "esperado": 2.06,
+   "prob": 0.61,
+   "cuota_minima": 1.7,
+   "ventaja": 0.172,
+   "kelly": 0.187,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.5,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 2.8,
+     "tarjetas_contra": 1.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-30 14:45",
    "liga": "Escocia",
    "partido": "Rangers FC - Dundee FC",
@@ -404,33 +404,6 @@
     "visita_fuera": {
      "tiros_puerta": 3.4,
      "tiros_puerta_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 15:15",
-   "liga": "Premier League",
-   "partido": "Everton - Manchester City",
-   "mercado": "Total de tiros a puerta por parte de Everton (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 2.1,
-   "esperado": 4.03,
-   "prob": 0.555,
-   "cuota_minima": 1.87,
-   "ventaja": 0.166,
-   "kelly": 0.151,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.7,
-     "tiros_puerta_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 3.9,
      "n": 10
     }
    }
@@ -517,33 +490,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Watford - Wolves",
-   "mercado": "Total de tiros a puerta por parte de Wolves (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.74,
-   "esperado": 4.67,
-   "prob": 0.667,
-   "cuota_minima": 1.56,
-   "ventaja": 0.16,
-   "kelly": 0.216,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 3.9,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-29 15:15",
    "liga": "Premier League",
    "partido": "Everton - Manchester City",
@@ -566,33 +512,6 @@
     "visita_fuera": {
      "corners": 5.9,
      "corners_contra": 5.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 15:00",
-   "liga": "Championship",
-   "partido": "Birmingham - Cardiff City",
-   "mercado": "Total de tarjetas - Cardiff City",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.55,
-   "esperado": 1.75,
-   "prob": 0.745,
-   "cuota_minima": 1.4,
-   "ventaja": 0.154,
-   "kelly": 0.28,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.6,
      "n": 10
     }
    }
@@ -787,6 +706,33 @@
    }
   },
   {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Total de tiros a puerta por parte de Brighton (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.41,
+   "esperado": 3.65,
+   "prob": 0.808,
+   "cuota_minima": 1.29,
+   "ventaja": 0.14,
+   "kelly": 0.341,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 2.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.9,
+     "tiros_puerta_contra": 4.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-29 14:45",
    "liga": "Championship",
    "partido": "Millwall - Portsmouth",
@@ -890,6 +836,33 @@
     "visita_fuera": {
      "tarjetas": 1.9,
      "tarjetas_contra": 2.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Norwich City - Charlton Athletic",
+   "mercado": "Total de tiros a puerta por parte de Charlton Athletic (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 2.5",
+   "cuota": 2.32,
+   "esperado": 2.87,
+   "prob": 0.488,
+   "cuota_minima": 2.13,
+   "ventaja": 0.132,
+   "kelly": 0.1,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 6.3,
      "n": 10
     }
    }
@@ -1111,6 +1084,87 @@
    }
   },
   {
+   "inicio": "2026-12-29 15:00",
+   "liga": "Championship",
+   "partido": "Birmingham - Cardiff City",
+   "mercado": "Total de tarjetas",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.6,
+   "esperado": 3.63,
+   "prob": 0.7,
+   "cuota_minima": 1.49,
+   "ventaja": 0.12,
+   "kelly": 0.2,
+   "clave": "tarjetas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 15:00",
+   "liga": "Championship",
+   "partido": "Birmingham - Cardiff City",
+   "mercado": "Total de tarjetas - Cardiff City",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.5,
+   "esperado": 1.75,
+   "prob": 0.745,
+   "cuota_minima": 1.4,
+   "ventaja": 0.117,
+   "kelly": 0.234,
+   "clave": "tarjetas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Paradas del Portero - Brighton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.7,
+   "esperado": 3.52,
+   "prob": 0.657,
+   "cuota_minima": 1.58,
+   "ventaja": 0.117,
+   "kelly": 0.167,
+   "clave": "atajadas",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "atajadas": 2.0,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.1,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-29 14:45",
    "liga": "Championship",
    "partido": "West Bromwich - Preston North End",
@@ -1133,33 +1187,6 @@
     "visita_fuera": {
      "tarjetas": 2.6,
      "tarjetas_contra": 1.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Brighton",
-   "mercado": "Total de tiros a puerta por parte de Brighton (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.38,
-   "esperado": 3.65,
-   "prob": 0.808,
-   "cuota_minima": 1.29,
-   "ventaja": 0.116,
-   "kelly": 0.304,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.3,
-     "tiros_puerta_contra": 2.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.9,
-     "tiros_puerta_contra": 4.0,
      "n": 10
     }
    }
@@ -1241,33 +1268,6 @@
     "visita_fuera": {
      "corners": 4.3,
      "corners_contra": 7.4,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Watford - Wolves",
-   "mercado": "Total de tarjetas - Wolves",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.5,
-   "esperado": 1.86,
-   "prob": 0.446,
-   "cuota_minima": 2.33,
-   "ventaja": 0.114,
-   "kelly": 0.076,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.4,
      "n": 10
     }
    }
@@ -1489,6 +1489,60 @@
    }
   },
   {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Total de Tiros de Esquina a favor de Tottenham",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.61,
+   "esperado": 6.3,
+   "prob": 0.687,
+   "cuota_minima": 1.51,
+   "ventaja": 0.107,
+   "kelly": 0.175,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.5,
+     "corners_contra": 3.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Watford - Wolves",
+   "mercado": "Total de tiros a puerta por parte de Wolves (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.66,
+   "esperado": 4.67,
+   "prob": 0.667,
+   "cuota_minima": 1.56,
+   "ventaja": 0.107,
+   "kelly": 0.162,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 4.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 3.9,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-30 14:30",
    "liga": "Premier League",
    "partido": "Crystal Palace - AFC Bournemouth",
@@ -1543,33 +1597,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Brighton",
-   "mercado": "Paradas del Portero - Brighton (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.68,
-   "esperado": 3.52,
-   "prob": 0.657,
-   "cuota_minima": 1.58,
-   "ventaja": 0.104,
-   "kelly": 0.153,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.0,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 3.1,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-30 15:15",
    "liga": "Premier League",
    "partido": "Aston Villa - Liverpool",
@@ -1619,33 +1646,6 @@
     "visita_fuera": {
      "tiros": 12.3,
      "tiros_contra": 12.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Norwich City - Charlton Athletic",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.67,
-   "esperado": 8.39,
-   "prob": 0.66,
-   "cuota_minima": 1.57,
-   "ventaja": 0.103,
-   "kelly": 0.153,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.5,
-     "tiros_puerta_contra": 6.3,
      "n": 10
     }
    }
@@ -1781,33 +1781,6 @@
     "visita_fuera": {
      "tiros_puerta": 1.9,
      "tiros_puerta_contra": 2.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Norwich City - Charlton Athletic",
-   "mercado": "Total de tiros a puerta por parte de Charlton Athletic (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 2.5",
-   "cuota": 2.25,
-   "esperado": 2.87,
-   "prob": 0.488,
-   "cuota_minima": 2.13,
-   "ventaja": 0.098,
-   "kelly": 0.078,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.5,
-     "tiros_puerta_contra": 6.3,
      "n": 10
     }
    }
@@ -1975,33 +1948,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Norwich City - Charlton Athletic",
-   "mercado": "Total de tiros a puerta por parte de Norwich City (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 2.1,
-   "esperado": 5.61,
-   "prob": 0.52,
-   "cuota_minima": 2.0,
-   "ventaja": 0.091,
-   "kelly": 0.083,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 3.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 2.5,
-     "tiros_puerta_contra": 6.3,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-30 14:45",
    "liga": "Escocia",
    "partido": "Dundee United - Celtic",
@@ -2051,6 +1997,60 @@
     "visita_fuera": {
      "tarjetas": 2.7,
      "tarjetas_contra": 2.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Norwich City - Charlton Athletic",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 9.5",
+   "cuota": 1.65,
+   "esperado": 8.39,
+   "prob": 0.66,
+   "cuota_minima": 1.57,
+   "ventaja": 0.09,
+   "kelly": 0.138,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 15:00",
+   "liga": "Championship",
+   "partido": "Birmingham - Cardiff City",
+   "mercado": "Total de tarjetas - Birmingham",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.47,
+   "esperado": 1.76,
+   "prob": 0.741,
+   "cuota_minima": 1.4,
+   "ventaja": 0.089,
+   "kelly": 0.19,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.8,
+     "tarjetas_contra": 1.6,
      "n": 10
     }
    }
@@ -2164,33 +2164,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Brighton",
-   "mercado": "Total de Tiros de Esquina a favor de Tottenham",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.58,
-   "esperado": 6.3,
-   "prob": 0.687,
-   "cuota_minima": 1.51,
-   "ventaja": 0.086,
-   "kelly": 0.148,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.5,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-29 15:15",
    "liga": "Premier League",
    "partido": "Everton - Manchester City",
@@ -2272,28 +2245,28 @@
    }
   },
   {
-   "inicio": "2026-12-29 15:00",
-   "liga": "Championship",
-   "partido": "Birmingham - Cardiff City",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.55,
-   "esperado": 3.63,
-   "prob": 0.7,
-   "cuota_minima": 1.49,
+   "inicio": "2026-12-29 15:15",
+   "liga": "Premier League",
+   "partido": "Everton - Manchester City",
+   "mercado": "Paradas del Portero - Manchester City (Resuelta usando Opta Data)",
+   "seleccion": "Más de 1.5",
+   "cuota": 1.43,
+   "esperado": 2.91,
+   "prob": 0.759,
+   "cuota_minima": 1.37,
    "ventaja": 0.085,
-   "kelly": 0.155,
-   "clave": "tarjetas",
-   "lado": "t",
+   "kelly": 0.199,
+   "clave": "atajadas",
+   "lado": "v",
    "datos": {
     "local_casa": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.6,
+     "atajadas": 2.7,
+     "atajadas_contra": null,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.8,
-     "tarjetas_contra": 1.6,
+     "atajadas": 2.5,
+     "atajadas_contra": null,
      "n": 10
     }
    }
@@ -2380,6 +2353,33 @@
    }
   },
   {
+   "inicio": "2026-12-29 15:15",
+   "liga": "Premier League",
+   "partido": "Everton - Manchester City",
+   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
+   "seleccion": "Más de 27.5",
+   "cuota": 1.9,
+   "esperado": 28.89,
+   "prob": 0.569,
+   "cuota_minima": 1.83,
+   "ventaja": 0.081,
+   "kelly": 0.09,
+   "clave": "tiros",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros": 15.2,
+     "tiros_contra": 14.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 14.5,
+     "tiros_contra": 12.0,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-29 14:45",
    "liga": "Championship",
    "partido": "West Bromwich - Preston North End",
@@ -2461,33 +2461,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 15:15",
-   "liga": "Premier League",
-   "partido": "Everton - Manchester City",
-   "mercado": "Paradas del Portero - Manchester City (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.42,
-   "esperado": 2.91,
-   "prob": 0.759,
-   "cuota_minima": 1.37,
-   "ventaja": 0.078,
-   "kelly": 0.185,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 2.7,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 2.5,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-30 14:30",
    "liga": "Premier League",
    "partido": "Newcastle United - Nottingham Forest",
@@ -2564,33 +2537,6 @@
     "visita_fuera": {
      "tarjetas": 2.0,
      "tarjetas_contra": 1.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 15:15",
-   "liga": "Premier League",
-   "partido": "Everton - Manchester City",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.73,
-   "esperado": 4.29,
-   "prob": 0.622,
-   "cuota_minima": 1.67,
-   "ventaja": 0.076,
-   "kelly": 0.104,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 2.4,
      "n": 10
     }
    }
@@ -2731,33 +2677,6 @@
    }
   },
   {
-   "inicio": "2026-12-29 15:15",
-   "liga": "Premier League",
-   "partido": "Everton - Manchester City",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 26.5",
-   "cuota": 1.7,
-   "esperado": 28.89,
-   "prob": 0.631,
-   "cuota_minima": 1.65,
-   "ventaja": 0.073,
-   "kelly": 0.105,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 15.2,
-     "tiros_contra": 14.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 14.5,
-     "tiros_contra": 12.0,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-29 14:45",
    "liga": "League One",
    "partido": "Plymouth Argyle - Milton Keynes Dons",
@@ -2814,26 +2733,26 @@
   {
    "inicio": "2026-12-29 14:45",
    "liga": "Championship",
-   "partido": "Watford - Wolves",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 7.5",
-   "cuota": 2.7,
-   "esperado": 8.55,
-   "prob": 0.397,
-   "cuota_minima": 2.62,
-   "ventaja": 0.071,
-   "kelly": 0.042,
+   "partido": "Norwich City - Charlton Athletic",
+   "mercado": "Total de tiros a puerta por parte de Norwich City (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 4.5",
+   "cuota": 2.95,
+   "esperado": 5.61,
+   "prob": 0.363,
+   "cuota_minima": 2.87,
+   "ventaja": 0.07,
+   "kelly": 0.036,
    "clave": "tiros_puerta",
-   "lado": "t",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.3,
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 3.6,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 3.9,
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 6.3,
      "n": 10
     }
    }
@@ -2861,6 +2780,33 @@
     "visita_fuera": {
      "corners": 4.4,
      "corners_contra": 4.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "League One",
+   "partido": "Stockport County - Huddersfield Town",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 8.5",
+   "cuota": 1.5,
+   "esperado": 10.65,
+   "prob": 0.712,
+   "cuota_minima": 1.46,
+   "ventaja": 0.069,
+   "kelly": 0.137,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 8.5,
+     "corners_contra": 3.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.2,
+     "corners_contra": 4.0,
      "n": 10
     }
    }
@@ -3028,28 +2974,28 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:45",
-   "liga": "Championship",
-   "partido": "Watford - Wolves",
-   "mercado": "Total de Tiros de Esquina a favor de Wolves",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.41,
-   "esperado": 6.96,
-   "prob": 0.755,
-   "cuota_minima": 1.38,
+   "inicio": "2026-12-29 15:15",
+   "liga": "Premier League",
+   "partido": "Everton - Manchester City",
+   "mercado": "Total de tiros a puerta por parte de Everton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.44,
+   "esperado": 4.03,
+   "prob": 0.74,
+   "cuota_minima": 1.41,
    "ventaja": 0.065,
-   "kelly": 0.159,
-   "clave": "corners",
-   "lado": "v",
+   "kelly": 0.148,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 4.8,
-     "corners_contra": 5.7,
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 4.3,
      "n": 10
     },
     "visita_fuera": {
-     "corners": 6.7,
-     "corners_contra": 3.8,
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 3.9,
      "n": 10
     }
    }
@@ -3131,33 +3077,6 @@
     "visita_fuera": {
      "tarjetas": 2.6,
      "tarjetas_contra": 3.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:30",
-   "liga": "Premier League",
-   "partido": "Tottenham - Brighton",
-   "mercado": "Total de Tiros de Esquina a favor de Brighton",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.78,
-   "esperado": 4.23,
-   "prob": 0.597,
-   "cuota_minima": 1.74,
-   "ventaja": 0.063,
-   "kelly": 0.081,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 7.5,
-     "corners_contra": 3.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.3,
-     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -3272,33 +3191,6 @@
   },
   {
    "inicio": "2026-12-29 14:45",
-   "liga": "League One",
-   "partido": "Stockport County - Huddersfield Town",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.76,
-   "esperado": 10.65,
-   "prob": 0.604,
-   "cuota_minima": 1.72,
-   "ventaja": 0.062,
-   "kelly": 0.082,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 8.5,
-     "corners_contra": 3.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.2,
-     "corners_contra": 4.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 14:45",
    "liga": "Championship",
    "partido": "Middlesbrough - Bolton",
    "mercado": "Total de Tiros de Esquina a favor de Middlesbrough",
@@ -3406,28 +3298,28 @@
    }
   },
   {
-   "inicio": "2026-12-29 14:45",
+   "inicio": "2026-12-29 15:00",
    "liga": "Championship",
-   "partido": "Watford - Wolves",
-   "mercado": "Total de tarjetas - Watford",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.74,
-   "esperado": 2.25,
-   "prob": 0.609,
-   "cuota_minima": 1.71,
+   "partido": "Birmingham - Cardiff City",
+   "mercado": "Total de tiros a puerta por parte de Birmingham (Resuelta usando Opta Data)",
+   "seleccion": "Más de 6.5",
+   "cuota": 2.2,
+   "esperado": 6.61,
+   "prob": 0.482,
+   "cuota_minima": 2.16,
    "ventaja": 0.06,
-   "kelly": 0.081,
-   "clave": "tarjetas",
+   "kelly": 0.05,
+   "clave": "tiros_puerta",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 2.1,
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.2,
      "n": 10
     },
     "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 2.4,
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 6.2,
      "n": 10
     }
    }
@@ -3455,6 +3347,33 @@
     "visita_fuera": {
      "corners": 4.5,
      "corners_contra": 5.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Total de Tiros de Esquina a favor de Brighton",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.46,
+   "esperado": 4.23,
+   "prob": 0.725,
+   "cuota_minima": 1.43,
+   "ventaja": 0.059,
+   "kelly": 0.128,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.5,
+     "corners_contra": 3.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.3,
+     "corners_contra": 4.8,
      "n": 10
     }
    }
@@ -3515,6 +3434,33 @@
   },
   {
    "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Watford - Wolves",
+   "mercado": "Total de Tiros de Esquina a favor de Wolves",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.4,
+   "esperado": 6.96,
+   "prob": 0.755,
+   "cuota_minima": 1.38,
+   "ventaja": 0.058,
+   "kelly": 0.144,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 4.8,
+     "corners_contra": 5.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.7,
+     "corners_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
    "liga": "League One",
    "partido": "AFC Wimbledon - Luton Town",
    "mercado": "Total de Tiros de Esquina a favor de AFC Wimbledon",
@@ -3563,6 +3509,33 @@
     "visita_fuera": {
      "corners": 3.9,
      "corners_contra": 4.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:30",
+   "liga": "Premier League",
+   "partido": "Tottenham - Brighton",
+   "mercado": "Número total de tiros por parte de Brighton (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 14.5",
+   "cuota": 1.73,
+   "esperado": 13.52,
+   "prob": 0.611,
+   "cuota_minima": 1.7,
+   "ventaja": 0.057,
+   "kelly": 0.077,
+   "clave": "tiros",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros": 17.9,
+     "tiros_contra": 10.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros": 16.0,
+     "tiros_contra": 12.6,
      "n": 10
     }
    }
@@ -3622,6 +3595,33 @@
    }
   },
   {
+   "inicio": "2026-12-29 14:45",
+   "liga": "League One",
+   "partido": "Barnsley - Burton Albion",
+   "mercado": "Total de Tiros de Esquina a favor de Burton Albion",
+   "seleccion": "Más de 5.5",
+   "cuota": 2.6,
+   "esperado": 5.18,
+   "prob": 0.406,
+   "cuota_minima": 2.56,
+   "ventaja": 0.056,
+   "kelly": 0.035,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.7,
+     "corners_contra": 6.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.2,
+     "corners_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-29 13:00",
    "liga": "Championship",
    "partido": "Wrexham - Blackburn Rovers",
@@ -3671,33 +3671,6 @@
     "visita_fuera": {
      "corners": 3.0,
      "corners_contra": 5.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-29 15:15",
-   "liga": "Premier League",
-   "partido": "Everton - Manchester City",
-   "mercado": "Total de tarjetas - Manchester City",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.8,
-   "esperado": 1.97,
-   "prob": 0.586,
-   "cuota_minima": 1.77,
-   "ventaja": 0.055,
-   "kelly": 0.069,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 1.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 2.4,
      "n": 10
     }
    }
@@ -3779,6 +3752,33 @@
     "visita_fuera": {
      "corners": 6.7,
      "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Watford - Wolves",
+   "mercado": "Total de tarjetas - Watford",
+   "seleccion": "Menos de 2.5",
+   "cuota": 1.73,
+   "esperado": 2.25,
+   "prob": 0.609,
+   "cuota_minima": 1.71,
+   "ventaja": 0.054,
+   "kelly": 0.074,
+   "clave": "tarjetas",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tarjetas": 2.3,
+     "tarjetas_contra": 2.1,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tarjetas": 1.6,
+     "tarjetas_contra": 2.4,
      "n": 10
     }
    }
@@ -3887,6 +3887,33 @@
     "visita_fuera": {
      "tiros_puerta": 2.7,
      "tiros_puerta_contra": 5.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 15:15",
+   "liga": "Premier League",
+   "partido": "Everton - Manchester City",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 9.5",
+   "cuota": 2.2,
+   "esperado": 9.92,
+   "prob": 0.479,
+   "cuota_minima": 2.17,
+   "ventaja": 0.053,
+   "kelly": 0.044,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.4,
+     "corners_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.9,
+     "corners_contra": 5.1,
      "n": 10
     }
    }
@@ -4004,13 +4031,13 @@
    "liga": "Championship",
    "partido": "Norwich City - Charlton Athletic",
    "mercado": "Total de Tiros de Esquina a favor de Norwich City",
-   "seleccion": "Menos de 8.5",
-   "cuota": 1.29,
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.44,
    "esperado": 5.89,
-   "prob": 0.814,
-   "cuota_minima": 1.28,
+   "prob": 0.73,
+   "cuota_minima": 1.42,
    "ventaja": 0.051,
-   "kelly": 0.174,
+   "kelly": 0.117,
    "clave": "corners",
    "lado": "l",
    "datos": {
@@ -4022,6 +4049,33 @@
     "visita_fuera": {
      "corners": 3.9,
      "corners_contra": 7.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2026-12-29 14:45",
+   "liga": "Championship",
+   "partido": "Watford - Wolves",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 7.5",
+   "cuota": 2.65,
+   "esperado": 8.55,
+   "prob": 0.397,
+   "cuota_minima": 2.62,
+   "ventaja": 0.051,
+   "kelly": 0.031,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.2,
+     "tiros_puerta_contra": 4.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 3.9,
      "n": 10
     }
    }

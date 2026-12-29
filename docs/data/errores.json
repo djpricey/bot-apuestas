@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T00:56-05:00",
+ "actualizado": "2026-12-29T04:16-05:00",
  "umbral": 0.02,
  "picks": [
   {
@@ -42,10 +42,10 @@
    "mercado": "Resultado Final",
    "seleccion": "1",
    "cuota_betplay": 2.28,
-   "prob_pinnacle": 0.607,
-   "cuota_justa": 1.65,
-   "ventaja": 0.384,
-   "kelly": 0.3,
+   "prob_pinnacle": 0.564,
+   "cuota_justa": 1.77,
+   "ventaja": 0.286,
+   "kelly": 0.223,
    "idea": "local",
    "clave": [
     "1x2",
@@ -68,10 +68,10 @@
    "mercado": "Apuesta sin empate",
    "seleccion": "1",
    "cuota_betplay": 1.68,
-   "prob_pinnacle": 0.778,
-   "cuota_justa": 1.29,
-   "ventaja": 0.307,
-   "kelly": 0.452,
+   "prob_pinnacle": 0.743,
+   "cuota_justa": 1.35,
+   "ventaja": 0.248,
+   "kelly": 0.365,
    "idea": "local",
    "clave": [
     "dnb",
@@ -94,10 +94,10 @@
    "mercado": "Total de goles de SL Benfica B",
    "seleccion": "Más de 1.5",
    "cuota_betplay": 1.93,
-   "prob_pinnacle": 0.645,
-   "cuota_justa": 1.55,
-   "ventaja": 0.246,
-   "kelly": 0.264,
+   "prob_pinnacle": 0.587,
+   "cuota_justa": 1.7,
+   "ventaja": 0.133,
+   "kelly": 0.143,
    "idea": "goles_l-OT_OVER",
    "clave": [
     "goles_l",
@@ -117,18 +117,18 @@
    "inicio": "2026-12-29T15:45-05:00",
    "liga": "Portugal",
    "partido": "SL Benfica vs Sporting CP",
-   "mercado": "Doble Oportunidad",
-   "seleccion": "1X",
-   "cuota_betplay": 1.35,
-   "prob_pinnacle": 0.826,
-   "cuota_justa": 1.21,
-   "ventaja": 0.115,
-   "kelly": 0.329,
-   "idea": "local",
+   "mercado": "Total de goles de Sporting CP B",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 1.56,
+   "prob_pinnacle": 0.699,
+   "cuota_justa": 1.43,
+   "ventaja": 0.09,
+   "kelly": 0.162,
+   "idea": "goles_v-OT_UNDER",
    "clave": [
-    "dc",
-    "OT_ONE_OR_CROSS",
-    null
+    "goles_v",
+    "OT_UNDER",
+    1.5
    ],
    "local": "SL Benfica",
    "visita": "Sporting CP",
@@ -143,18 +143,18 @@
    "inicio": "2026-12-29T15:45-05:00",
    "liga": "Portugal",
    "partido": "SL Benfica vs Sporting CP",
-   "mercado": "Total de goles de Sporting CP B",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 1.56,
-   "prob_pinnacle": 0.69,
-   "cuota_justa": 1.45,
-   "ventaja": 0.076,
-   "kelly": 0.136,
-   "idea": "goles_v-OT_UNDER",
+   "mercado": "Doble Oportunidad",
+   "seleccion": "1X",
+   "cuota_betplay": 1.35,
+   "prob_pinnacle": 0.805,
+   "cuota_justa": 1.24,
+   "ventaja": 0.087,
+   "kelly": 0.248,
+   "idea": "local",
    "clave": [
-    "goles_v",
-    "OT_UNDER",
-    1.5
+    "dc",
+    "OT_ONE_OR_CROSS",
+    null
    ],
    "local": "SL Benfica",
    "visita": "Sporting CP",
@@ -197,32 +197,6 @@
    "misma_idea": []
   },
   {
-   "inicio": "2026-12-29T15:45-05:00",
-   "liga": "Portugal",
-   "partido": "SL Benfica vs Sporting CP",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 3.5",
-   "cuota_betplay": 2.5,
-   "prob_pinnacle": 0.419,
-   "cuota_justa": 2.39,
-   "ventaja": 0.047,
-   "kelly": 0.032,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    3.5
-   ],
-   "local": "SL Benfica",
-   "visita": "Sporting CP",
-   "fecha": "2026-12-29",
-   "betplay_id": 1028239501,
-   "betplay_nombre": "SL Benfica B - Sporting CP B",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
-  },
-  {
    "inicio": "2026-12-30T14:45-05:00",
    "liga": "Escocia",
    "partido": "Hibernian vs St Mirren",
@@ -253,32 +227,6 @@
    "en_contra": [
     "cruces"
    ]
-  },
-  {
-   "inicio": "2026-12-29T15:45-05:00",
-   "liga": "Portugal",
-   "partido": "SL Benfica vs Sporting CP",
-   "mercado": "Total de goles",
-   "seleccion": "Más de 2.5",
-   "cuota_betplay": 1.61,
-   "prob_pinnacle": 0.647,
-   "cuota_justa": 1.55,
-   "ventaja": 0.042,
-   "kelly": 0.068,
-   "idea": "goles-OT_OVER",
-   "clave": [
-    "goles",
-    "OT_OVER",
-    2.5
-   ],
-   "local": "SL Benfica",
-   "visita": "Sporting CP",
-   "fecha": "2026-12-29",
-   "betplay_id": 1028239501,
-   "betplay_nombre": "SL Benfica B - Sporting CP B",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
   },
   {
    "inicio": "2026-12-29T14:45-05:00",
@@ -312,6 +260,32 @@
     "rachas",
     "cruces"
    ]
+  },
+  {
+   "inicio": "2026-12-29T14:45-05:00",
+   "liga": "Championship",
+   "partido": "Swansea City vs Queens Park Rangers",
+   "mercado": "Total de goles",
+   "seleccion": "Más de 3.5",
+   "cuota_betplay": 2.85,
+   "prob_pinnacle": 0.359,
+   "cuota_justa": 2.79,
+   "ventaja": 0.023,
+   "kelly": 0.013,
+   "idea": "goles-OT_OVER",
+   "clave": [
+    "goles",
+    "OT_OVER",
+    3.5
+   ],
+   "local": "Swansea City",
+   "visita": "Queens Park Rangers",
+   "fecha": "2026-12-29",
+   "betplay_id": 1028142854,
+   "betplay_nombre": "Swansea City - Queens Park Rangers",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
   }
  ]
 }
