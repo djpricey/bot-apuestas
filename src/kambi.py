@@ -2,6 +2,7 @@
 
 Sin claves ni sesión. Guarda una muestra en docs/data/kambi_probe.json para revisar qué mercados trae.
 """
+import re
 import os
 import json
 import time
@@ -30,10 +31,21 @@ def _evento(e):
             "inicio": e.get("start"), "grupo": e.get("group"), "ruta": [p.get("name") for p in e.get("path", [])]}
 
 
+_FILIAL = re.compile(r"(\s(b|ii|2|castilla)$)|(^jong\s)", re.IGNORECASE)
+
+
+def _filial(nombre):
+    """Equipos filiales: "SL Benfica B", "Borussia Dortmund II", "Jong Ajax". (29-dic: "Benfica B - Sporting B"
+    se emparejó con Benfica–Sporting y salió un error de cuota falso de +24–38 %.)"""
+    return bool(_FILIAL.search((nombre or "").strip()))
+
+
 def _excluido(e):
     # cada pieza por separado: unidas con espacio, "LaLiga" + "Fútbol" formaban "liga f" y se borraba LaLiga y la Bundesliga
     piezas = [(x or "").lower() for x in [e.get("name"), e.get("group")] + [p.get("name") for p in e.get("path", [])]]
-    return any(x in pz for pz in piezas for x in EXCLUIR_KAMBI)  # juveniles, femenino, reservas y e-sports: no son el partido de Pinnacle
+    if any(x in pz for pz in piezas for x in EXCLUIR_KAMBI):  # juveniles, femenino, reservas y e-sports
+        return True
+    return _filial(e.get("homeName")) or _filial(e.get("awayName"))
 
 
 def partidos_futbol():
