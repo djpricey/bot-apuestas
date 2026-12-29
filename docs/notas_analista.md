@@ -427,3 +427,11 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Pendiente liquidar el 29-dic: lo anterior + sombra 28-dic (Arouca u1.5 @1.30, Gil–Arouca u3.5 @1.24, Marítimo–Braga o1.5 @1.23 y u3.5 @1.30).
 - Mañana martes 29: sale la soñadora mar–jue (Benfica–Sporting, Premier, Championship, Liga 1/2).
 - Scripts (scratchpad): parse.py (log todo:@24 → ev.json), pois.py, eq.py (ESPN partido a partido, propio/rival), build.py + rep.py (liquida, partidos[], otros_partidos[] y reporte).
+
+## 29-dic (corrida de la 1 a. m.)
+- Liquidado 28-dic: del día 1/1 (Porto–Nacional u4.5 ✅ 3-1), escalón ✅ (20 → 27.4 mil, sin reto en la base), seguimiento 1/1 (Marítimo–Braga u10.5 córners ✅ 7). Sombra 28-dic 4/4.
+- 77 partidos en BetPlay, 20 con Pinnacle. Con ventaja: ninguno (máx. Millwall DNB +0.2 %). Picks 29-dic (del día): WBA–Preston u3.5 @1.40 (69.8 %) = escalón (27.4 mil), Millwall 1X @1.28 (76 % tras revisor), Birmingham–Cardiff ambos marcan @1.40 (70.4 %). Seguimiento: Spurs–Brighton o24.5 remates @1.36 (66 %), Millwall–Portsmouth u9.5 a puerta @1.29. Soñadora mar–jue 8 patas @14.55 (~6 %); el revisor tumbó la novena (Falkirk X2). Liquidarla el jueves 31.
+- Pendiente liquidar el 30-dic: lo anterior + patas del martes de la soñadora + sombra 29-dic (Leeds DNB, Boro u4.5, Benfica–Sporting o5.5 tarjetas, Millwall DNB, Wrexham DNB, Derby u3.5).
+- P9 aplicado: Tottenham–Brighton con dos Pinnacle (3.32 y 2.82); el mercado inglés pone a Brighton favorito. errores.json vuelve a emparejar Benfica–Sporting con los equipos B (el libro del bot apostó Benfica DNB @1.68 en el partido B): sigue pendiente arreglar EXCLUIR_KAMBI para " B" al final.
+- espn_partidos.json sigue en el 22-dic: sumé en props.py los logs de resultados_hoy del 26, 27 y 28-dic (archivos res_AAAAMMDD.txt).
+- Scripts (scratchpad): parse.py (log todo:@24 → ev.json), scan.py (Pinnacle directo vs log BetPlay), scanp.py (Pinnacle vs mercados de hoy.json, día dado), props.py (ESPN + logs de resultados, encoger_racha/prob_final), build.py (liquida, reporte, partidos[], otros_partidos[]).
