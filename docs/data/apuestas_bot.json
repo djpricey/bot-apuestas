@@ -1468,6 +1468,60 @@
    "resultado": "2-2",
    "ganancia": -1.0,
    "creada": "2026-12-29T13:33-05:00"
+  },
+  {
+   "id": "2027-01-01|Championship|Southampton|Cardiff|ERR|1",
+   "origen": "error_precio",
+   "fecha": "2027-01-01",
+   "inicio": "2027-01-01T10:00-05:00",
+   "liga": "Championship",
+   "local": "Southampton",
+   "visita": "Cardiff",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "cuota": 2.12,
+   "prob": 0.496,
+   "ev": 0.052,
+   "betplay_id": 1028142784,
+   "betplay_nombre": "Southampton - Cardiff City",
+   "veredicto_detector": "respaldado",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-30T16:40-05:00"
+  },
+  {
+   "id": "2027-01-01|Championship|Millwall|Wolves|ERR|1",
+   "origen": "error_precio",
+   "fecha": "2027-01-01",
+   "inicio": "2027-01-01T07:30-05:00",
+   "liga": "Championship",
+   "local": "Millwall",
+   "visita": "Wolves",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "cuota": 3.75,
+   "prob": 0.28,
+   "ev": 0.05,
+   "betplay_id": 1028142806,
+   "betplay_nombre": "Millwall - Wolves",
+   "veredicto_detector": "en contra",
+   "stake": 1.0,
+   "estado": "pendiente",
+   "resultado": "",
+   "ganancia": 0.0,
+   "creada": "2026-12-30T16:40-05:00"
   }
  ],
  "resumen": {
@@ -1476,7 +1530,7 @@
   "roi": -0.1116,
   "cerradas": 63,
   "ganadas": 23,
-  "pendientes": 2,
+  "pendientes": 4,
   "por_origen": {
    "modelo": {
     "ganancia": -3.62,
@@ -1490,10 +1544,10 @@
     "roi": -0.1558,
     "cerradas": 33,
     "ganadas": 11,
-    "pendientes": 1
+    "pendientes": 3
    }
   },
   "alerta_sin_liquidar": []
  },
- "actualizado": "2026-12-30T04:06-05:00"
+ "actualizado": "2026-12-30T16:40-05:00"
 }

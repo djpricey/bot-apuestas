@@ -1,101 +1,20 @@
 {
- "actualizado": "2026-12-30T04:06-05:00",
- "revisados": 16,
+ "actualizado": "2026-12-30T16:40-05:00",
+ "revisados": 6,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Número total de tiros por parte de Nottingham Forest (Resuelta usando Opta Data)",
-   "seleccion": "Más de 11.5",
-   "cuota": 1.5,
-   "esperado": 20.36,
-   "prob": 0.933,
-   "cuota_minima": 1.11,
-   "ventaja": 0.399,
-   "kelly": 0.799,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.7,
-     "tiros_contra": 15.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.7,
-     "tiros_contra": 14.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Número total de tiros por parte de Manchester United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 17.5",
-   "cuota": 1.55,
-   "esperado": 25.41,
-   "prob": 0.886,
-   "cuota_minima": 1.17,
-   "ventaja": 0.373,
-   "kelly": 0.679,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 21.7,
-     "tiros_contra": 10.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 10.2,
-     "tiros_contra": 17.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de tiros a puerta por parte de Rangers FC (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.45,
-   "esperado": 6.04,
-   "prob": 0.894,
-   "cuota_minima": 1.16,
-   "ventaja": 0.297,
-   "kelly": 0.659,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.7,
-     "tiros_puerta_contra": 3.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
   {
    "inicio": "2026-12-31 03:00",
    "liga": "A-League",
    "partido": "Central Coast Mariners - Melbourne City FC",
    "mercado": "Total de tiros a puerta por parte de Melbourne City FC (Resuelta usando Opta Data)",
    "seleccion": "Menos de 6.5",
-   "cuota": 1.37,
+   "cuota": 1.36,
    "esperado": 3.51,
    "prob": 0.902,
    "cuota_minima": 1.15,
-   "ventaja": 0.236,
-   "kelly": 0.637,
+   "ventaja": 0.226,
+   "kelly": 0.629,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
@@ -112,380 +31,56 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee United - Celtic",
-   "mercado": "Total de tarjetas - Celtic",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.97,
-   "esperado": 2.05,
-   "prob": 0.608,
-   "cuota_minima": 1.71,
-   "ventaja": 0.198,
-   "kelly": 0.204,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 1.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de Tiros de Esquina a favor de Rangers FC",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.37,
-   "esperado": 6.77,
-   "prob": 0.869,
-   "cuota_minima": 1.2,
-   "ventaja": 0.191,
-   "kelly": 0.516,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 7.8,
-     "corners_contra": 2.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.5,
-     "corners_contra": 5.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - AFC Bournemouth",
-   "mercado": "Número total de tiros por parte de Crystal Palace (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.61,
-   "esperado": 10.07,
-   "prob": 0.739,
-   "cuota_minima": 1.41,
-   "ventaja": 0.19,
-   "kelly": 0.311,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 12.2,
-     "tiros_contra": 15.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 12.3,
-     "tiros_contra": 12.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Hibernian - St Mirren",
-   "mercado": "Total de tiros a puerta por parte de Hibernian (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.3,
-   "esperado": 3.54,
-   "prob": 0.914,
-   "cuota_minima": 1.14,
-   "ventaja": 0.188,
-   "kelly": 0.627,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.9,
-     "tiros_puerta_contra": 4.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.5,
-     "tiros_puerta_contra": 4.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
-   "seleccion": "Más de 6.5",
-   "cuota": 2.06,
-   "esperado": 7.25,
-   "prob": 0.571,
-   "cuota_minima": 1.82,
-   "ventaja": 0.177,
-   "kelly": 0.167,
-   "clave": "atajadas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.4,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 4.5,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de tarjetas - Rangers FC",
-   "seleccion": "Más de 1.5",
-   "cuota": 2.28,
-   "esperado": 1.73,
-   "prob": 0.516,
-   "cuota_minima": 2.02,
-   "ventaja": 0.175,
-   "kelly": 0.137,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.3,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Total de Tiros de Esquina a favor de Fulham",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.73,
-   "esperado": 5.01,
-   "prob": 0.67,
-   "cuota_minima": 1.55,
-   "ventaja": 0.159,
-   "kelly": 0.218,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.1,
-     "corners_contra": 4.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.4,
-     "corners_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - AFC Bournemouth",
-   "mercado": "Total de Faltas Cometidas por AFC Bournemouth (Resuelta usando Opta Data)",
-   "seleccion": "Más de 13.5",
-   "cuota": 1.77,
-   "esperado": 15.37,
-   "prob": 0.652,
-   "cuota_minima": 1.59,
-   "ventaja": 0.154,
-   "kelly": 0.2,
-   "clave": "faltas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "faltas": 9.4,
-     "faltas_contra": 12.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "faltas": 14.5,
-     "faltas_contra": 11.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de tiros a puerta por parte de Dundee FC (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
-   "cuota": 2.1,
-   "esperado": 3.05,
-   "prob": 0.549,
-   "cuota_minima": 1.89,
-   "ventaja": 0.153,
-   "kelly": 0.139,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.7,
-     "tiros_puerta_contra": 3.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de tarjetas - Aberdeen",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.47,
-   "esperado": 1.6,
-   "prob": 0.783,
-   "cuota_minima": 1.33,
-   "ventaja": 0.151,
-   "kelly": 0.322,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 1.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Número total de tiros por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 16.5",
-   "cuota": 1.45,
-   "esperado": 12.69,
-   "prob": 0.789,
-   "cuota_minima": 1.32,
-   "ventaja": 0.145,
-   "kelly": 0.322,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 14.9,
-     "tiros_contra": 13.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.4,
-     "tiros_contra": 11.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de tarjetas",
+   "inicio": "2027-01-01 07:50",
+   "liga": "Arabia Saudita",
+   "partido": "Abha - Al Fateh",
+   "mercado": "Total de tiros a puerta por parte de Al Fateh (Resuelta usando Opta Data)",
    "seleccion": "Menos de 4.5",
-   "cuota": 1.61,
-   "esperado": 3.58,
-   "prob": 0.711,
-   "cuota_minima": 1.46,
-   "ventaja": 0.145,
-   "kelly": 0.237,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 1.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Kilmarnock - Falkirk",
-   "mercado": "Total de tiros a puerta por parte de Falkirk (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.28,
-   "esperado": 4.82,
-   "prob": 0.502,
-   "cuota_minima": 2.07,
-   "ventaja": 0.144,
-   "kelly": 0.113,
+   "cuota": 1.47,
+   "esperado": 3.04,
+   "prob": 0.786,
+   "cuota_minima": 1.32,
+   "ventaja": 0.155,
+   "kelly": 0.329,
    "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 4.6,
-     "tiros_puerta_contra": 6.1,
-     "n": 10
+     "tiros_puerta": 3.25,
+     "tiros_puerta_contra": 2.38,
+     "n": 8
     },
     "visita_fuera": {
-     "tiros_puerta": 3.7,
-     "tiros_puerta_contra": 5.8,
-     "n": 10
+     "tiros_puerta": 4.25,
+     "tiros_puerta_contra": 5.75,
+     "n": 8
     }
    }
   },
   {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Número total de tiros por parte de Liverpool (Resuelta usando Opta Data)",
-   "seleccion": "Más de 14.5",
-   "cuota": 1.7,
-   "esperado": 17.49,
-   "prob": 0.671,
-   "cuota_minima": 1.55,
-   "ventaja": 0.141,
-   "kelly": 0.202,
-   "clave": "tiros",
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de tiros a puerta por parte de Adelaide United (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.3,
+   "esperado": 2.98,
+   "prob": 0.886,
+   "cuota_minima": 1.17,
+   "ventaja": 0.152,
+   "kelly": 0.505,
+   "clave": "tiros_puerta",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros": 14.6,
-     "tiros_contra": 12.3,
-     "n": 10
+     "tiros_puerta": 3.5,
+     "tiros_puerta_contra": 3.0,
+     "n": 4
     },
     "visita_fuera": {
-     "tiros": 17.0,
-     "tiros_contra": 14.5,
-     "n": 10
+     "tiros_puerta": 3.25,
+     "tiros_puerta_contra": 8.5,
+     "n": 4
     }
    }
   },
@@ -517,190 +112,28 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 24.5",
-   "cuota": 1.34,
-   "esperado": 31.09,
-   "prob": 0.842,
-   "cuota_minima": 1.24,
-   "ventaja": 0.128,
-   "kelly": 0.376,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.7,
-     "tiros_contra": 15.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.7,
-     "tiros_contra": 14.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Total de tiros a puerta por parte de Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.65,
-   "esperado": 4.58,
-   "prob": 0.68,
-   "cuota_minima": 1.53,
-   "ventaja": 0.121,
-   "kelly": 0.187,
-   "clave": "tiros_puerta",
+   "inicio": "2027-01-01 07:30",
+   "liga": "Championship",
+   "partido": "Millwall - Wolves",
+   "mercado": "Total de Tiros de Esquina a favor de Wolves",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.47,
+   "esperado": 7.05,
+   "prob": 0.764,
+   "cuota_minima": 1.36,
+   "ventaja": 0.123,
+   "kelly": 0.262,
+   "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 4.7,
+     "corners": 6.8,
+     "corners_contra": 5.8,
      "n": 10
     },
     "visita_fuera": {
-     "tiros_puerta": 4.1,
-     "tiros_puerta_contra": 2.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 12.5",
-   "cuota": 1.32,
-   "esperado": 9.12,
-   "prob": 0.847,
-   "cuota_minima": 1.23,
-   "ventaja": 0.118,
-   "kelly": 0.37,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 6.7,
-     "tiros_puerta_contra": 3.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 3.4,
-     "tiros_puerta_contra": 4.6,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de tarjetas - Aston Villa",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.56,
-   "esperado": 2.52,
-   "prob": 0.716,
-   "cuota_minima": 1.45,
-   "ventaja": 0.117,
-   "kelly": 0.209,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.33,
-   "esperado": 4.62,
-   "prob": 0.839,
-   "cuota_minima": 1.24,
-   "ventaja": 0.116,
-   "kelly": 0.351,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - AFC Bournemouth",
-   "mercado": "Total de tarjetas - AFC Bournemouth",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.54,
-   "esperado": 2.56,
-   "prob": 0.724,
-   "cuota_minima": 1.44,
-   "ventaja": 0.115,
-   "kelly": 0.214,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.5,
-     "tarjetas_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 1.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee United - Celtic",
-   "mercado": "Total de tarjetas - Dundee United",
-   "seleccion": "Menos de 1.5",
-   "cuota": 2.25,
-   "esperado": 1.7,
-   "prob": 0.493,
-   "cuota_minima": 2.11,
-   "ventaja": 0.109,
-   "kelly": 0.087,
-   "clave": "tarjetas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.7,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 1.6,
+     "corners": 6.7,
+     "corners_contra": 3.8,
      "n": 10
     }
    }
@@ -711,12 +144,12 @@
    "partido": "Central Coast Mariners - Melbourne City FC",
    "mercado": "Total de tarjetas - Melbourne City FC",
    "seleccion": "Más de 1.5",
-   "cuota": 1.68,
+   "cuota": 1.7,
    "esperado": 2.25,
    "prob": 0.658,
    "cuota_minima": 1.58,
-   "ventaja": 0.105,
-   "kelly": 0.154,
+   "ventaja": 0.118,
+   "kelly": 0.169,
    "clave": "tarjetas",
    "lado": "v",
    "datos": {
@@ -733,137 +166,56 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Total de tarjetas - Arsenal",
-   "seleccion": "Más de 0.5",
-   "cuota": 1.24,
-   "esperado": 2.19,
-   "prob": 0.888,
-   "cuota_minima": 1.17,
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de Tiros de Esquina a favor de Adelaide United",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.23,
+   "esperado": 3.45,
+   "prob": 0.895,
+   "cuota_minima": 1.16,
    "ventaja": 0.101,
-   "kelly": 0.419,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 2.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee United - Celtic",
-   "mercado": "Total de Tiros de Esquina a favor de Celtic",
-   "seleccion": "Más de 5.5",
-   "cuota": 1.37,
-   "esperado": 8.67,
-   "prob": 0.798,
-   "cuota_minima": 1.3,
-   "ventaja": 0.093,
-   "kelly": 0.252,
+   "kelly": 0.437,
    "clave": "corners",
    "lado": "v",
    "datos": {
     "local_casa": {
-     "corners": 8.4,
-     "corners_contra": 6.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 8.2,
+     "corners": 5.25,
      "corners_contra": 3.0,
-     "n": 10
+     "n": 4
+    },
+    "visita_fuera": {
+     "corners": 4.25,
+     "corners_contra": 4.75,
+     "n": 4
     }
    }
   },
   {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee United - Celtic",
-   "mercado": "Total de tiros a puerta por parte de Dundee United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 2.5",
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 11.5",
    "cuota": 1.35,
-   "esperado": 4.57,
-   "prob": 0.807,
+   "esperado": 8.74,
+   "prob": 0.809,
    "cuota_minima": 1.29,
-   "ventaja": 0.09,
-   "kelly": 0.257,
+   "ventaja": 0.092,
+   "kelly": 0.264,
    "clave": "tiros_puerta",
-   "lado": "l",
+   "lado": "t",
    "datos": {
     "local_casa": {
-     "tiros_puerta": 5.9,
-     "tiros_puerta_contra": 5.0,
-     "n": 10
+     "tiros_puerta": 3.5,
+     "tiros_puerta_contra": 3.0,
+     "n": 4
     },
     "visita_fuera": {
-     "tiros_puerta": 8.1,
-     "tiros_puerta_contra": 3.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de tiros a puerta por parte de Newcastle United (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 5.5",
-   "cuota": 1.4,
-   "esperado": 3.96,
-   "prob": 0.778,
-   "cuota_minima": 1.34,
-   "ventaja": 0.09,
-   "kelly": 0.225,
-   "clave": "tiros_puerta",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.8,
-     "tiros_puerta_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de Tiros de Esquina a favor de Nottingham Forest",
-   "seleccion": "Menos de 3.5",
-   "cuota": 2.05,
-   "esperado": 3.69,
-   "prob": 0.531,
-   "cuota_minima": 1.96,
-   "ventaja": 0.089,
-   "kelly": 0.084,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 3.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 4.8,
-     "n": 10
+     "tiros_puerta": 3.25,
+     "tiros_puerta_contra": 8.5,
+     "n": 4
     }
    }
   },
@@ -895,191 +247,56 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Número total de tiros por parte de Sunderland (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 1.9,
-   "esperado": 9.22,
-   "prob": 0.572,
-   "cuota_minima": 1.82,
-   "ventaja": 0.088,
-   "kelly": 0.097,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 21.7,
-     "tiros_contra": 10.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 10.2,
-     "tiros_contra": 17.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Total de Tiros de Esquina a favor de Arsenal",
-   "seleccion": "Menos de 7.5",
-   "cuota": 1.26,
-   "esperado": 4.56,
-   "prob": 0.862,
-   "cuota_minima": 1.21,
-   "ventaja": 0.087,
-   "kelly": 0.333,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 6.1,
-     "corners_contra": 4.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.4,
-     "corners_contra": 4.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de tarjetas - Liverpool",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.37,
-   "esperado": 2.94,
-   "prob": 0.792,
-   "cuota_minima": 1.31,
-   "ventaja": 0.086,
-   "kelly": 0.231,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Dundee United - Celtic",
-   "mercado": "Total de Tiros de Esquina a favor de Dundee United",
+   "inicio": "2027-01-01 07:50",
+   "liga": "Arabia Saudita",
+   "partido": "Abha - Al Fateh",
+   "mercado": "Total de Tiros de Esquina a favor de Abha",
    "seleccion": "Más de 3.5",
-   "cuota": 1.68,
-   "esperado": 4.84,
-   "prob": 0.647,
-   "cuota_minima": 1.61,
-   "ventaja": 0.086,
-   "kelly": 0.127,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 8.4,
-     "corners_contra": 6.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 8.2,
-     "corners_contra": 3.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Total de Tiros (Resuelta usando Opta Data)",
-   "seleccion": "Más de 26.5",
-   "cuota": 1.38,
-   "esperado": 31.86,
-   "prob": 0.785,
-   "cuota_minima": 1.33,
+   "cuota": 1.32,
+   "esperado": 6.45,
+   "prob": 0.82,
+   "cuota_minima": 1.27,
    "ventaja": 0.083,
-   "kelly": 0.218,
-   "clave": "tiros",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros": 21.7,
-     "tiros_contra": 10.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 10.2,
-     "tiros_contra": 17.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de Tiros de Esquina a favor de Aston Villa",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.36,
-   "esperado": 4.5,
-   "prob": 0.793,
-   "cuota_minima": 1.31,
-   "ventaja": 0.078,
-   "kelly": 0.218,
+   "kelly": 0.26,
    "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 4.3,
-     "n": 10
+     "corners": 5.38,
+     "corners_contra": 5.12,
+     "n": 8
     },
     "visita_fuera": {
-     "corners": 5.9,
-     "corners_contra": 3.7,
-     "n": 10
+     "corners": 4.25,
+     "corners_contra": 7.0,
+     "n": 8
     }
    }
   },
   {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de Tiros de Esquina a favor de Dundee FC",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.38,
-   "esperado": 3.39,
-   "prob": 0.781,
-   "cuota_minima": 1.33,
-   "ventaja": 0.078,
-   "kelly": 0.205,
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de Tiros de Esquina a favor de Auckland FC",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.68,
+   "esperado": 4.82,
+   "prob": 0.644,
+   "cuota_minima": 1.61,
+   "ventaja": 0.082,
+   "kelly": 0.121,
    "clave": "corners",
-   "lado": "v",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 7.8,
-     "corners_contra": 2.8,
-     "n": 10
+     "corners": 5.25,
+     "corners_contra": 3.0,
+     "n": 4
     },
     "visita_fuera": {
-     "corners": 4.5,
-     "corners_contra": 5.5,
-     "n": 10
+     "corners": 4.25,
+     "corners_contra": 4.75,
+     "n": 4
     }
    }
   },
@@ -1111,168 +328,6 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 10.5",
-   "cuota": 1.65,
-   "esperado": 9.39,
-   "prob": 0.653,
-   "cuota_minima": 1.59,
-   "ventaja": 0.078,
-   "kelly": 0.12,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 3.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Total de tarjetas - Sunderland",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.14,
-   "esperado": 2.03,
-   "prob": 0.945,
-   "cuota_minima": 1.1,
-   "ventaja": 0.077,
-   "kelly": 0.552,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.2,
-   "esperado": 5.28,
-   "prob": 0.897,
-   "cuota_minima": 1.16,
-   "ventaja": 0.077,
-   "kelly": 0.384,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.4,
-     "tarjetas_contra": 3.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.6,
-     "tarjetas_contra": 2.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Número total de tiros por parte de Fulham (Resuelta usando Opta Data)",
-   "seleccion": "Más de 9.5",
-   "cuota": 1.58,
-   "esperado": 12.0,
-   "prob": 0.681,
-   "cuota_minima": 1.53,
-   "ventaja": 0.077,
-   "kelly": 0.132,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 14.9,
-     "tiros_contra": 13.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 11.4,
-     "tiros_contra": 11.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "St Johnstone - Hearts",
-   "mercado": "Total de tarjetas - Hearts",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.89,
-   "esperado": 1.91,
-   "prob": 0.569,
-   "cuota_minima": 1.83,
-   "ventaja": 0.076,
-   "kelly": 0.085,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.89,
-     "tarjetas_contra": 1.56,
-     "n": 9
-    },
-    "visita_fuera": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 3.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - AFC Bournemouth",
-   "mercado": "Total de tiros a puerta por parte de AFC Bournemouth (Resuelta usando Opta Data)",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.12,
-   "esperado": 5.85,
-   "prob": 0.507,
-   "cuota_minima": 2.05,
-   "ventaja": 0.075,
-   "kelly": 0.067,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.3,
-     "tiros_puerta_contra": 6.4,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.2,
-     "tiros_puerta_contra": 4.3,
-     "n": 10
-    }
-   }
-  },
-  {
    "inicio": "2026-12-31 10:10",
    "liga": "Arabia Saudita",
    "partido": "Al-Kholood - Al Hazem",
@@ -1300,515 +355,83 @@
    }
   },
   {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de Tiros de Esquina a favor de Motherwell",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.3,
-   "esperado": 6.52,
-   "prob": 0.826,
-   "cuota_minima": 1.26,
-   "ventaja": 0.074,
-   "kelly": 0.247,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 6.3,
-     "corners_contra": 6.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.0,
-     "corners_contra": 6.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.23,
-   "esperado": 4.17,
-   "prob": 0.871,
-   "cuota_minima": 1.19,
-   "ventaja": 0.071,
-   "kelly": 0.308,
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de tarjetas - Auckland FC",
+   "seleccion": "Menos de 1.5",
+   "cuota": 2.06,
+   "esperado": 1.62,
+   "prob": 0.518,
+   "cuota_minima": 2.01,
+   "ventaja": 0.068,
+   "kelly": 0.064,
    "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.1,
-     "tarjetas_contra": 2.0,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 2.0,
-     "tarjetas_contra": 2.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Portugal",
-   "partido": "Estoril - Alverca",
-   "mercado": "Total de Tiros de Esquina a favor de Estoril",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.36,
-   "esperado": 6.06,
-   "prob": 0.787,
-   "cuota_minima": 1.32,
-   "ventaja": 0.07,
-   "kelly": 0.194,
-   "clave": "corners",
    "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 5.6,
-     "n": 10
+     "tarjetas": 1.75,
+     "tarjetas_contra": 3.5,
+     "n": 4
     },
     "visita_fuera": {
-     "corners": 4.4,
-     "corners_contra": 5.9,
-     "n": 10
+     "tarjetas": 1.25,
+     "tarjetas_contra": 1.5,
+     "n": 4
     }
    }
   },
   {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Crystal Palace - AFC Bournemouth",
-   "mercado": "Número total de tiros por parte de AFC Bournemouth (Resuelta usando Opta Data)",
-   "seleccion": "Más de 13.5",
-   "cuota": 1.6,
-   "esperado": 16.36,
-   "prob": 0.668,
-   "cuota_minima": 1.56,
-   "ventaja": 0.069,
-   "kelly": 0.115,
-   "clave": "tiros",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros": 12.2,
-     "tiros_contra": 15.9,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 12.3,
-     "tiros_contra": 12.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 9.5",
-   "cuota": 2.02,
-   "esperado": 9.5,
-   "prob": 0.528,
-   "cuota_minima": 1.97,
-   "ventaja": 0.067,
-   "kelly": 0.065,
-   "clave": "tiros_puerta",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 5.0,
-     "tiros_puerta_contra": 4.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.2,
-     "tiros_puerta_contra": 5.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de Tiros de Esquina a favor de Aberdeen",
-   "seleccion": "Más de 4.5",
-   "cuota": 1.43,
-   "esperado": 6.84,
-   "prob": 0.744,
-   "cuota_minima": 1.4,
-   "ventaja": 0.064,
-   "kelly": 0.148,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 6.3,
-     "corners_contra": 6.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 6.0,
-     "corners_contra": 6.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Más de 2.5",
-   "cuota": 1.45,
-   "esperado": 3.81,
-   "prob": 0.733,
-   "cuota_minima": 1.42,
-   "ventaja": 0.063,
-   "kelly": 0.139,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.3,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.9,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Portugal",
-   "partido": "Estoril - Alverca",
-   "mercado": "Total de Tiros de Esquina a favor de Alverca",
-   "seleccion": "Más de 5.5",
-   "cuota": 2.5,
-   "esperado": 5.32,
-   "prob": 0.425,
-   "cuota_minima": 2.45,
-   "ventaja": 0.063,
-   "kelly": 0.042,
-   "clave": "corners",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 5.6,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 4.4,
-     "corners_contra": 5.9,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 15:15",
-   "liga": "Premier League",
-   "partido": "Aston Villa - Liverpool",
-   "mercado": "Total de Tiros de Esquina",
-   "seleccion": "Menos de 13.5",
-   "cuota": 1.22,
-   "esperado": 9.63,
-   "prob": 0.87,
-   "cuota_minima": 1.2,
-   "ventaja": 0.062,
-   "kelly": 0.28,
-   "clave": "corners",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "corners": 5.8,
-     "corners_contra": 4.3,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 5.9,
-     "corners_contra": 3.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de tiros a puerta por parte de Motherwell (Resuelta usando Opta Data)",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.52,
-   "esperado": 5.09,
-   "prob": 0.699,
-   "cuota_minima": 1.49,
-   "ventaja": 0.062,
-   "kelly": 0.12,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 5.1,
-     "tiros_puerta_contra": 6.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Número total de tiros por parte de Newcastle United (Resuelta usando Opta Data)",
-   "seleccion": "Menos de 14.5",
-   "cuota": 1.64,
-   "esperado": 13.07,
-   "prob": 0.646,
-   "cuota_minima": 1.61,
-   "ventaja": 0.06,
-   "kelly": 0.094,
-   "clave": "tiros",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "tiros": 13.7,
-     "tiros_contra": 15.5,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros": 15.7,
-     "tiros_contra": 14.1,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Aberdeen - Motherwell",
-   "mercado": "Total de tarjetas - Motherwell",
-   "seleccion": "Menos de 2.5",
-   "cuota": 1.5,
-   "esperado": 1.9,
-   "prob": 0.705,
-   "cuota_minima": 1.48,
-   "ventaja": 0.058,
-   "kelly": 0.115,
-   "clave": "tarjetas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 2.2,
-     "tarjetas_contra": 2.2,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tarjetas": 1.6,
-     "tarjetas_contra": 1.0,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de Tiros de Esquina a favor de Newcastle United",
-   "seleccion": "Menos de 6.5",
-   "cuota": 1.53,
-   "esperado": 5.35,
-   "prob": 0.692,
-   "cuota_minima": 1.5,
-   "ventaja": 0.058,
-   "kelly": 0.11,
-   "clave": "corners",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 3.7,
-     "n": 10
-    },
-    "visita_fuera": {
-     "corners": 3.9,
-     "corners_contra": 4.8,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Newcastle United - Nottingham Forest",
-   "mercado": "Total de tiros a puerta por parte de Nottingham Forest (Resuelta usando Opta Data)",
-   "seleccion": "Más de 4.5",
-   "cuota": 2.28,
-   "esperado": 4.57,
-   "prob": 0.463,
-   "cuota_minima": 2.25,
-   "ventaja": 0.055,
-   "kelly": 0.043,
-   "clave": "tiros_puerta",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "tiros_puerta": 3.8,
-     "tiros_puerta_contra": 4.8,
-     "n": 10
-    },
-    "visita_fuera": {
-     "tiros_puerta": 4.0,
-     "tiros_puerta_contra": 4.7,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "St Johnstone - Hearts",
-   "mercado": "Total de tarjetas",
-   "seleccion": "Más de 3.5",
-   "cuota": 1.66,
-   "esperado": 4.37,
-   "prob": 0.635,
-   "cuota_minima": 1.64,
-   "ventaja": 0.054,
-   "kelly": 0.082,
-   "clave": "tarjetas",
-   "lado": "t",
-   "datos": {
-    "local_casa": {
-     "tarjetas": 1.89,
-     "tarjetas_contra": 1.56,
-     "n": 9
-    },
-    "visita_fuera": {
-     "tarjetas": 2.3,
-     "tarjetas_contra": 3.3,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Manchester United - Sunderland",
-   "mercado": "Total de Faltas Cometidas por Manchester United (Resuelta usando Opta Data)",
-   "seleccion": "Más de 12.5",
-   "cuota": 1.68,
-   "esperado": 14.04,
-   "prob": 0.627,
-   "cuota_minima": 1.66,
-   "ventaja": 0.054,
-   "kelly": 0.079,
-   "clave": "faltas",
-   "lado": "l",
-   "datos": {
-    "local_casa": {
-     "faltas": 12.3,
-     "faltas_contra": 12.1,
-     "n": 10
-    },
-    "visita_fuera": {
-     "faltas": 11.4,
-     "faltas_contra": 13.5,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:30",
-   "liga": "Premier League",
-   "partido": "Fulham - Arsenal",
-   "mercado": "Paradas del Portero - Arsenal (Resuelta usando Opta Data)",
-   "seleccion": "Más de 1.5",
-   "cuota": 1.46,
-   "esperado": 2.69,
-   "prob": 0.721,
-   "cuota_minima": 1.44,
-   "ventaja": 0.053,
-   "kelly": 0.115,
-   "clave": "atajadas",
-   "lado": "v",
-   "datos": {
-    "local_casa": {
-     "atajadas": 3.0,
-     "atajadas_contra": null,
-     "n": 10
-    },
-    "visita_fuera": {
-     "atajadas": 1.6,
-     "atajadas_contra": null,
-     "n": 10
-    }
-   }
-  },
-  {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Rangers FC - Dundee FC",
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
    "mercado": "Total de Tiros de Esquina",
    "seleccion": "Menos de 12.5",
-   "cuota": 1.5,
-   "esperado": 10.77,
-   "prob": 0.702,
-   "cuota_minima": 1.48,
-   "ventaja": 0.053,
-   "kelly": 0.106,
+   "cuota": 1.28,
+   "esperado": 9.45,
+   "prob": 0.822,
+   "cuota_minima": 1.26,
+   "ventaja": 0.052,
+   "kelly": 0.187,
    "clave": "corners",
    "lado": "t",
    "datos": {
     "local_casa": {
-     "corners": 7.8,
-     "corners_contra": 2.8,
-     "n": 10
+     "corners": 5.25,
+     "corners_contra": 3.0,
+     "n": 4
     },
     "visita_fuera": {
-     "corners": 4.5,
-     "corners_contra": 5.5,
-     "n": 10
+     "corners": 4.25,
+     "corners_contra": 4.75,
+     "n": 4
     }
    }
   },
   {
-   "inicio": "2026-12-30 14:45",
-   "liga": "Escocia",
-   "partido": "Kilmarnock - Falkirk",
-   "mercado": "Total de Tiros de Esquina a favor de Falkirk",
-   "seleccion": "Menos de 4.5",
-   "cuota": 1.82,
-   "esperado": 4.35,
-   "prob": 0.578,
-   "cuota_minima": 1.8,
-   "ventaja": 0.052,
-   "kelly": 0.063,
-   "clave": "corners",
-   "lado": "v",
+   "inicio": "2026-12-31 23:00",
+   "liga": "A-League",
+   "partido": "Auckland FC - Adelaide United",
+   "mercado": "Total de tiros a puerta por parte de Auckland FC (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.92,
+   "esperado": 6.05,
+   "prob": 0.548,
+   "cuota_minima": 1.9,
+   "ventaja": 0.051,
+   "kelly": 0.056,
+   "clave": "tiros_puerta",
+   "lado": "l",
    "datos": {
     "local_casa": {
-     "corners": 5.9,
-     "corners_contra": 4.8,
-     "n": 10
+     "tiros_puerta": 3.5,
+     "tiros_puerta_contra": 3.0,
+     "n": 4
     },
     "visita_fuera": {
-     "corners": 4.2,
-     "corners_contra": 6.6,
-     "n": 10
+     "tiros_puerta": 3.25,
+     "tiros_puerta_contra": 8.5,
+     "n": 4
     }
    }
   }
