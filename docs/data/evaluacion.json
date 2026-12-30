@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:33-05:00",
+ "actualizado": "2026-12-30T00:56-05:00",
  "edge_min": 0.05,
  "en_vivo": {
   "n": 707,
@@ -81,98 +81,98 @@
   ]
  },
  "backtest_global": {
-  "n": 6410,
+  "n": 6397,
   "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-  "logloss_modelo_todos": 0.9946,
-  "logloss_modelo": 1.0137,
-  "logloss_mercado": 0.9882,
-  "logloss_modelo_mismos": 1.0137,
-  "logloss_combinado": 0.9886,
-  "peso_modelo": 0.031,
-  "n_con_cuotas": 5424,
-  "apuestas_valor": 44,
-  "roi_valor": -0.412,
+  "logloss_modelo_todos": 0.9953,
+  "logloss_modelo": 1.0145,
+  "logloss_mercado": 0.9887,
+  "logloss_modelo_mismos": 1.0145,
+  "logloss_combinado": 0.9891,
+  "peso_modelo": 0.034,
+  "n_con_cuotas": 5415,
+  "apuestas_valor": 61,
+  "roi_valor": -0.3136,
   "roi_ic95": [
-   -0.8048,
-   -0.0193
+   -0.6833,
+   0.056
   ],
   "calibracion": [
    {
     "rango": "0-10%",
     "esperado": 0.071,
-    "real": 0.052,
-    "n": 503
+    "real": 0.058,
+    "n": 502
    },
    {
     "rango": "10-20%",
     "esperado": 0.16,
     "real": 0.163,
-    "n": 2363
+    "n": 2368
    },
    {
     "rango": "20-30%",
     "esperado": 0.254,
-    "real": 0.257,
-    "n": 7335
+    "real": 0.256,
+    "n": 7317
    },
    {
     "rango": "30-40%",
     "esperado": 0.343,
-    "real": 0.335,
-    "n": 3808
+    "real": 0.334,
+    "n": 3794
    },
    {
     "rango": "40-50%",
-    "esperado": 0.446,
-    "real": 0.45,
-    "n": 2331
+    "esperado": 0.447,
+    "real": 0.449,
+    "n": 2335
    },
    {
     "rango": "50-60%",
-    "esperado": 0.546,
-    "real": 0.529,
-    "n": 1512
+    "esperado": 0.547,
+    "real": 0.535,
+    "n": 1496
    },
    {
     "rango": "60-70%",
     "esperado": 0.643,
-    "real": 0.676,
-    "n": 817
+    "real": 0.675,
+    "n": 815
    },
    {
     "rango": "70-80%",
     "esperado": 0.741,
-    "real": 0.76,
-    "n": 412
+    "real": 0.761,
+    "n": 418
    },
    {
     "rango": "80-90%",
-    "esperado": 0.84,
-    "real": 0.858,
-    "n": 134
+    "esperado": 0.841,
+    "real": 0.833,
+    "n": 132
    },
    {
     "rango": "90-100%",
-    "esperado": 0.926,
-    "real": 0.8,
-    "n": 15
+    "esperado": 0.928,
+    "real": 0.857,
+    "n": 14
    }
   ],
   "apuestas_por_liga": {
    "Argentina": {
-    "n": 8,
-    "roi": -0.2325,
+    "n": 7,
+    "roi": -0.6443,
     "ic95": [
-     -1.2405,
-     0.7755
+     -1.3415,
+     0.0529
     ]
    },
    "Brasil": {
-    "n": 15,
-    "roi": -1.0,
+    "n": 22,
+    "roi": -0.53,
     "ic95": [
-     -1.0,
-     -1.0
+     -1.0513,
+     -0.0087
     ]
    },
    "Bélgica": {
@@ -181,9 +181,12 @@
     "ic95": null
    },
    "Eredivisie": {
-    "n": 1,
-    "roi": -1.0,
-    "ic95": null
+    "n": 5,
+    "roi": 0.862,
+    "ic95": [
+     -1.3814,
+     3.1054
+    ]
    },
    "Escocia": {
     "n": 2,
@@ -202,11 +205,11 @@
     ]
    },
    "Premier League": {
-    "n": 10,
-    "roi": -0.172,
+    "n": 17,
+    "roi": -0.5129,
     "ic95": [
-     -1.2582,
-     0.9142
+     -1.1689,
+     0.143
     ]
    }
   },
@@ -216,67 +219,67 @@
   "Argentina": {
    "n": 506,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0527,
-   "logloss_modelo": 1.0527,
+   "logloss_modelo_todos": 1.0543,
+   "logloss_modelo": 1.0543,
    "logloss_mercado": 1.0262,
-   "logloss_modelo_mismos": 1.0527,
-   "logloss_combinado": 1.0278,
-   "peso_modelo": 0.076,
+   "logloss_modelo_mismos": 1.0543,
+   "logloss_combinado": 1.0275,
+   "peso_modelo": 0.057,
    "n_con_cuotas": 506,
-   "apuestas_valor": 8,
-   "roi_valor": -0.2325,
+   "apuestas_valor": 7,
+   "roi_valor": -0.6443,
    "roi_ic95": [
-    -1.2405,
-    0.7755
+    -1.3415,
+    0.0529
    ],
    "calibracion": [
     {
      "rango": "0-10%",
      "esperado": 0.08,
      "real": 0.0,
-     "n": 11
+     "n": 12
     },
     {
      "rango": "10-20%",
-     "esperado": 0.166,
+     "esperado": 0.167,
      "real": 0.172,
      "n": 116
     },
     {
      "rango": "20-30%",
      "esperado": 0.26,
-     "real": 0.291,
-     "n": 444
+     "real": 0.292,
+     "n": 438
     },
     {
      "rango": "30-40%",
      "esperado": 0.34,
-     "real": 0.329,
-     "n": 620
+     "real": 0.328,
+     "n": 628
     },
     {
      "rango": "40-50%",
-     "esperado": 0.443,
-     "real": 0.416,
-     "n": 209
+     "esperado": 0.444,
+     "real": 0.415,
+     "n": 207
     },
     {
      "rango": "50-60%",
-     "esperado": 0.539,
-     "real": 0.472,
-     "n": 89
+     "esperado": 0.538,
+     "real": 0.477,
+     "n": 88
     },
     {
      "rango": "60-70%",
-     "esperado": 0.635,
-     "real": 0.826,
-     "n": 23
+     "esperado": 0.634,
+     "real": 0.818,
+     "n": 22
     },
     {
      "rango": "70-80%",
-     "esperado": 0.724,
-     "real": 0.833,
-     "n": 6
+     "esperado": 0.72,
+     "real": 0.857,
+     "n": 7
     },
     {
      "rango": "80-90%",
@@ -291,67 +294,67 @@
      "n": 0
     }
    ],
-   "xi": 0.0035,
+   "xi": 0.002,
    "peso_aprendido": true,
    "partidos_usados": 1019
   },
   "Brasil": {
    "n": 376,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0087,
-   "logloss_modelo": 1.0087,
+   "logloss_modelo_todos": 1.0085,
+   "logloss_modelo": 1.0085,
    "logloss_mercado": 0.9741,
-   "logloss_modelo_mismos": 1.0087,
-   "logloss_combinado": 0.9768,
-   "peso_modelo": 0.194,
+   "logloss_modelo_mismos": 1.0085,
+   "logloss_combinado": 0.9767,
+   "peso_modelo": 0.218,
    "n_con_cuotas": 376,
-   "apuestas_valor": 15,
-   "roi_valor": -1.0,
+   "apuestas_valor": 22,
+   "roi_valor": -0.53,
    "roi_ic95": [
-    -1.0,
-    -1.0
+    -1.0513,
+    -0.0087
    ],
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.075,
-     "real": 0.042,
-     "n": 24
+     "esperado": 0.074,
+     "real": 0.043,
+     "n": 23
     },
     {
      "rango": "10-20%",
-     "esperado": 0.161,
-     "real": 0.158,
-     "n": 133
+     "esperado": 0.162,
+     "real": 0.163,
+     "n": 135
     },
     {
      "rango": "20-30%",
      "esperado": 0.258,
-     "real": 0.246,
-     "n": 487
+     "real": 0.245,
+     "n": 485
     },
     {
      "rango": "30-40%",
      "esperado": 0.341,
-     "real": 0.378,
-     "n": 164
+     "real": 0.382,
+     "n": 165
     },
     {
      "rango": "40-50%",
-     "esperado": 0.452,
-     "real": 0.514,
-     "n": 148
+     "esperado": 0.453,
+     "real": 0.503,
+     "n": 151
     },
     {
      "rango": "50-60%",
-     "esperado": 0.546,
-     "real": 0.47,
-     "n": 100
+     "esperado": 0.547,
+     "real": 0.485,
+     "n": 97
     },
     {
      "rango": "60-70%",
-     "esperado": 0.648,
-     "real": 0.705,
+     "esperado": 0.644,
+     "real": 0.682,
      "n": 44
     },
     {
@@ -362,7 +365,7 @@
     },
     {
      "rango": "80-90%",
-     "esperado": 0.85,
+     "esperado": 0.846,
      "real": 0.6,
      "n": 5
     },
@@ -378,15 +381,15 @@
    "partidos_usados": 760
   },
   "Bundesliga": {
-   "n": 293,
+   "n": 294,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.9802,
-   "logloss_modelo": 0.9802,
-   "logloss_mercado": 0.9544,
-   "logloss_modelo_mismos": 0.9802,
-   "logloss_combinado": 0.9544,
+   "logloss_modelo_todos": 0.9861,
+   "logloss_modelo": 0.9861,
+   "logloss_mercado": 0.9581,
+   "logloss_modelo_mismos": 0.9861,
+   "logloss_combinado": 0.9581,
    "peso_modelo": 0.0,
-   "n_con_cuotas": 293,
+   "n_con_cuotas": 294,
    "apuestas_valor": 0,
    "roi_valor": null,
    "roi_ic95": null,
@@ -394,56 +397,56 @@
     {
      "rango": "0-10%",
      "esperado": 0.064,
-     "real": 0.103,
-     "n": 29
+     "real": 0.129,
+     "n": 31
     },
     {
      "rango": "10-20%",
-     "esperado": 0.159,
-     "real": 0.174,
-     "n": 121
+     "esperado": 0.158,
+     "real": 0.167,
+     "n": 120
     },
     {
      "rango": "20-30%",
      "esperado": 0.248,
-     "real": 0.233,
+     "real": 0.236,
      "n": 335
     },
     {
      "rango": "30-40%",
-     "esperado": 0.344,
-     "real": 0.321,
-     "n": 137
+     "esperado": 0.342,
+     "real": 0.324,
+     "n": 136
     },
     {
      "rango": "40-50%",
      "esperado": 0.444,
-     "real": 0.491,
-     "n": 106
+     "real": 0.482,
+     "n": 110
     },
     {
      "rango": "50-60%",
-     "esperado": 0.541,
-     "real": 0.542,
-     "n": 72
+     "esperado": 0.542,
+     "real": 0.543,
+     "n": 70
     },
     {
      "rango": "60-70%",
-     "esperado": 0.645,
-     "real": 0.696,
-     "n": 46
+     "esperado": 0.646,
+     "real": 0.681,
+     "n": 47
     },
     {
      "rango": "70-80%",
-     "esperado": 0.739,
-     "real": 0.737,
-     "n": 19
+     "esperado": 0.737,
+     "real": 0.765,
+     "n": 17
     },
     {
      "rango": "80-90%",
-     "esperado": 0.853,
-     "real": 0.833,
-     "n": 12
+     "esperado": 0.851,
+     "real": 0.786,
+     "n": 14
     },
     {
      "rango": "90-100%",
@@ -459,12 +462,12 @@
   "Bélgica": {
    "n": 293,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0011,
-   "logloss_modelo": 1.0011,
+   "logloss_modelo_todos": 0.997,
+   "logloss_modelo": 0.997,
    "logloss_mercado": 0.9708,
-   "logloss_modelo_mismos": 1.0011,
-   "logloss_combinado": 0.9714,
-   "peso_modelo": 0.043,
+   "logloss_modelo_mismos": 0.997,
+   "logloss_combinado": 0.9722,
+   "peso_modelo": 0.038,
    "n_con_cuotas": 293,
    "apuestas_valor": 1,
    "roi_valor": -1.0,
@@ -472,57 +475,57 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.079,
+     "esperado": 0.081,
      "real": 0.0,
      "n": 16
     },
     {
      "rango": "10-20%",
-     "esperado": 0.156,
-     "real": 0.184,
-     "n": 87
+     "esperado": 0.158,
+     "real": 0.2,
+     "n": 85
     },
     {
      "rango": "20-30%",
      "esperado": 0.256,
-     "real": 0.234,
+     "real": 0.225,
      "n": 346
     },
     {
      "rango": "30-40%",
-     "esperado": 0.346,
-     "real": 0.381,
-     "n": 210
+     "esperado": 0.345,
+     "real": 0.376,
+     "n": 213
     },
     {
      "rango": "40-50%",
      "esperado": 0.443,
-     "real": 0.43,
-     "n": 100
+     "real": 0.465,
+     "n": 101
     },
     {
      "rango": "50-60%",
-     "esperado": 0.541,
-     "real": 0.532,
-     "n": 62
+     "esperado": 0.54,
+     "real": 0.517,
+     "n": 60
     },
     {
      "rango": "60-70%",
-     "esperado": 0.647,
-     "real": 0.675,
-     "n": 40
+     "esperado": 0.641,
+     "real": 0.667,
+     "n": 39
     },
     {
      "rango": "70-80%",
-     "esperado": 0.737,
-     "real": 0.75,
-     "n": 16
+     "esperado": 0.734,
+     "real": 0.778,
+     "n": 18
     },
     {
      "rango": "80-90%",
      "esperado": 0.806,
-     "real": 0.5,
-     "n": 2
+     "real": 0.0,
+     "n": 1
     },
     {
      "rango": "90-100%",
@@ -536,15 +539,15 @@
    "partidos_usados": 607
   },
   "Championship": {
-   "n": 549,
+   "n": 538,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0616,
-   "logloss_modelo": 1.0616,
-   "logloss_mercado": 1.0366,
-   "logloss_modelo_mismos": 1.0616,
-   "logloss_combinado": 1.0366,
-   "peso_modelo": 0.012,
-   "n_con_cuotas": 549,
+   "logloss_modelo_todos": 1.0613,
+   "logloss_modelo": 1.0613,
+   "logloss_mercado": 1.0379,
+   "logloss_modelo_mismos": 1.0613,
+   "logloss_combinado": 1.0379,
+   "peso_modelo": 0.0,
+   "n_con_cuotas": 538,
    "apuestas_valor": 0,
    "roi_valor": null,
    "roi_ic95": null,
@@ -557,39 +560,39 @@
     },
     {
      "rango": "10-20%",
-     "esperado": 0.167,
-     "real": 0.173,
-     "n": 98
+     "esperado": 0.166,
+     "real": 0.179,
+     "n": 95
     },
     {
      "rango": "20-30%",
-     "esperado": 0.261,
-     "real": 0.279,
-     "n": 714
+     "esperado": 0.26,
+     "real": 0.275,
+     "n": 705
     },
     {
      "rango": "30-40%",
-     "esperado": 0.342,
-     "real": 0.331,
-     "n": 423
+     "esperado": 0.343,
+     "real": 0.339,
+     "n": 413
     },
     {
      "rango": "40-50%",
-     "esperado": 0.444,
-     "real": 0.448,
-     "n": 250
+     "esperado": 0.446,
+     "real": 0.449,
+     "n": 243
     },
     {
      "rango": "50-60%",
-     "esperado": 0.543,
-     "real": 0.46,
-     "n": 113
+     "esperado": 0.544,
+     "real": 0.454,
+     "n": 108
     },
     {
      "rango": "60-70%",
-     "esperado": 0.64,
-     "real": 0.667,
-     "n": 36
+     "esperado": 0.638,
+     "real": 0.649,
+     "n": 37
     },
     {
      "rango": "70-80%",
@@ -612,67 +615,70 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": true,
-   "partidos_usados": 1108
+   "partidos_usados": 1096
   },
   "Eredivisie": {
    "n": 303,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0179,
-   "logloss_modelo": 1.0179,
+   "logloss_modelo_todos": 1.0157,
+   "logloss_modelo": 1.0157,
    "logloss_mercado": 1.0071,
-   "logloss_modelo_mismos": 1.0179,
-   "logloss_combinado": 1.0072,
-   "peso_modelo": 0.065,
+   "logloss_modelo_mismos": 1.0157,
+   "logloss_combinado": 1.0069,
+   "peso_modelo": 0.094,
    "n_con_cuotas": 303,
-   "apuestas_valor": 1,
-   "roi_valor": -1.0,
-   "roi_ic95": null,
+   "apuestas_valor": 5,
+   "roi_valor": 0.862,
+   "roi_ic95": [
+    -1.3814,
+    3.1054
+   ],
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.07,
-     "real": 0.143,
-     "n": 21
+     "esperado": 0.066,
+     "real": 0.111,
+     "n": 18
     },
     {
      "rango": "10-20%",
-     "esperado": 0.16,
-     "real": 0.159,
+     "esperado": 0.158,
+     "real": 0.152,
      "n": 138
     },
     {
      "rango": "20-30%",
      "esperado": 0.243,
-     "real": 0.277,
-     "n": 358
+     "real": 0.275,
+     "n": 363
     },
     {
      "rango": "30-40%",
-     "esperado": 0.348,
+     "esperado": 0.35,
      "real": 0.303,
      "n": 119
     },
     {
      "rango": "40-50%",
      "esperado": 0.447,
-     "real": 0.388,
-     "n": 103
+     "real": 0.416,
+     "n": 101
     },
     {
      "rango": "50-60%",
-     "esperado": 0.546,
-     "real": 0.562,
-     "n": 89
+     "esperado": 0.545,
+     "real": 0.545,
+     "n": 88
     },
     {
      "rango": "60-70%",
-     "esperado": 0.645,
-     "real": 0.66,
-     "n": 50
+     "esperado": 0.642,
+     "real": 0.667,
+     "n": 51
     },
     {
      "rango": "70-80%",
-     "esperado": 0.744,
+     "esperado": 0.743,
      "real": 0.722,
      "n": 18
     },
@@ -684,7 +690,7 @@
     },
     {
      "rango": "90-100%",
-     "esperado": 0.941,
+     "esperado": 0.94,
      "real": 1.0,
      "n": 1
     }
@@ -696,12 +702,12 @@
   "Escocia": {
    "n": 234,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.9585,
-   "logloss_modelo": 0.9585,
+   "logloss_modelo_todos": 0.9602,
+   "logloss_modelo": 0.9602,
    "logloss_mercado": 0.9376,
-   "logloss_modelo_mismos": 0.9585,
-   "logloss_combinado": 0.9382,
-   "peso_modelo": 0.005,
+   "logloss_modelo_mismos": 0.9602,
+   "logloss_combinado": 0.9386,
+   "peso_modelo": 0.014,
    "n_con_cuotas": 234,
    "apuestas_valor": 2,
    "roi_valor": -0.225,
@@ -712,55 +718,55 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.082,
+     "esperado": 0.081,
      "real": 0.0,
-     "n": 23
+     "n": 21
     },
     {
      "rango": "10-20%",
      "esperado": 0.16,
-     "real": 0.162,
-     "n": 105
+     "real": 0.17,
+     "n": 106
     },
     {
      "rango": "20-30%",
-     "esperado": 0.255,
-     "real": 0.259,
+     "esperado": 0.256,
+     "real": 0.252,
      "n": 290
     },
     {
      "rango": "30-40%",
-     "esperado": 0.346,
-     "real": 0.321,
-     "n": 78
+     "esperado": 0.343,
+     "real": 0.325,
+     "n": 77
     },
     {
      "rango": "40-50%",
-     "esperado": 0.452,
-     "real": 0.444,
-     "n": 81
+     "esperado": 0.45,
+     "real": 0.446,
+     "n": 83
     },
     {
      "rango": "50-60%",
-     "esperado": 0.55,
-     "real": 0.469,
-     "n": 64
+     "esperado": 0.549,
+     "real": 0.46,
+     "n": 63
     },
     {
      "rango": "60-70%",
-     "esperado": 0.647,
-     "real": 0.765,
+     "esperado": 0.644,
+     "real": 0.794,
      "n": 34
     },
     {
      "rango": "70-80%",
-     "esperado": 0.744,
-     "real": 0.917,
-     "n": 24
+     "esperado": 0.739,
+     "real": 0.88,
+     "n": 25
     },
     {
      "rango": "80-90%",
-     "esperado": 0.842,
+     "esperado": 0.839,
      "real": 1.0,
      "n": 3
     },
@@ -771,17 +777,17 @@
      "n": 0
     }
    ],
-   "xi": 0.002,
+   "xi": 0.001,
    "peso_aprendido": true,
-   "partidos_usados": 463
+   "partidos_usados": 457
   },
   "LaLiga": {
    "n": 378,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.9864,
-   "logloss_modelo": 0.9864,
+   "logloss_modelo_todos": 0.9872,
+   "logloss_modelo": 0.9872,
    "logloss_mercado": 0.9489,
-   "logloss_modelo_mismos": 0.9864,
+   "logloss_modelo_mismos": 0.9872,
    "logloss_combinado": 0.9489,
    "peso_modelo": 0.0,
    "n_con_cuotas": 378,
@@ -792,54 +798,54 @@
     {
      "rango": "0-10%",
      "esperado": 0.075,
-     "real": 0.061,
-     "n": 33
+     "real": 0.059,
+     "n": 34
     },
     {
      "rango": "10-20%",
-     "esperado": 0.161,
-     "real": 0.145,
-     "n": 145
+     "esperado": 0.162,
+     "real": 0.139,
+     "n": 144
     },
     {
      "rango": "20-30%",
-     "esperado": 0.258,
-     "real": 0.267,
-     "n": 434
+     "esperado": 0.257,
+     "real": 0.276,
+     "n": 431
     },
     {
      "rango": "30-40%",
      "esperado": 0.341,
-     "real": 0.325,
-     "n": 206
+     "real": 0.316,
+     "n": 212
     },
     {
      "rango": "40-50%",
-     "esperado": 0.441,
-     "real": 0.43,
-     "n": 149
+     "esperado": 0.444,
+     "real": 0.42,
+     "n": 150
     },
     {
      "rango": "50-60%",
-     "esperado": 0.549,
-     "real": 0.557,
-     "n": 79
+     "esperado": 0.552,
+     "real": 0.579,
+     "n": 76
     },
     {
      "rango": "60-70%",
-     "esperado": 0.641,
-     "real": 0.648,
-     "n": 54
+     "esperado": 0.64,
+     "real": 0.654,
+     "n": 52
     },
     {
      "rango": "70-80%",
-     "esperado": 0.746,
-     "real": 0.8,
-     "n": 25
+     "esperado": 0.744,
+     "real": 0.769,
+     "n": 26
     },
     {
      "rango": "80-90%",
-     "esperado": 0.849,
+     "esperado": 0.85,
      "real": 1.0,
      "n": 9
     },
@@ -857,10 +863,10 @@
   "Ligue 1": {
    "n": 286,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0152,
-   "logloss_modelo": 1.0152,
+   "logloss_modelo_todos": 1.0146,
+   "logloss_modelo": 1.0146,
    "logloss_mercado": 0.99,
-   "logloss_modelo_mismos": 1.0152,
+   "logloss_modelo_mismos": 1.0146,
    "logloss_combinado": 0.99,
    "peso_modelo": 0.0,
    "n_con_cuotas": 286,
@@ -870,57 +876,57 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.064,
-     "real": 0.1,
-     "n": 10
+     "esperado": 0.066,
+     "real": 0.091,
+     "n": 11
     },
     {
      "rango": "10-20%",
      "esperado": 0.16,
-     "real": 0.175,
-     "n": 97
+     "real": 0.167,
+     "n": 96
     },
     {
      "rango": "20-30%",
      "esperado": 0.249,
-     "real": 0.25,
+     "real": 0.256,
      "n": 360
     },
     {
      "rango": "30-40%",
-     "esperado": 0.348,
-     "real": 0.342,
-     "n": 161
+     "esperado": 0.346,
+     "real": 0.318,
+     "n": 154
     },
     {
      "rango": "40-50%",
-     "esperado": 0.452,
-     "real": 0.464,
-     "n": 97
+     "esperado": 0.447,
+     "real": 0.48,
+     "n": 102
     },
     {
      "rango": "50-60%",
-     "esperado": 0.55,
-     "real": 0.526,
-     "n": 76
+     "esperado": 0.549,
+     "real": 0.532,
+     "n": 77
     },
     {
      "rango": "60-70%",
-     "esperado": 0.638,
-     "real": 0.674,
-     "n": 43
+     "esperado": 0.639,
+     "real": 0.659,
+     "n": 44
     },
     {
      "rango": "70-80%",
-     "esperado": 0.739,
-     "real": 0.375,
-     "n": 8
+     "esperado": 0.734,
+     "real": 0.429,
+     "n": 7
     },
     {
      "rango": "80-90%",
-     "esperado": 0.834,
-     "real": 1.0,
-     "n": 6
+     "esperado": 0.83,
+     "real": 0.857,
+     "n": 7
     },
     {
      "rango": "90-100%",
@@ -936,11 +942,11 @@
   "MLS": {
    "n": 538,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0406,
-   "logloss_modelo": 1.0406,
+   "logloss_modelo_todos": 1.0442,
+   "logloss_modelo": 1.0442,
    "logloss_mercado": 1.0156,
-   "logloss_modelo_mismos": 1.0406,
-   "logloss_combinado": 1.0161,
+   "logloss_modelo_mismos": 1.0442,
+   "logloss_combinado": 1.0162,
    "peso_modelo": 0.016,
    "n_con_cuotas": 538,
    "apuestas_valor": 0,
@@ -949,55 +955,55 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.085,
-     "real": 0.167,
-     "n": 12
+     "esperado": 0.081,
+     "real": 0.2,
+     "n": 10
     },
     {
      "rango": "10-20%",
      "esperado": 0.164,
-     "real": 0.229,
-     "n": 192
+     "real": 0.23,
+     "n": 196
     },
     {
      "rango": "20-30%",
      "esperado": 0.248,
-     "real": 0.243,
-     "n": 682
+     "real": 0.248,
+     "n": 677
     },
     {
      "rango": "30-40%",
-     "esperado": 0.352,
-     "real": 0.305,
-     "n": 269
+     "esperado": 0.351,
+     "real": 0.307,
+     "n": 270
     },
     {
      "rango": "40-50%",
-     "esperado": 0.449,
-     "real": 0.504,
-     "n": 228
+     "esperado": 0.448,
+     "real": 0.47,
+     "n": 232
     },
     {
      "rango": "50-60%",
-     "esperado": 0.551,
-     "real": 0.536,
+     "esperado": 0.552,
+     "real": 0.56,
      "n": 125
     },
     {
      "rango": "60-70%",
      "esperado": 0.64,
-     "real": 0.595,
-     "n": 79
+     "real": 0.597,
+     "n": 77
     },
     {
      "rango": "70-80%",
-     "esperado": 0.736,
+     "esperado": 0.735,
      "real": 0.52,
      "n": 25
     },
     {
      "rango": "80-90%",
-     "esperado": 0.82,
+     "esperado": 0.832,
      "real": 1.0,
      "n": 2
     },
@@ -1008,17 +1014,17 @@
      "n": 0
     }
    ],
-   "xi": 0.0035,
+   "xi": 0.002,
    "peso_aprendido": true,
    "partidos_usados": 1078
   },
   "México": {
    "n": 333,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0695,
-   "logloss_modelo": 1.0695,
+   "logloss_modelo_todos": 1.0705,
+   "logloss_modelo": 1.0705,
    "logloss_mercado": 1.0279,
-   "logloss_modelo_mismos": 1.0695,
+   "logloss_modelo_mismos": 1.0705,
    "logloss_combinado": 1.0279,
    "peso_modelo": 0.0,
    "n_con_cuotas": 333,
@@ -1032,54 +1038,54 @@
     {
      "rango": "0-10%",
      "esperado": 0.083,
-     "real": 0.133,
-     "n": 15
+     "real": 0.125,
+     "n": 16
     },
     {
      "rango": "10-20%",
-     "esperado": 0.162,
-     "real": 0.246,
+     "esperado": 0.161,
+     "real": 0.254,
      "n": 130
     },
     {
      "rango": "20-30%",
      "esperado": 0.253,
-     "real": 0.274,
-     "n": 401
+     "real": 0.276,
+     "n": 402
     },
     {
      "rango": "30-40%",
-     "esperado": 0.347,
-     "real": 0.328,
-     "n": 177
+     "esperado": 0.348,
+     "real": 0.318,
+     "n": 176
     },
     {
      "rango": "40-50%",
-     "esperado": 0.446,
-     "real": 0.461,
-     "n": 128
+     "esperado": 0.445,
+     "real": 0.452,
+     "n": 124
     },
     {
      "rango": "50-60%",
      "esperado": 0.55,
-     "real": 0.36,
-     "n": 75
+     "real": 0.385,
+     "n": 78
     },
     {
      "rango": "60-70%",
-     "esperado": 0.648,
-     "real": 0.549,
-     "n": 51
+     "esperado": 0.647,
+     "real": 0.521,
+     "n": 48
     },
     {
      "rango": "70-80%",
-     "esperado": 0.734,
-     "real": 0.842,
-     "n": 19
+     "esperado": 0.729,
+     "real": 0.864,
+     "n": 22
     },
     {
      "rango": "80-90%",
-     "esperado": 0.813,
+     "esperado": 0.82,
      "real": 0.333,
      "n": 3
     },
@@ -1097,11 +1103,11 @@
   "Portugal": {
    "n": 300,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.928,
-   "logloss_modelo": 0.928,
-   "logloss_mercado": 0.9052,
-   "logloss_modelo_mismos": 0.928,
-   "logloss_combinado": 0.9052,
+   "logloss_modelo_todos": 0.9315,
+   "logloss_modelo": 0.9315,
+   "logloss_mercado": 0.9082,
+   "logloss_modelo_mismos": 0.9315,
+   "logloss_combinado": 0.9082,
    "peso_modelo": 0.0,
    "n_con_cuotas": 300,
    "apuestas_valor": 0,
@@ -1110,137 +1116,137 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.07,
-     "real": 0.068,
-     "n": 59
+     "esperado": 0.071,
+     "real": 0.086,
+     "n": 58
     },
     {
      "rango": "10-20%",
      "esperado": 0.158,
-     "real": 0.109,
+     "real": 0.116,
      "n": 147
     },
     {
      "rango": "20-30%",
      "esperado": 0.257,
-     "real": 0.271,
-     "n": 284
+     "real": 0.268,
+     "n": 291
     },
     {
      "rango": "30-40%",
      "esperado": 0.341,
-     "real": 0.364,
-     "n": 165
+     "real": 0.344,
+     "n": 154
     },
     {
      "rango": "40-50%",
-     "esperado": 0.446,
-     "real": 0.395,
-     "n": 76
+     "esperado": 0.443,
+     "real": 0.412,
+     "n": 80
     },
     {
      "rango": "50-60%",
-     "esperado": 0.541,
-     "real": 0.507,
+     "esperado": 0.542,
+     "real": 0.521,
      "n": 71
     },
     {
      "rango": "60-70%",
-     "esperado": 0.64,
-     "real": 0.714,
-     "n": 35
+     "esperado": 0.642,
+     "real": 0.718,
+     "n": 39
     },
     {
      "rango": "70-80%",
-     "esperado": 0.747,
-     "real": 0.804,
-     "n": 46
+     "esperado": 0.752,
+     "real": 0.809,
+     "n": 47
     },
     {
      "rango": "80-90%",
-     "esperado": 0.833,
-     "real": 0.933,
-     "n": 15
+     "esperado": 0.839,
+     "real": 0.833,
+     "n": 12
     },
     {
      "rango": "90-100%",
-     "esperado": 0.915,
-     "real": 0.5,
-     "n": 2
+     "esperado": 0.918,
+     "real": 1.0,
+     "n": 1
     }
    ],
    "xi": 0.0035,
    "peso_aprendido": true,
-   "partidos_usados": 611
+   "partidos_usados": 607
   },
   "Premier League": {
    "n": 368,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 1.0534,
-   "logloss_modelo": 1.0534,
+   "logloss_modelo_todos": 1.0531,
+   "logloss_modelo": 1.0531,
    "logloss_mercado": 1.045,
-   "logloss_modelo_mismos": 1.0534,
+   "logloss_modelo_mismos": 1.0531,
    "logloss_combinado": 1.045,
-   "peso_modelo": 0.068,
+   "peso_modelo": 0.123,
    "n_con_cuotas": 368,
-   "apuestas_valor": 10,
-   "roi_valor": -0.172,
+   "apuestas_valor": 17,
+   "roi_valor": -0.5129,
    "roi_ic95": [
-    -1.2582,
-    0.9142
+    -1.1689,
+    0.143
    ],
    "calibracion": [
     {
      "rango": "0-10%",
      "esperado": 0.076,
-     "real": 0.0,
-     "n": 8
+     "real": 0.111,
+     "n": 9
     },
     {
      "rango": "10-20%",
-     "esperado": 0.168,
-     "real": 0.19,
-     "n": 105
+     "esperado": 0.166,
+     "real": 0.176,
+     "n": 102
     },
     {
      "rango": "20-30%",
      "esperado": 0.255,
-     "real": 0.282,
-     "n": 478
+     "real": 0.281,
+     "n": 484
     },
     {
      "rango": "30-40%",
-     "esperado": 0.348,
-     "real": 0.333,
-     "n": 222
+     "esperado": 0.349,
+     "real": 0.326,
+     "n": 218
     },
     {
      "rango": "40-50%",
      "esperado": 0.446,
-     "real": 0.411,
-     "n": 141
+     "real": 0.42,
+     "n": 143
     },
     {
      "rango": "50-60%",
-     "esperado": 0.548,
-     "real": 0.5,
-     "n": 98
+     "esperado": 0.547,
+     "real": 0.521,
+     "n": 94
     },
     {
      "rango": "60-70%",
-     "esperado": 0.639,
-     "real": 0.578,
-     "n": 45
+     "esperado": 0.642,
+     "real": 0.574,
+     "n": 47
     },
     {
      "rango": "70-80%",
-     "esperado": 0.751,
+     "esperado": 0.754,
      "real": 0.8,
      "n": 5
     },
     {
      "rango": "80-90%",
-     "esperado": 0.836,
+     "esperado": 0.841,
      "real": 1.0,
      "n": 2
     },
@@ -1253,12 +1259,12 @@
    ],
    "xi": 0.001,
    "peso_aprendido": true,
-   "partidos_usados": 751
+   "partidos_usados": 745
   },
   "Selecciones": {
-   "n": 986,
+   "n": 982,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.8894,
+   "logloss_modelo_todos": 0.8891,
    "logloss_modelo": null,
    "logloss_mercado": null,
    "logloss_modelo_mismos": null,
@@ -1271,78 +1277,78 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.065,
-     "real": 0.031,
-     "n": 193
+     "esperado": 0.064,
+     "real": 0.026,
+     "n": 190
     },
     {
      "rango": "10-20%",
      "esperado": 0.156,
-     "real": 0.123,
-     "n": 473
+     "real": 0.127,
+     "n": 479
     },
     {
      "rango": "20-30%",
      "esperado": 0.253,
-     "real": 0.238,
-     "n": 953
+     "real": 0.234,
+     "n": 944
     },
     {
      "rango": "30-40%",
      "esperado": 0.342,
-     "real": 0.344,
-     "n": 497
+     "real": 0.348,
+     "n": 500
     },
     {
      "rango": "40-50%",
-     "esperado": 0.446,
-     "real": 0.44,
-     "n": 291
+     "esperado": 0.447,
+     "real": 0.443,
+     "n": 280
     },
     {
      "rango": "50-60%",
-     "esperado": 0.55,
+     "esperado": 0.549,
      "real": 0.606,
-     "n": 226
+     "n": 231
     },
     {
      "rango": "60-70%",
-     "esperado": 0.64,
-     "real": 0.696,
-     "n": 138
+     "esperado": 0.641,
+     "real": 0.711,
+     "n": 135
     },
     {
      "rango": "70-80%",
-     "esperado": 0.744,
-     "real": 0.826,
-     "n": 121
+     "esperado": 0.745,
+     "real": 0.811,
+     "n": 122
     },
     {
      "rango": "80-90%",
-     "esperado": 0.843,
-     "real": 0.946,
-     "n": 56
+     "esperado": 0.844,
+     "real": 0.945,
+     "n": 55
     },
     {
      "rango": "90-100%",
-     "esperado": 0.928,
+     "esperado": 0.93,
      "real": 1.0,
      "n": 10
     }
    ],
    "xi": 0.001,
    "peso_aprendido": false,
-   "partidos_usados": 4284
+   "partidos_usados": 4279
   },
   "Serie A": {
    "n": 373,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.9599,
-   "logloss_modelo": 0.9599,
-   "logloss_mercado": 0.9479,
-   "logloss_modelo_mismos": 0.9599,
-   "logloss_combinado": 0.948,
-   "peso_modelo": 0.04,
+   "logloss_modelo_todos": 0.9634,
+   "logloss_modelo": 0.9634,
+   "logloss_mercado": 0.9506,
+   "logloss_modelo_mismos": 0.9634,
+   "logloss_combinado": 0.9507,
+   "peso_modelo": 0.029,
    "n_con_cuotas": 373,
    "apuestas_valor": 0,
    "roi_valor": null,
@@ -1350,55 +1356,55 @@
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.08,
-     "real": 0.0,
-     "n": 21
+     "esperado": 0.081,
+     "real": 0.083,
+     "n": 24
     },
     {
      "rango": "10-20%",
-     "esperado": 0.156,
-     "real": 0.148,
-     "n": 162
+     "esperado": 0.158,
+     "real": 0.143,
+     "n": 161
     },
     {
      "rango": "20-30%",
      "esperado": 0.259,
-     "real": 0.234,
-     "n": 427
+     "real": 0.231,
+     "n": 424
     },
     {
      "rango": "30-40%",
-     "esperado": 0.339,
-     "real": 0.338,
-     "n": 204
+     "esperado": 0.34,
+     "real": 0.344,
+     "n": 209
     },
     {
      "rango": "40-50%",
-     "esperado": 0.448,
-     "real": 0.438,
-     "n": 112
+     "esperado": 0.45,
+     "real": 0.427,
+     "n": 110
     },
     {
      "rango": "50-60%",
-     "esperado": 0.546,
-     "real": 0.598,
-     "n": 107
+     "esperado": 0.547,
+     "real": 0.613,
+     "n": 106
     },
     {
      "rango": "60-70%",
      "esperado": 0.645,
-     "real": 0.778,
-     "n": 63
+     "real": 0.787,
+     "n": 61
     },
     {
      "rango": "70-80%",
-     "esperado": 0.726,
-     "real": 0.8,
-     "n": 20
+     "esperado": 0.728,
+     "real": 0.762,
+     "n": 21
     },
     {
      "rango": "80-90%",
-     "esperado": 0.854,
+     "esperado": 0.861,
      "real": 0.667,
      "n": 3
     },
@@ -1411,73 +1417,73 @@
    ],
    "xi": 0.0035,
    "peso_aprendido": true,
-   "partidos_usados": 748
+   "partidos_usados": 744
   },
   "Turquía": {
-   "n": 294,
+   "n": 295,
    "nota": "logloss_modelo y logloss_mercado se miden en los MISMOS partidos (n_con_cuotas). logloss_modelo_todos usa todos (n).",
-   "logloss_modelo_todos": 0.9765,
-   "logloss_modelo": 0.9765,
-   "logloss_mercado": 0.9404,
-   "logloss_modelo_mismos": 0.9765,
-   "logloss_combinado": 0.9404,
+   "logloss_modelo_todos": 0.9748,
+   "logloss_modelo": 0.9748,
+   "logloss_mercado": 0.9389,
+   "logloss_modelo_mismos": 0.9748,
+   "logloss_combinado": 0.9389,
    "peso_modelo": 0.0,
-   "n_con_cuotas": 294,
+   "n_con_cuotas": 295,
    "apuestas_valor": 0,
    "roi_valor": null,
    "roi_ic95": null,
    "calibracion": [
     {
      "rango": "0-10%",
-     "esperado": 0.077,
-     "real": 0.087,
-     "n": 23
+     "esperado": 0.078,
+     "real": 0.083,
+     "n": 24
     },
     {
      "rango": "10-20%",
-     "esperado": 0.158,
-     "real": 0.158,
-     "n": 114
+     "esperado": 0.159,
+     "real": 0.153,
+     "n": 118
     },
     {
      "rango": "20-30%",
-     "esperado": 0.254,
-     "real": 0.234,
+     "esperado": 0.256,
+     "real": 0.24,
      "n": 342
     },
     {
      "rango": "30-40%",
-     "esperado": 0.34,
-     "real": 0.314,
-     "n": 156
+     "esperado": 0.339,
+     "real": 0.32,
+     "n": 150
     },
     {
      "rango": "40-50%",
-     "esperado": 0.445,
-     "real": 0.5,
-     "n": 112
+     "esperado": 0.447,
+     "real": 0.483,
+     "n": 118
     },
     {
      "rango": "50-60%",
-     "esperado": 0.546,
-     "real": 0.652,
-     "n": 66
+     "esperado": 0.549,
+     "real": 0.641,
+     "n": 64
     },
     {
      "rango": "60-70%",
-     "esperado": 0.65,
-     "real": 0.694,
-     "n": 36
+     "esperado": 0.656,
+     "real": 0.684,
+     "n": 38
     },
     {
      "rango": "70-80%",
-     "esperado": 0.742,
-     "real": 0.6,
-     "n": 30
+     "esperado": 0.745,
+     "real": 0.643,
+     "n": 28
     },
     {
      "rango": "80-90%",
-     "esperado": 0.832,
+     "esperado": 0.827,
      "real": 1.0,
      "n": 3
     },
@@ -1611,16 +1617,16 @@
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 277,
+      "n": 276,
       "prometido": 0.55,
-      "real": 0.552
+      "real": 0.554
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 305,
+      "n": 306,
       "prometido": 0.65,
-      "real": 0.652
+      "real": 0.65
      },
      {
       "desde": 0.7,
@@ -1642,66 +1648,66 @@
   },
   "Bélgica": {
    "corners_local": {
-    "n": 1120,
-    "brier": 0.2154,
-    "brier_sin_modelo": 0.2233,
+    "n": 1048,
+    "brier": 0.2176,
+    "brier_sin_modelo": 0.2248,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 298,
-      "prometido": 0.551,
-      "real": 0.564
+      "n": 277,
+      "prometido": 0.55,
+      "real": 0.56
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 308,
+      "n": 292,
       "prometido": 0.649,
-      "real": 0.623
+      "real": 0.62
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 273,
+      "n": 255,
       "prometido": 0.748,
-      "real": 0.711
+      "real": 0.702
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 241,
+      "n": 224,
       "prometido": 0.86,
-      "real": 0.809
+      "real": 0.808
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1120,
-    "brier": 0.2385,
-    "brier_sin_modelo": 0.232,
+    "n": 1048,
+    "brier": 0.2388,
+    "brier_sin_modelo": 0.2327,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 448,
+      "n": 418,
       "prometido": 0.552,
-      "real": 0.545
+      "real": 0.536
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 357,
+      "n": 330,
       "prometido": 0.651,
-      "real": 0.613
+      "real": 0.618
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 245,
+      "n": 230,
       "prometido": 0.744,
-      "real": 0.669
+      "real": 0.665
      },
      {
       "desde": 0.8,
@@ -1714,73 +1720,73 @@
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1120,
-    "brier": 0.2129,
-    "brier_sin_modelo": 0.217,
+    "n": 1048,
+    "brier": 0.2099,
+    "brier_sin_modelo": 0.2159,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 278,
-      "prometido": 0.547,
-      "real": 0.529
+      "n": 258,
+      "prometido": 0.546,
+      "real": 0.527
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 286,
-      "prometido": 0.651,
-      "real": 0.619
+      "n": 269,
+      "prometido": 0.65,
+      "real": 0.625
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 269,
+      "n": 252,
       "prometido": 0.746,
-      "real": 0.706
+      "real": 0.714
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 287,
+      "n": 269,
       "prometido": 0.862,
-      "real": 0.798
+      "real": 0.807
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1120,
-    "brier": 0.2152,
-    "brier_sin_modelo": 0.2144,
+    "n": 1048,
+    "brier": 0.2154,
+    "brier_sin_modelo": 0.2141,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 300,
+      "n": 280,
       "prometido": 0.547,
-      "real": 0.533
+      "real": 0.539
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 327,
+      "n": 307,
       "prometido": 0.655,
-      "real": 0.654
+      "real": 0.651
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 277,
+      "n": 260,
       "prometido": 0.745,
-      "real": 0.711
+      "real": 0.708
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 216,
-      "prometido": 0.844,
-      "real": 0.806
+      "n": 201,
+      "prometido": 0.845,
+      "real": 0.811
      }
     ],
     "respaldado": false
@@ -1788,145 +1794,145 @@
   },
   "Championship": {
    "corners_local": {
-    "n": 1996,
-    "brier": 0.221,
-    "brier_sin_modelo": 0.2279,
+    "n": 1948,
+    "brier": 0.2199,
+    "brier_sin_modelo": 0.2269,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 534,
-      "prometido": 0.549,
-      "real": 0.521
+      "n": 512,
+      "prometido": 0.548,
+      "real": 0.533
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 535,
+      "n": 533,
       "prometido": 0.65,
-      "real": 0.626
+      "real": 0.619
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 464,
-      "prometido": 0.749,
-      "real": 0.681
+      "n": 454,
+      "prometido": 0.751,
+      "real": 0.685
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 463,
-      "prometido": 0.865,
-      "real": 0.782
+      "n": 449,
+      "prometido": 0.867,
+      "real": 0.788
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1996,
+    "n": 1948,
     "brier": 0.2419,
-    "brier_sin_modelo": 0.2385,
+    "brier_sin_modelo": 0.2384,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
       "n": 776,
-      "prometido": 0.549,
-      "real": 0.527
+      "prometido": 0.55,
+      "real": 0.532
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 741,
-      "prometido": 0.646,
-      "real": 0.598
+      "n": 699,
+      "prometido": 0.648,
+      "real": 0.592
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 415,
+      "n": 411,
       "prometido": 0.74,
       "real": 0.655
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 64,
-      "prometido": 0.836,
-      "real": 0.797
+      "n": 62,
+      "prometido": 0.837,
+      "real": 0.79
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1996,
-    "brier": 0.2148,
-    "brier_sin_modelo": 0.2186,
+    "n": 1948,
+    "brier": 0.2143,
+    "brier_sin_modelo": 0.2188,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 510,
+      "n": 499,
       "prometido": 0.548,
-      "real": 0.535
+      "real": 0.521
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 535,
+      "n": 512,
       "prometido": 0.651,
-      "real": 0.622
+      "real": 0.627
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 483,
-      "prometido": 0.748,
-      "real": 0.706
+      "n": 477,
+      "prometido": 0.747,
+      "real": 0.704
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 468,
+      "n": 460,
       "prometido": 0.857,
-      "real": 0.803
+      "real": 0.802
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1996,
-    "brier": 0.2114,
-    "brier_sin_modelo": 0.2106,
+    "n": 1948,
+    "brier": 0.2105,
+    "brier_sin_modelo": 0.2109,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 497,
+      "n": 486,
       "prometido": 0.55,
-      "real": 0.539
+      "real": 0.537
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 506,
-      "prometido": 0.651,
-      "real": 0.623
+      "n": 491,
+      "prometido": 0.65,
+      "real": 0.627
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 547,
-      "prometido": 0.749,
+      "n": 537,
+      "prometido": 0.748,
       "real": 0.711
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 446,
-      "prometido": 0.857,
-      "real": 0.818
+      "n": 434,
+      "prometido": 0.856,
+      "real": 0.82
      }
     ],
     "respaldado": false
@@ -2080,145 +2086,145 @@
   },
   "Escocia": {
    "corners_local": {
-    "n": 936,
-    "brier": 0.2191,
-    "brier_sin_modelo": 0.2265,
+    "n": 888,
+    "brier": 0.2206,
+    "brier_sin_modelo": 0.2281,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 237,
-      "prometido": 0.55,
-      "real": 0.549
+      "n": 221,
+      "prometido": 0.549,
+      "real": 0.561
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 225,
-      "prometido": 0.649,
-      "real": 0.587
+      "n": 214,
+      "prometido": 0.648,
+      "real": 0.575
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 217,
-      "prometido": 0.748,
-      "real": 0.687
+      "n": 205,
+      "prometido": 0.747,
+      "real": 0.688
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 257,
+      "n": 248,
       "prometido": 0.874,
-      "real": 0.794
+      "real": 0.782
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 936,
-    "brier": 0.2268,
-    "brier_sin_modelo": 0.2286,
+    "n": 888,
+    "brier": 0.2287,
+    "brier_sin_modelo": 0.2298,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 356,
+      "n": 339,
       "prometido": 0.549,
-      "real": 0.548
+      "real": 0.543
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 318,
+      "n": 296,
+      "prometido": 0.646,
+      "real": 0.635
+     },
+     {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 199,
+      "prometido": 0.74,
+      "real": 0.714
+     },
+     {
+      "desde": 0.8,
+      "hasta": 1.0,
+      "n": 54,
+      "prometido": 0.835,
+      "real": 0.778
+     }
+    ],
+    "respaldado": true
+   },
+   "corners_visita": {
+    "n": 888,
+    "brier": 0.2054,
+    "brier_sin_modelo": 0.214,
+    "tramos": [
+     {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 213,
+      "prometido": 0.552,
+      "real": 0.484
+     },
+     {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 207,
       "prometido": 0.646,
       "real": 0.638
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 205,
-      "prometido": 0.741,
-      "real": 0.727
+      "n": 215,
+      "prometido": 0.749,
+      "real": 0.716
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 57,
-      "prometido": 0.834,
-      "real": 0.772
-     }
-    ],
-    "respaldado": true
-   },
-   "corners_visita": {
-    "n": 936,
-    "brier": 0.2026,
-    "brier_sin_modelo": 0.2133,
-    "tramos": [
-     {
-      "desde": 0.5,
-      "hasta": 0.6,
-      "n": 225,
-      "prometido": 0.553,
-      "real": 0.484
-     },
-     {
-      "desde": 0.6,
-      "hasta": 0.7,
-      "n": 219,
-      "prometido": 0.647,
-      "real": 0.635
-     },
-     {
-      "desde": 0.7,
-      "hasta": 0.8,
-      "n": 225,
-      "prometido": 0.75,
-      "real": 0.729
-     },
-     {
-      "desde": 0.8,
-      "hasta": 1.0,
-      "n": 267,
+      "n": 253,
       "prometido": 0.873,
-      "real": 0.835
+      "real": 0.83
      }
     ],
-    "respaldado": true
+    "respaldado": false
    },
    "tarjetas_total": {
-    "n": 936,
+    "n": 888,
     "brier": 0.2145,
-    "brier_sin_modelo": 0.2113,
+    "brier_sin_modelo": 0.2102,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 225,
-      "prometido": 0.546,
-      "real": 0.52
+      "n": 215,
+      "prometido": 0.547,
+      "real": 0.526
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 256,
+      "n": 240,
       "prometido": 0.653,
-      "real": 0.68
+      "real": 0.688
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 247,
+      "n": 236,
       "prometido": 0.746,
-      "real": 0.713
+      "real": 0.712
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 208,
-      "prometido": 0.851,
-      "real": 0.779
+      "n": 197,
+      "prometido": 0.852,
+      "real": 0.772
      }
     ],
     "respaldado": false
@@ -2226,145 +2232,145 @@
   },
   "LaLiga": {
    "corners_local": {
-    "n": 1376,
-    "brier": 0.2229,
-    "brier_sin_modelo": 0.2271,
+    "n": 1380,
+    "brier": 0.2236,
+    "brier_sin_modelo": 0.2272,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 355,
+      "n": 356,
       "prometido": 0.551,
-      "real": 0.541
+      "real": 0.542
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 343,
+      "n": 347,
       "prometido": 0.646,
-      "real": 0.598
+      "real": 0.597
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 324,
+      "n": 321,
       "prometido": 0.747,
-      "real": 0.679
+      "real": 0.673
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 354,
+      "n": 356,
       "prometido": 0.87,
-      "real": 0.78
+      "real": 0.778
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1376,
-    "brier": 0.2221,
-    "brier_sin_modelo": 0.2331,
+    "n": 1380,
+    "brier": 0.2232,
+    "brier_sin_modelo": 0.2334,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 474,
+      "n": 473,
       "prometido": 0.548,
-      "real": 0.561
+      "real": 0.558
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 434,
-      "prometido": 0.648,
+      "n": 440,
+      "prometido": 0.647,
       "real": 0.65
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 304,
-      "prometido": 0.745,
-      "real": 0.714
+      "n": 306,
+      "prometido": 0.746,
+      "real": 0.709
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 164,
-      "prometido": 0.851,
-      "real": 0.793
+      "n": 161,
+      "prometido": 0.852,
+      "real": 0.783
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1376,
-    "brier": 0.2038,
-    "brier_sin_modelo": 0.2206,
+    "n": 1380,
+    "brier": 0.2047,
+    "brier_sin_modelo": 0.2208,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
       "n": 342,
       "prometido": 0.55,
-      "real": 0.506
+      "real": 0.509
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 340,
+      "n": 343,
       "prometido": 0.651,
       "real": 0.697
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 332,
-      "prometido": 0.747,
-      "real": 0.69
+      "n": 337,
+      "prometido": 0.748,
+      "real": 0.694
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 362,
-      "prometido": 0.868,
-      "real": 0.837
+      "n": 358,
+      "prometido": 0.869,
+      "real": 0.83
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1376,
+    "n": 1380,
     "brier": 0.2127,
     "brier_sin_modelo": 0.2117,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 397,
+      "n": 395,
       "prometido": 0.551,
-      "real": 0.564
+      "real": 0.562
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 377,
+      "n": 383,
       "prometido": 0.648,
       "real": 0.637
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 367,
-      "prometido": 0.748,
+      "n": 368,
+      "prometido": 0.749,
       "real": 0.717
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 235,
-      "prometido": 0.85,
-      "real": 0.83
+      "n": 234,
+      "prometido": 0.851,
+      "real": 0.829
      }
     ],
     "respaldado": false
@@ -2372,145 +2378,145 @@
   },
   "Ligue 1": {
    "corners_local": {
-    "n": 1084,
-    "brier": 0.2184,
-    "brier_sin_modelo": 0.2286,
+    "n": 1012,
+    "brier": 0.218,
+    "brier_sin_modelo": 0.2283,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 296,
+      "n": 279,
       "prometido": 0.551,
-      "real": 0.53
+      "real": 0.541
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 266,
+      "n": 247,
       "prometido": 0.649,
-      "real": 0.65
+      "real": 0.656
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 256,
+      "n": 238,
       "prometido": 0.746,
-      "real": 0.668
+      "real": 0.664
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 266,
+      "n": 248,
       "prometido": 0.868,
-      "real": 0.805
+      "real": 0.806
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1084,
-    "brier": 0.2307,
-    "brier_sin_modelo": 0.2268,
+    "n": 1012,
+    "brier": 0.2247,
+    "brier_sin_modelo": 0.2233,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 395,
+      "n": 368,
       "prometido": 0.548,
-      "real": 0.549
+      "real": 0.554
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 336,
+      "n": 312,
       "prometido": 0.648,
-      "real": 0.613
+      "real": 0.622
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 242,
-      "prometido": 0.745,
-      "real": 0.686
+      "n": 227,
+      "prometido": 0.744,
+      "real": 0.705
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 111,
+      "n": 105,
       "prometido": 0.836,
-      "real": 0.775
+      "real": 0.8
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1084,
-    "brier": 0.2188,
-    "brier_sin_modelo": 0.2259,
+    "n": 1012,
+    "brier": 0.2182,
+    "brier_sin_modelo": 0.2255,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 280,
+      "n": 263,
       "prometido": 0.55,
-      "real": 0.496
+      "real": 0.506
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 277,
-      "prometido": 0.648,
-      "real": 0.625
-     },
-     {
-      "desde": 0.7,
-      "hasta": 0.8,
-      "n": 253,
-      "prometido": 0.749,
-      "real": 0.708
-     },
-     {
-      "desde": 0.8,
-      "hasta": 1.0,
-      "n": 274,
-      "prometido": 0.867,
-      "real": 0.777
-     }
-    ],
-    "respaldado": false
-   },
-   "tarjetas_total": {
-    "n": 1084,
-    "brier": 0.1911,
-    "brier_sin_modelo": 0.1983,
-    "tramos": [
-     {
-      "desde": 0.5,
-      "hasta": 0.6,
-      "n": 270,
-      "prometido": 0.551,
-      "real": 0.567
-     },
-     {
-      "desde": 0.6,
-      "hasta": 0.7,
-      "n": 276,
+      "n": 257,
       "prometido": 0.648,
       "real": 0.623
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 300,
-      "prometido": 0.751,
-      "real": 0.79
+      "n": 237,
+      "prometido": 0.748,
+      "real": 0.709
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 238,
+      "n": 255,
+      "prometido": 0.866,
+      "real": 0.78
+     }
+    ],
+    "respaldado": false
+   },
+   "tarjetas_total": {
+    "n": 1012,
+    "brier": 0.1891,
+    "brier_sin_modelo": 0.1968,
+    "tramos": [
+     {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 252,
+      "prometido": 0.551,
+      "real": 0.567
+     },
+     {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 259,
+      "prometido": 0.648,
+      "real": 0.622
+     },
+     {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 278,
+      "prometido": 0.751,
+      "real": 0.784
+     },
+     {
+      "desde": 0.8,
+      "hasta": 1.0,
+      "n": 223,
       "prometido": 0.859,
-      "real": 0.866
+      "real": 0.883
      }
     ],
     "respaldado": true
@@ -2518,145 +2524,145 @@
   },
   "Portugal": {
    "corners_local": {
-    "n": 1140,
-    "brier": 0.2007,
+    "n": 1148,
+    "brier": 0.2002,
     "brier_sin_modelo": 0.226,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 254,
-      "prometido": 0.548,
-      "real": 0.496
+      "n": 259,
+      "prometido": 0.549,
+      "real": 0.483
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 264,
-      "prometido": 0.648,
-      "real": 0.621
+      "n": 261,
+      "prometido": 0.649,
+      "real": 0.628
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 243,
-      "prometido": 0.748,
-      "real": 0.671
+      "n": 246,
+      "prometido": 0.749,
+      "real": 0.675
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 379,
-      "prometido": 0.885,
-      "real": 0.844
+      "n": 382,
+      "prometido": 0.886,
+      "real": 0.848
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1140,
-    "brier": 0.2315,
-    "brier_sin_modelo": 0.2256,
+    "n": 1148,
+    "brier": 0.2325,
+    "brier_sin_modelo": 0.2257,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 360,
-      "prometido": 0.546,
-      "real": 0.486
+      "n": 364,
+      "prometido": 0.547,
+      "real": 0.5
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 343,
+      "n": 344,
       "prometido": 0.648,
-      "real": 0.612
+      "real": 0.625
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 254,
-      "prometido": 0.746,
-      "real": 0.677
+      "n": 255,
+      "prometido": 0.747,
+      "real": 0.655
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 183,
+      "n": 185,
       "prometido": 0.848,
-      "real": 0.765
+      "real": 0.762
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1140,
-    "brier": 0.2038,
-    "brier_sin_modelo": 0.229,
+    "n": 1148,
+    "brier": 0.2037,
+    "brier_sin_modelo": 0.2285,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 258,
+      "n": 261,
       "prometido": 0.549,
-      "real": 0.585
+      "real": 0.575
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 256,
-      "prometido": 0.652,
-      "real": 0.578
+      "n": 255,
+      "prometido": 0.651,
+      "real": 0.58
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 252,
-      "prometido": 0.75,
-      "real": 0.734
+      "n": 257,
+      "prometido": 0.749,
+      "real": 0.728
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 374,
-      "prometido": 0.885,
+      "n": 375,
+      "prometido": 0.884,
       "real": 0.816
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1140,
-    "brier": 0.2112,
-    "brier_sin_modelo": 0.2043,
+    "n": 1148,
+    "brier": 0.2107,
+    "brier_sin_modelo": 0.2038,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 342,
+      "n": 348,
       "prometido": 0.547,
-      "real": 0.547
+      "real": 0.534
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 305,
+      "n": 301,
       "prometido": 0.647,
-      "real": 0.607
+      "real": 0.611
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 217,
-      "prometido": 0.749,
-      "real": 0.696
+      "n": 220,
+      "prometido": 0.748,
+      "real": 0.7
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 276,
+      "n": 279,
       "prometido": 0.858,
-      "real": 0.841
+      "real": 0.842
      }
     ],
     "respaldado": false
@@ -2664,145 +2670,145 @@
   },
   "Premier League": {
    "corners_local": {
-    "n": 1412,
-    "brier": 0.2182,
-    "brier_sin_modelo": 0.2277,
+    "n": 1332,
+    "brier": 0.2205,
+    "brier_sin_modelo": 0.2284,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 377,
-      "prometido": 0.55,
-      "real": 0.562
+      "n": 354,
+      "prometido": 0.549,
+      "real": 0.565
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 374,
-      "prometido": 0.649,
-      "real": 0.61
+      "n": 356,
+      "prometido": 0.65,
+      "real": 0.615
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 329,
+      "n": 303,
       "prometido": 0.752,
-      "real": 0.693
+      "real": 0.673
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 332,
-      "prometido": 0.868,
-      "real": 0.801
+      "n": 319,
+      "prometido": 0.867,
+      "real": 0.796
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1412,
-    "brier": 0.2397,
-    "brier_sin_modelo": 0.2325,
+    "n": 1332,
+    "brier": 0.2403,
+    "brier_sin_modelo": 0.2335,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 528,
-      "prometido": 0.549,
-      "real": 0.549
+      "n": 506,
+      "prometido": 0.55,
+      "real": 0.551
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 492,
-      "prometido": 0.646,
-      "real": 0.608
+      "n": 458,
+      "prometido": 0.648,
+      "real": 0.596
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 306,
+      "n": 287,
       "prometido": 0.741,
-      "real": 0.667
+      "real": 0.672
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 86,
-      "prometido": 0.839,
-      "real": 0.686
+      "n": 81,
+      "prometido": 0.841,
+      "real": 0.704
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1412,
-    "brier": 0.2138,
-    "brier_sin_modelo": 0.2182,
+    "n": 1332,
+    "brier": 0.2144,
+    "brier_sin_modelo": 0.2179,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 359,
+      "n": 338,
       "prometido": 0.548,
-      "real": 0.535
+      "real": 0.547
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 340,
-      "prometido": 0.652,
-      "real": 0.618
+      "n": 313,
+      "prometido": 0.65,
+      "real": 0.613
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 325,
-      "prometido": 0.747,
-      "real": 0.662
+      "n": 316,
+      "prometido": 0.746,
+      "real": 0.658
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 388,
+      "n": 365,
       "prometido": 0.868,
-      "real": 0.82
+      "real": 0.819
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1412,
-    "brier": 0.2111,
-    "brier_sin_modelo": 0.2103,
+    "n": 1332,
+    "brier": 0.2106,
+    "brier_sin_modelo": 0.2109,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 345,
-      "prometido": 0.547,
-      "real": 0.58
+      "n": 329,
+      "prometido": 0.548,
+      "real": 0.593
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 369,
+      "n": 348,
       "prometido": 0.652,
-      "real": 0.631
+      "real": 0.621
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 374,
-      "prometido": 0.747,
-      "real": 0.746
+      "n": 356,
+      "prometido": 0.749,
+      "real": 0.753
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 324,
-      "prometido": 0.855,
-      "real": 0.781
+      "n": 299,
+      "prometido": 0.856,
+      "real": 0.783
      }
     ],
     "respaldado": false
@@ -2810,145 +2816,145 @@
   },
   "Serie A": {
    "corners_local": {
-    "n": 1412,
-    "brier": 0.2224,
-    "brier_sin_modelo": 0.2316,
+    "n": 1416,
+    "brier": 0.223,
+    "brier_sin_modelo": 0.2314,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 378,
-      "prometido": 0.552,
-      "real": 0.511
+      "n": 373,
+      "prometido": 0.551,
+      "real": 0.491
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 364,
+      "n": 377,
       "prometido": 0.648,
-      "real": 0.593
-     },
-     {
-      "desde": 0.7,
-      "hasta": 0.8,
-      "n": 327,
-      "prometido": 0.749,
-      "real": 0.679
-     },
-     {
-      "desde": 0.8,
-      "hasta": 1.0,
-      "n": 343,
-      "prometido": 0.867,
-      "real": 0.784
-     }
-    ],
-    "respaldado": false
-   },
-   "corners_total": {
-    "n": 1412,
-    "brier": 0.2244,
-    "brier_sin_modelo": 0.2258,
-    "tramos": [
-     {
-      "desde": 0.5,
-      "hasta": 0.6,
-      "n": 463,
-      "prometido": 0.549,
-      "real": 0.542
-     },
-     {
-      "desde": 0.6,
-      "hasta": 0.7,
-      "n": 382,
-      "prometido": 0.651,
       "real": 0.61
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 344,
-      "prometido": 0.752,
-      "real": 0.701
-     },
-     {
-      "desde": 0.8,
-      "hasta": 1.0,
-      "n": 223,
-      "prometido": 0.848,
-      "real": 0.798
-     }
-    ],
-    "respaldado": false
-   },
-   "corners_visita": {
-    "n": 1412,
-    "brier": 0.2187,
-    "brier_sin_modelo": 0.2266,
-    "tramos": [
-     {
-      "desde": 0.5,
-      "hasta": 0.6,
-      "n": 358,
-      "prometido": 0.549,
-      "real": 0.559
-     },
-     {
-      "desde": 0.6,
-      "hasta": 0.7,
-      "n": 351,
-      "prometido": 0.648,
-      "real": 0.615
-     },
-     {
-      "desde": 0.7,
-      "hasta": 0.8,
-      "n": 357,
-      "prometido": 0.748,
-      "real": 0.695
+      "n": 320,
+      "prometido": 0.749,
+      "real": 0.669
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
       "n": 346,
       "prometido": 0.867,
-      "real": 0.78
+      "real": 0.786
      }
     ],
     "respaldado": false
    },
-   "tarjetas_total": {
-    "n": 1412,
-    "brier": 0.2024,
-    "brier_sin_modelo": 0.205,
+   "corners_total": {
+    "n": 1416,
+    "brier": 0.2246,
+    "brier_sin_modelo": 0.2256,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 343,
-      "prometido": 0.549,
-      "real": 0.571
+      "n": 453,
+      "prometido": 0.548,
+      "real": 0.534
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 364,
-      "prometido": 0.652,
-      "real": 0.651
+      "n": 382,
+      "prometido": 0.649,
+      "real": 0.613
+     },
+     {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 355,
+      "prometido": 0.751,
+      "real": 0.704
+     },
+     {
+      "desde": 0.8,
+      "hasta": 1.0,
+      "n": 226,
+      "prometido": 0.849,
+      "real": 0.774
+     }
+    ],
+    "respaldado": false
+   },
+   "corners_visita": {
+    "n": 1416,
+    "brier": 0.2185,
+    "brier_sin_modelo": 0.2264,
+    "tramos": [
+     {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 356,
+      "prometido": 0.549,
+      "real": 0.534
+     },
+     {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 359,
+      "prometido": 0.648,
+      "real": 0.621
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
       "n": 351,
-      "prometido": 0.748,
-      "real": 0.721
+      "prometido": 0.749,
+      "real": 0.692
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 354,
+      "n": 350,
+      "prometido": 0.866,
+      "real": 0.786
+     }
+    ],
+    "respaldado": false
+   },
+   "tarjetas_total": {
+    "n": 1416,
+    "brier": 0.2016,
+    "brier_sin_modelo": 0.2047,
+    "tramos": [
+     {
+      "desde": 0.5,
+      "hasta": 0.6,
+      "n": 344,
+      "prometido": 0.548,
+      "real": 0.584
+     },
+     {
+      "desde": 0.6,
+      "hasta": 0.7,
+      "n": 363,
+      "prometido": 0.652,
+      "real": 0.642
+     },
+     {
+      "desde": 0.7,
+      "hasta": 0.8,
+      "n": 351,
+      "prometido": 0.747,
+      "real": 0.726
+     },
+     {
+      "desde": 0.8,
+      "hasta": 1.0,
+      "n": 358,
       "prometido": 0.863,
-      "real": 0.833
+      "real": 0.838
      }
     ],
     "respaldado": true
@@ -2956,145 +2962,145 @@
   },
   "Turquía": {
    "corners_local": {
-    "n": 1056,
-    "brier": 0.2268,
-    "brier_sin_modelo": 0.2316,
+    "n": 1060,
+    "brier": 0.2269,
+    "brier_sin_modelo": 0.2317,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 296,
-      "prometido": 0.549,
-      "real": 0.527
+      "n": 300,
+      "prometido": 0.55,
+      "real": 0.543
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
       "n": 278,
-      "prometido": 0.648,
-      "real": 0.619
+      "prometido": 0.649,
+      "real": 0.626
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
       "n": 265,
       "prometido": 0.746,
-      "real": 0.664
+      "real": 0.645
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
       "n": 217,
       "prometido": 0.859,
-      "real": 0.765
+      "real": 0.77
      }
     ],
     "respaldado": false
    },
    "corners_total": {
-    "n": 1056,
-    "brier": 0.2369,
-    "brier_sin_modelo": 0.2302,
+    "n": 1060,
+    "brier": 0.237,
+    "brier_sin_modelo": 0.23,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 364,
+      "n": 366,
       "prometido": 0.548,
-      "real": 0.547
+      "real": 0.544
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 342,
+      "n": 351,
       "prometido": 0.645,
-      "real": 0.588
+      "real": 0.595
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 240,
-      "prometido": 0.743,
-      "real": 0.671
+      "n": 236,
+      "prometido": 0.745,
+      "real": 0.674
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 110,
-      "prometido": 0.844,
-      "real": 0.764
+      "n": 107,
+      "prometido": 0.845,
+      "real": 0.757
      }
     ],
     "respaldado": false
    },
    "corners_visita": {
-    "n": 1056,
-    "brier": 0.2208,
-    "brier_sin_modelo": 0.2241,
+    "n": 1060,
+    "brier": 0.2206,
+    "brier_sin_modelo": 0.2244,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 273,
-      "prometido": 0.55,
-      "real": 0.546
+      "n": 282,
+      "prometido": 0.551,
+      "real": 0.543
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 283,
-      "prometido": 0.651,
-      "real": 0.618
+      "n": 278,
+      "prometido": 0.653,
+      "real": 0.626
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 280,
+      "n": 276,
       "prometido": 0.749,
-      "real": 0.711
+      "real": 0.696
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 220,
+      "n": 224,
       "prometido": 0.858,
-      "real": 0.768
+      "real": 0.777
      }
     ],
     "respaldado": false
    },
    "tarjetas_total": {
-    "n": 1056,
-    "brier": 0.2166,
-    "brier_sin_modelo": 0.2169,
+    "n": 1060,
+    "brier": 0.2169,
+    "brier_sin_modelo": 0.2167,
     "tramos": [
      {
       "desde": 0.5,
       "hasta": 0.6,
-      "n": 325,
+      "n": 322,
       "prometido": 0.552,
-      "real": 0.523
+      "real": 0.519
      },
      {
       "desde": 0.6,
       "hasta": 0.7,
-      "n": 294,
-      "prometido": 0.648,
-      "real": 0.66
+      "n": 297,
+      "prometido": 0.647,
+      "real": 0.657
      },
      {
       "desde": 0.7,
       "hasta": 0.8,
-      "n": 260,
-      "prometido": 0.747,
-      "real": 0.727
+      "n": 266,
+      "prometido": 0.748,
+      "real": 0.722
      },
      {
       "desde": 0.8,
       "hasta": 1.0,
-      "n": 177,
-      "prometido": 0.849,
-      "real": 0.791
+      "n": 175,
+      "prometido": 0.85,
+      "real": 0.8
      }
     ],
     "respaldado": false
