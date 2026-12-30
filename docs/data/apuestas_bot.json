@@ -1332,9 +1332,9 @@
    "prob": 0.421,
    "ev": 0.07,
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-1",
+   "ganancia": -1.0,
    "creada": "2026-12-28T00:56-05:00"
   },
   {
@@ -1376,9 +1376,9 @@
    "prob": 0.441,
    "ev": 0.063,
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "0-0",
+   "ganancia": 1.41,
    "creada": "2026-12-28T16:23-05:00"
   },
   {
@@ -1437,9 +1437,9 @@
    "prob": 0.564,
    "ev": 0.072,
    "stake": 2.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "0-5",
+   "ganancia": -2.0,
    "creada": "2026-12-29T13:33-05:00"
   },
   {
@@ -1464,33 +1464,33 @@
    "betplay_nombre": "Swansea City - Queens Park Rangers",
    "veredicto_detector": "sin datos suficientes",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "2-2",
+   "ganancia": -1.0,
    "creada": "2026-12-29T13:33-05:00"
   }
  ],
  "resumen": {
-  "bankroll": 93.83,
-  "ganancia": -6.17,
-  "roi": -0.0839,
-  "cerradas": 59,
-  "ganadas": 22,
-  "pendientes": 6,
+  "bankroll": 91.24,
+  "ganancia": -8.76,
+  "roi": -0.1116,
+  "cerradas": 63,
+  "ganadas": 23,
+  "pendientes": 2,
   "por_origen": {
    "modelo": {
-    "ganancia": -2.03,
-    "roi": -0.0489,
-    "cerradas": 27,
-    "ganadas": 11,
-    "pendientes": 4
+    "ganancia": -3.62,
+    "roi": -0.0796,
+    "cerradas": 30,
+    "ganadas": 12,
+    "pendientes": 1
    },
    "error_precio": {
-    "ganancia": -4.14,
-    "roi": -0.1294,
-    "cerradas": 32,
+    "ganancia": -5.14,
+    "roi": -0.1558,
+    "cerradas": 33,
     "ganadas": 11,
-    "pendientes": 2
+    "pendientes": 1
    }
   },
   "alerta_sin_liquidar": []
