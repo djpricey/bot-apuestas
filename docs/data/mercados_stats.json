@@ -1,8 +1,35 @@
 {
- "actualizado": "2026-12-30T16:40-05:00",
- "revisados": 6,
+ "actualizado": "2026-12-31T00:56-05:00",
+ "revisados": 33,
  "nota": "SIN CALIBRAR: candidatos por estadísticas (casa/fuera, últimos 10). No son picks hasta probar el modelo contra resultados pasados.",
  "candidatos": [
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League One",
+   "partido": "Barnsley - Notts County",
+   "mercado": "Total de Tiros de Esquina a favor de Barnsley",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.54,
+   "esperado": 7.54,
+   "prob": 0.805,
+   "cuota_minima": 1.29,
+   "ventaja": 0.24,
+   "kelly": 0.445,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.7,
+     "corners_contra": 6.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.0,
+     "corners_contra": 6.33,
+     "n": 9
+    }
+   }
+  },
   {
    "inicio": "2026-12-31 03:00",
    "liga": "A-League",
@@ -27,6 +54,195 @@
      "tiros_puerta": 2.75,
      "tiros_puerta_contra": 4.75,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "York City - Salford City FC",
+   "mercado": "Total de Tiros de Esquina a favor de York City",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.98,
+   "esperado": 6.78,
+   "prob": 0.615,
+   "cuota_minima": 1.69,
+   "ventaja": 0.217,
+   "kelly": 0.222,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.8,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.1,
+     "corners_contra": 7.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Birmingham - Portsmouth",
+   "mercado": "Total de tiros a puerta por parte de Birmingham (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.44,
+   "esperado": 3.49,
+   "prob": 0.842,
+   "cuota_minima": 1.24,
+   "ventaja": 0.212,
+   "kelly": 0.482,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 1.9,
+     "tiros_puerta_contra": 2.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Wrexham - Bolton",
+   "mercado": "Total de tiros a puerta por parte de Wrexham (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.44,
+   "esperado": 3.55,
+   "prob": 0.834,
+   "cuota_minima": 1.25,
+   "ventaja": 0.2,
+   "kelly": 0.455,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 3.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.1,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 09:00",
+   "liga": "Arabia Saudita",
+   "partido": "Neom SC - Al Ahli Jeddah",
+   "mercado": "Total de Tiros de Esquina a favor de Neom SC",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.63,
+   "esperado": 5.45,
+   "prob": 0.723,
+   "cuota_minima": 1.44,
+   "ventaja": 0.179,
+   "kelly": 0.284,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 2.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 3.62,
+     "corners_contra": 5.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Grimsby Town - Tranmere Rovers",
+   "mercado": "Total de Tiros de Esquina a favor de Tranmere Rovers",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.6,
+   "esperado": 5.51,
+   "prob": 0.73,
+   "cuota_minima": 1.42,
+   "ventaja": 0.168,
+   "kelly": 0.28,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.5,
+     "corners_contra": 5.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.5,
+     "corners_contra": 6.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 09:00",
+   "liga": "Arabia Saudita",
+   "partido": "Neom SC - Al Ahli Jeddah",
+   "mercado": "Total de tiros a puerta por parte de Al Ahli Jeddah (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.38,
+   "esperado": 4.11,
+   "prob": 0.846,
+   "cuota_minima": 1.23,
+   "ventaja": 0.167,
+   "kelly": 0.44,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.62,
+     "tiros_puerta_contra": 3.25,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.38,
+     "tiros_puerta_contra": 4.25,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Walsall - Cheltenham",
+   "mercado": "Total de Tiros de Esquina a favor de Walsall",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.54,
+   "esperado": 8.16,
+   "prob": 0.757,
+   "cuota_minima": 1.37,
+   "ventaja": 0.165,
+   "kelly": 0.306,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 8.4,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 6.2,
+     "n": 10
     }
    }
   },
@@ -85,6 +301,114 @@
    }
   },
   {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League One",
+   "partido": "AFC Wimbledon - Peterborough United",
+   "mercado": "Total de Tiros de Esquina a favor de Peterborough United",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.64,
+   "esperado": 6.44,
+   "prob": 0.703,
+   "cuota_minima": 1.48,
+   "ventaja": 0.152,
+   "kelly": 0.238,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.0,
+     "corners_contra": 6.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.4,
+     "corners_contra": 4.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Stoke City",
+   "mercado": "Total de Tiros de Esquina a favor de West Bromwich",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.54,
+   "esperado": 6.83,
+   "prob": 0.743,
+   "cuota_minima": 1.4,
+   "ventaja": 0.145,
+   "kelly": 0.268,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.5,
+     "corners_contra": 4.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.1,
+     "corners_contra": 6.5,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 15:00",
+   "liga": "Premier League",
+   "partido": "Leeds United - Everton",
+   "mercado": "Total de tiros a puerta por parte de Everton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 3.5",
+   "cuota": 2.25,
+   "esperado": 3.84,
+   "prob": 0.506,
+   "cuota_minima": 2.06,
+   "ventaja": 0.138,
+   "kelly": 0.11,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 4.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Wrexham - Bolton",
+   "mercado": "Total de tiros a puerta por parte de Bolton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.57,
+   "esperado": 4.09,
+   "prob": 0.724,
+   "cuota_minima": 1.44,
+   "ventaja": 0.137,
+   "kelly": 0.24,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.0,
+     "tiros_puerta_contra": 3.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.1,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 03:00",
    "liga": "A-League",
    "partido": "Central Coast Mariners - Melbourne City FC",
@@ -139,6 +463,33 @@
    }
   },
   {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Wrexham - Bolton",
+   "mercado": "Total de Tiros de Esquina a favor de Wrexham",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.27,
+   "esperado": 4.34,
+   "prob": 0.881,
+   "cuota_minima": 1.18,
+   "ventaja": 0.119,
+   "kelly": 0.44,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.6,
+     "corners_contra": 4.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.9,
+     "corners_contra": 5.7,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 03:00",
    "liga": "A-League",
    "partido": "Central Coast Mariners - Melbourne City FC",
@@ -162,6 +513,249 @@
      "tarjetas": 2.0,
      "tarjetas_contra": 1.5,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 09:00",
+   "liga": "Arabia Saudita",
+   "partido": "Neom SC - Al Ahli Jeddah",
+   "mercado": "Total de Tiros de Esquina a favor de Al Ahli Jeddah",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.21,
+   "esperado": 3.09,
+   "prob": 0.922,
+   "cuota_minima": 1.13,
+   "ventaja": 0.116,
+   "kelly": 0.55,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 2.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 3.62,
+     "corners_contra": 5.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League One",
+   "partido": "Wigan Athletic - Bradford City",
+   "mercado": "Total de Tiros de Esquina a favor de Wigan Athletic",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.43,
+   "esperado": 6.0,
+   "prob": 0.781,
+   "cuota_minima": 1.33,
+   "ventaja": 0.116,
+   "kelly": 0.271,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.1,
+     "corners_contra": 4.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.3,
+     "corners_contra": 6.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "York City - Salford City FC",
+   "mercado": "Total de Tiros de Esquina a favor de Salford City FC",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.44,
+   "esperado": 3.87,
+   "prob": 0.772,
+   "cuota_minima": 1.35,
+   "ventaja": 0.111,
+   "kelly": 0.253,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.8,
+     "corners_contra": 3.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.1,
+     "corners_contra": 7.0,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 12:30",
+   "liga": "Championship",
+   "partido": "Burnley - Sheffield United",
+   "mercado": "Total de Tiros de Esquina a favor de Sheffield United",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.52,
+   "esperado": 4.19,
+   "prob": 0.731,
+   "cuota_minima": 1.42,
+   "ventaja": 0.111,
+   "kelly": 0.213,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.9,
+     "corners_contra": 6.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Birmingham - Portsmouth",
+   "mercado": "Total de Tiros de Esquina a favor de Birmingham",
+   "seleccion": "Menos de 7.5",
+   "cuota": 1.3,
+   "esperado": 4.67,
+   "prob": 0.853,
+   "cuota_minima": 1.22,
+   "ventaja": 0.108,
+   "kelly": 0.362,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.1,
+     "corners_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.2,
+     "corners_contra": 4.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Middlesbrough - Preston North End",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.5,
+   "esperado": 8.6,
+   "prob": 0.739,
+   "cuota_minima": 1.41,
+   "ventaja": 0.108,
+   "kelly": 0.217,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 2.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.7,
+     "tiros_puerta_contra": 5.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 15:00",
+   "liga": "Premier League",
+   "partido": "Leeds United - Everton",
+   "mercado": "Total de tiros a puerta por parte de Leeds United (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.54,
+   "esperado": 4.36,
+   "prob": 0.718,
+   "cuota_minima": 1.45,
+   "ventaja": 0.106,
+   "kelly": 0.197,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.4,
+     "tiros_puerta_contra": 3.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.9,
+     "tiros_puerta_contra": 4.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League One",
+   "partido": "Bromley FC - Stevenage FC",
+   "mercado": "Total de Tiros de Esquina a favor de Bromley FC",
+   "seleccion": "Menos de 4.5",
+   "cuota": 1.81,
+   "esperado": 4.15,
+   "prob": 0.61,
+   "cuota_minima": 1.71,
+   "ventaja": 0.104,
+   "kelly": 0.128,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 3.56,
+     "corners_contra": 5.67,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 3.0,
+     "corners_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Norwich City - Lincoln City",
+   "mercado": "Total de tiros a puerta por parte de Norwich City (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.4,
+   "esperado": 4.72,
+   "prob": 0.787,
+   "cuota_minima": 1.32,
+   "ventaja": 0.102,
+   "kelly": 0.255,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
     }
    }
   },
@@ -193,6 +787,141 @@
    }
   },
   {
+   "inicio": "2027-01-01 12:30",
+   "liga": "Championship",
+   "partido": "Burnley - Sheffield United",
+   "mercado": "Total de Tiros de Esquina a favor de Burnley",
+   "seleccion": "Más de 3.5",
+   "cuota": 1.41,
+   "esperado": 5.98,
+   "prob": 0.779,
+   "cuota_minima": 1.33,
+   "ventaja": 0.099,
+   "kelly": 0.24,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 3.9,
+     "corners_contra": 6.7,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Stoke City",
+   "mercado": "Total de tiros a puerta por parte de West Bromwich (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.98,
+   "esperado": 5.07,
+   "prob": 0.555,
+   "cuota_minima": 1.87,
+   "ventaja": 0.099,
+   "kelly": 0.101,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 2.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Swansea City - Charlton Athletic",
+   "mercado": "Total de tiros a puerta por parte de Swansea City (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.4,
+   "esperado": 6.81,
+   "prob": 0.783,
+   "cuota_minima": 1.33,
+   "ventaja": 0.096,
+   "kelly": 0.24,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.4,
+     "tiros_puerta_contra": 4.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Bristol City - West Ham",
+   "mercado": "Total de Tiros de Esquina a favor de West Ham",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.67,
+   "esperado": 7.14,
+   "prob": 0.656,
+   "cuota_minima": 1.58,
+   "ventaja": 0.096,
+   "kelly": 0.143,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.2,
+     "corners_contra": 5.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.7,
+     "corners_contra": 4.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League One",
+   "partido": "Bromley FC - Stevenage FC",
+   "mercado": "Total de Tiros de Esquina a favor de Stevenage FC",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.29,
+   "esperado": 3.96,
+   "prob": 0.849,
+   "cuota_minima": 1.22,
+   "ventaja": 0.095,
+   "kelly": 0.329,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 3.56,
+     "corners_contra": 5.67,
+     "n": 9
+    },
+    "visita_fuera": {
+     "corners": 3.0,
+     "corners_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 23:00",
    "liga": "A-League",
    "partido": "Auckland FC - Adelaide United",
@@ -216,6 +945,60 @@
      "tiros_puerta": 3.25,
      "tiros_puerta_contra": 8.5,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Middlesbrough - Preston North End",
+   "mercado": "Total de Tiros de Esquina a favor de Preston North End",
+   "seleccion": "Más de 2.5",
+   "cuota": 1.63,
+   "esperado": 3.85,
+   "prob": 0.669,
+   "cuota_minima": 1.55,
+   "ventaja": 0.091,
+   "kelly": 0.144,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.7,
+     "corners_contra": 3.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 7.4,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Southampton - Cardiff City",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.77,
+   "esperado": 9.71,
+   "prob": 0.616,
+   "cuota_minima": 1.69,
+   "ventaja": 0.091,
+   "kelly": 0.118,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 6.2,
+     "n": 10
     }
    }
   },
@@ -274,6 +1057,33 @@
    }
   },
   {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Derby County - Blackburn Rovers",
+   "mercado": "Total de tiros a puerta por parte de Blackburn Rovers (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.6,
+   "esperado": 4.29,
+   "prob": 0.416,
+   "cuota_minima": 2.5,
+   "ventaja": 0.083,
+   "kelly": 0.052,
+   "clave": "tiros_puerta",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.3,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.3,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 23:00",
    "liga": "A-League",
    "partido": "Auckland FC - Adelaide United",
@@ -297,6 +1107,87 @@
      "corners": 4.25,
      "corners_contra": 4.75,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Derby County - Blackburn Rovers",
+   "mercado": "Total de tiros a puerta por parte de Derby County (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 3.5",
+   "cuota": 2.35,
+   "esperado": 3.95,
+   "prob": 0.46,
+   "cuota_minima": 2.26,
+   "ventaja": 0.082,
+   "kelly": 0.061,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 3.3,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 3.3,
+     "tiros_puerta_contra": 5.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Rochdale - Chesterfield",
+   "mercado": "Total de Tiros de Esquina a favor de Rochdale",
+   "seleccion": "Menos de 3.5",
+   "cuota": 1.79,
+   "esperado": 3.27,
+   "prob": 0.604,
+   "cuota_minima": 1.72,
+   "ventaja": 0.081,
+   "kelly": 0.103,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.4,
+     "corners_contra": 5.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.0,
+     "corners_contra": 2.6,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 11:30",
+   "liga": "Arabia Saudita",
+   "partido": "Al Nassr - Al Hilal",
+   "mercado": "Total de Tiros de Esquina a favor de Al Hilal",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.33,
+   "esperado": 4.33,
+   "prob": 0.811,
+   "cuota_minima": 1.28,
+   "ventaja": 0.079,
+   "kelly": 0.239,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 7.57,
+     "corners_contra": 2.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 7.62,
+     "corners_contra": 3.12,
+     "n": 8
     }
    }
   },
@@ -328,6 +1219,33 @@
    }
   },
   {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Norwich City - Lincoln City",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 8.5",
+   "cuota": 1.82,
+   "esperado": 8.0,
+   "prob": 0.593,
+   "cuota_minima": 1.76,
+   "ventaja": 0.078,
+   "kelly": 0.096,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.3,
+     "tiros_puerta_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.5,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 10:10",
    "liga": "Arabia Saudita",
    "partido": "Al-Kholood - Al Hazem",
@@ -351,6 +1269,114 @@
      "tiros_puerta": 3.0,
      "tiros_puerta_contra": 5.88,
      "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Stoke City",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Más de 7.5",
+   "cuota": 1.89,
+   "esperado": 8.26,
+   "prob": 0.567,
+   "cuota_minima": 1.83,
+   "ventaja": 0.072,
+   "kelly": 0.081,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 2.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.6,
+     "tiros_puerta_contra": 5.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "West Bromwich - Stoke City",
+   "mercado": "Paradas del Portero (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.63,
+   "esperado": 5.75,
+   "prob": 0.657,
+   "cuota_minima": 1.58,
+   "ventaja": 0.071,
+   "kelly": 0.113,
+   "clave": "atajadas",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "atajadas": 1.5,
+     "atajadas_contra": null,
+     "n": 10
+    },
+    "visita_fuera": {
+     "atajadas": 3.6,
+     "atajadas_contra": null,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 09:00",
+   "liga": "Arabia Saudita",
+   "partido": "Neom SC - Al Ahli Jeddah",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Más de 9.5",
+   "cuota": 2.18,
+   "esperado": 9.66,
+   "prob": 0.491,
+   "cuota_minima": 2.12,
+   "ventaja": 0.071,
+   "kelly": 0.06,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 5.75,
+     "corners_contra": 2.88,
+     "n": 8
+    },
+    "visita_fuera": {
+     "corners": 3.62,
+     "corners_contra": 5.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Middlesbrough - Preston North End",
+   "mercado": "Total de tiros a puerta por parte de Middlesbrough (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.91,
+   "esperado": 6.32,
+   "prob": 0.56,
+   "cuota_minima": 1.86,
+   "ventaja": 0.069,
+   "kelly": 0.076,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.0,
+     "tiros_puerta_contra": 2.9,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 2.7,
+     "tiros_puerta_contra": 5.2,
+     "n": 10
     }
    }
   },
@@ -382,6 +1408,303 @@
    }
   },
   {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Southampton - Cardiff City",
+   "mercado": "Total de Tiros de Esquina a favor de Southampton",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.45,
+   "esperado": 6.75,
+   "prob": 0.736,
+   "cuota_minima": 1.41,
+   "ventaja": 0.067,
+   "kelly": 0.148,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 6.6,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.0,
+     "corners_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Swindon Town - Crawley Town",
+   "mercado": "Total de Tiros de Esquina a favor de Swindon Town",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.58,
+   "esperado": 5.49,
+   "prob": 0.674,
+   "cuota_minima": 1.54,
+   "ventaja": 0.065,
+   "kelly": 0.112,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 4.9,
+     "corners_contra": 5.5,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.3,
+     "corners_contra": 6.1,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Derby County - Blackburn Rovers",
+   "mercado": "Total de Tiros de Esquina a favor de Blackburn Rovers",
+   "seleccion": "Más de 4.5",
+   "cuota": 1.82,
+   "esperado": 5.47,
+   "prob": 0.585,
+   "cuota_minima": 1.78,
+   "ventaja": 0.065,
+   "kelly": 0.079,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.0,
+     "corners_contra": 5.4,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.1,
+     "corners_contra": 5.8,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Southampton - Cardiff City",
+   "mercado": "Total de tiros a puerta por parte de Southampton (Resuelta usando Opta Data)",
+   "seleccion": "Más de 5.5",
+   "cuota": 1.7,
+   "esperado": 6.61,
+   "prob": 0.626,
+   "cuota_minima": 1.66,
+   "ventaja": 0.064,
+   "kelly": 0.091,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 5.3,
+     "tiros_puerta_contra": 4.0,
+     "n": 10
+    },
+    "visita_fuera": {
+     "tiros_puerta": 4.7,
+     "tiros_puerta_contra": 6.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 11:30",
+   "liga": "Arabia Saudita",
+   "partido": "Al Nassr - Al Hilal",
+   "mercado": "Total de tiros a puerta por parte de Al Nassr (Resuelta usando Opta Data)",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.2,
+   "esperado": 4.64,
+   "prob": 0.483,
+   "cuota_minima": 2.15,
+   "ventaja": 0.064,
+   "kelly": 0.053,
+   "clave": "tiros_puerta",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 6.29,
+     "tiros_puerta_contra": 2.43,
+     "n": 7
+    },
+    "visita_fuera": {
+     "tiros_puerta": 9.12,
+     "tiros_puerta_contra": 3.5,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Newport County - Barnet",
+   "mercado": "Total de Tiros de Esquina a favor de Barnet",
+   "seleccion": "Menos de 6.5",
+   "cuota": 1.38,
+   "esperado": 4.72,
+   "prob": 0.767,
+   "cuota_minima": 1.36,
+   "ventaja": 0.059,
+   "kelly": 0.155,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 5.8,
+     "corners_contra": 3.6,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.1,
+     "corners_contra": 3.9,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 11:30",
+   "liga": "Arabia Saudita",
+   "partido": "Al Nassr - Al Hilal",
+   "mercado": "Total de Tiros de Esquina",
+   "seleccion": "Menos de 11.5",
+   "cuota": 1.5,
+   "esperado": 9.82,
+   "prob": 0.705,
+   "cuota_minima": 1.47,
+   "ventaja": 0.058,
+   "kelly": 0.116,
+   "clave": "corners",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "corners": 7.57,
+     "corners_contra": 2.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 7.62,
+     "corners_contra": 3.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 11:30",
+   "liga": "Arabia Saudita",
+   "partido": "Al Nassr - Al Hilal",
+   "mercado": "Total de Tiros de Esquina a favor de Al Nassr",
+   "seleccion": "Menos de 4.5",
+   "cuota": 2.04,
+   "esperado": 4.74,
+   "prob": 0.519,
+   "cuota_minima": 2.0,
+   "ventaja": 0.058,
+   "kelly": 0.056,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 7.57,
+     "corners_contra": 2.57,
+     "n": 7
+    },
+    "visita_fuera": {
+     "corners": 7.62,
+     "corners_contra": 3.12,
+     "n": 8
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "Championship",
+   "partido": "Southampton - Cardiff City",
+   "mercado": "Total de Tiros de Esquina a favor de Cardiff City",
+   "seleccion": "Más de 5.5",
+   "cuota": 2.25,
+   "esperado": 5.65,
+   "prob": 0.47,
+   "cuota_minima": 2.21,
+   "ventaja": 0.058,
+   "kelly": 0.046,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 6.6,
+     "corners_contra": 4.8,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 6.0,
+     "corners_contra": 6.3,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Walsall - Cheltenham",
+   "mercado": "Total de Tiros de Esquina a favor de Cheltenham",
+   "seleccion": "Más de 4.5",
+   "cuota": 2.2,
+   "esperado": 4.74,
+   "prob": 0.481,
+   "cuota_minima": 2.16,
+   "ventaja": 0.057,
+   "kelly": 0.048,
+   "clave": "corners",
+   "lado": "v",
+   "datos": {
+    "local_casa": {
+     "corners": 8.4,
+     "corners_contra": 4.7,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 4.7,
+     "corners_contra": 6.2,
+     "n": 10
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 10:00",
+   "liga": "League Two",
+   "partido": "Accrington Stanley - Shrewsbury Town",
+   "mercado": "Total de Tiros de Esquina a favor de Accrington Stanley",
+   "seleccion": "Menos de 5.5",
+   "cuota": 1.71,
+   "esperado": 5.02,
+   "prob": 0.617,
+   "cuota_minima": 1.69,
+   "ventaja": 0.055,
+   "kelly": 0.077,
+   "clave": "corners",
+   "lado": "l",
+   "datos": {
+    "local_casa": {
+     "corners": 5.3,
+     "corners_contra": 4.2,
+     "n": 10
+    },
+    "visita_fuera": {
+     "corners": 5.2,
+     "corners_contra": 4.9,
+     "n": 10
+    }
+   }
+  },
+  {
    "inicio": "2026-12-31 23:00",
    "liga": "A-League",
    "partido": "Auckland FC - Adelaide United",
@@ -405,6 +1728,33 @@
      "corners": 4.25,
      "corners_contra": 4.75,
      "n": 4
+    }
+   }
+  },
+  {
+   "inicio": "2027-01-01 09:00",
+   "liga": "Arabia Saudita",
+   "partido": "Neom SC - Al Ahli Jeddah",
+   "mercado": "Total de tiros a puerta (Resuelta usando Opta Data)",
+   "seleccion": "Menos de 10.5",
+   "cuota": 1.47,
+   "esperado": 8.82,
+   "prob": 0.715,
+   "cuota_minima": 1.45,
+   "ventaja": 0.051,
+   "kelly": 0.109,
+   "clave": "tiros_puerta",
+   "lado": "t",
+   "datos": {
+    "local_casa": {
+     "tiros_puerta": 4.62,
+     "tiros_puerta_contra": 3.25,
+     "n": 8
+    },
+    "visita_fuera": {
+     "tiros_puerta": 5.38,
+     "tiros_puerta_contra": 4.25,
+     "n": 8
     }
    }
   },
