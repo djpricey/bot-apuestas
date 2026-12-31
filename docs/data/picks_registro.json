@@ -1502,7 +1502,11 @@
    "hora_primera_foto": "2026-12-31T04:11-05:00",
    "cuota_cierre": 1.36,
    "prob_cierre": 0.6691,
-   "hora_cierre": "2026-12-31T12:28-05:00"
+   "hora_cierre": "2026-12-31T12:28-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.09,
+   "horas_antes_cierre": 2.5
   },
   {
    "id": "1231-por-arn-u35-escB",
@@ -1525,7 +1529,11 @@
    "hora_primera_foto": "2026-12-31T04:11-05:00",
    "cuota_cierre": 1.36,
    "prob_cierre": 0.6691,
-   "hora_cierre": "2026-12-31T12:28-05:00"
+   "hora_cierre": "2026-12-31T12:28-05:00",
+   "cerrado": true,
+   "clv": 0.0,
+   "ev_cierre": -0.09,
+   "horas_antes_cierre": 2.5
   },
   {
    "id": "1231-auc-ade-adem",
@@ -1545,7 +1553,10 @@
    "publicado": "2026-12-31T01:25-05:00",
    "prob_mercado": 0.7221,
    "cuota_primera_foto": 1.27,
-   "hora_primera_foto": "2026-12-31T04:11-05:00"
+   "hora_primera_foto": "2026-12-31T04:11-05:00",
+   "cuota_cierre": 1.24,
+   "prob_cierre": 0.7384,
+   "hora_cierre": "2026-12-31T17:48-05:00"
   },
   {
    "id": "1231-auc-ade-cor-u125",
@@ -1565,7 +1576,10 @@
    "publicado": "2026-12-31T01:25-05:00",
    "prob_mercado": 0.7143,
    "cuota_primera_foto": 1.28,
-   "hora_primera_foto": "2026-12-31T04:11-05:00"
+   "hora_primera_foto": "2026-12-31T04:11-05:00",
+   "cuota_cierre": 1.26,
+   "prob_cierre": 0.7267,
+   "hora_cierre": "2026-12-31T17:48-05:00"
   },
   {
    "id": "1231-ccm-mci-ap-u105",
@@ -1589,51 +1603,51 @@
  ],
  "resumen": {
   "grupo:del_dia": {
-   "n": 16,
-   "ev_cierre_medio": -0.0928,
+   "n": 17,
+   "ev_cierre_medio": -0.0926,
    "ic95": [
-    -0.1478,
-    -0.0377
+    -0.1443,
+    -0.0409
    ],
-   "clv_medio": 0.0138,
+   "clv_medio": 0.013,
    "a_favor": 11,
-   "igual": 4,
+   "igual": 5,
    "en_contra": 1
   },
   "mercado:Total Goals": {
-   "n": 25,
-   "ev_cierre_medio": -0.0606,
+   "n": 27,
+   "ev_cierre_medio": -0.0627,
    "ic95": [
-    -0.0705,
-    -0.0507
+    -0.0724,
+    -0.0531
    ],
-   "clv_medio": 0.0121,
+   "clv_medio": 0.0112,
    "a_favor": 16,
-   "igual": 7,
+   "igual": 9,
    "en_contra": 2
   },
   "todos": {
-   "n": 41,
-   "ev_cierre_medio": -0.0713,
+   "n": 43,
+   "ev_cierre_medio": -0.0722,
    "ic95": [
-    -0.0943,
-    -0.0483
+    -0.0941,
+    -0.0502
    ],
-   "clv_medio": 0.0161,
+   "clv_medio": 0.0154,
    "a_favor": 29,
-   "igual": 8,
+   "igual": 10,
    "en_contra": 4
   },
   "grupo:escalon": {
-   "n": 10,
-   "ev_cierre_medio": -0.0656,
+   "n": 11,
+   "ev_cierre_medio": -0.0678,
    "ic95": [
-    -0.0803,
-    -0.0509
+    -0.0818,
+    -0.0539
    ],
-   "clv_medio": 0.0083,
+   "clv_medio": 0.0076,
    "a_favor": 6,
-   "igual": 3,
+   "igual": 4,
    "en_contra": 1
   },
   "mercado:Total Goals by Hetten FC": {
@@ -1748,5 +1762,5 @@
    "en_contra": 0
   }
  },
- "actualizado": "2026-12-31T12:28-05:00"
+ "actualizado": "2026-12-31T17:48-05:00"
 }
