@@ -444,3 +444,12 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - Pendiente liquidar el 31-dic: lo anterior + patas del miércoles de la soñadora mar–jue (Rangers u4.5, Aberdeen u3.5, Fulham–Arsenal u3.5; ya perdida) + sombra 30-dic (Ipswich u3.5, Hibs u3.5, Villa u4.5, Palace marca, Fulham u3.5; escalera sombra Aberdeen u3.5) + libro del bot (Fulham u2.5 @2.08, gana Falkirk @3.60).
 - espn_partidos.json sigue en el 22-dic: props.py sumó los logs de resultados_hoy del 26 al 29-dic (eng.1, sco.1, por.1).
 - Scripts (scratchpad): parse.py (log todo:@24 → ev.json), scan.py (Pinnacle directo + Poisson vs BetPlay), props.py (ESPN + logs, encoger_racha/prob_final), build.py (liquida, reporte, partidos[], otros_partidos[]).
+
+## 31-dic (corrida de la 1 a. m.)
+- Liquidado 30-dic: del día 2/2 (Rangers–Dundee u4.5 ✅ 3-0, Aberdeen–Motherwell u3.5 ✅ 1-1). Escalón ✅ (20 → 28.4 mil, sin reto en la base). Seguimiento 0/2 (Man United–Sunderland o25.5 remates ❌ 15 según ESPN; Newcastle–Forest u10.5 a puerta ❌ 17). Sombra 30-dic 3/6 (los descartes P4 de Chelsea y Villa acertaron en descartar). Libro del bot: Fulham u2.5 ❌ y Falkirk ❌ liquidadas a mano.
+- Fin de año: solo 18 partidos en BetPlay (A-League, Arabia, copas de Egipto y Portugal, Gales, Jamaica, final de la Copa del Emperador). Pinnacle solo para Felgueiras–Estrela. Margen 9–12 %. Con ventaja: ninguno.
+- Picks 31-dic (del día, sin ventaja): Al Hazem marca @1.32 (70.5 %) = escalón A (28.4 mil) → B Portmore–Arnett u3.5 @1.36 (69.6 %, 37.5 mil); Adelaide marca @1.27 (72 %). Seguimiento: Auckland–Adelaide u12.5 córners @1.28, Central Coast–City u10.5 a puerta @1.42.
+- Pendiente liquidar el 1-ene: lo anterior + sombra 31-dic (Pyramids gana, Doqarah u3.5, Kashima–Gamba u3.5, Felgueiras o1.5, Al Kholood–Al Hazem u3.5). El viernes 1-ene sale la soñadora vie–dom. errores.json ya marca Southampton gana @2.12 (+5.2 %) para el 1-ene.
+- ERROR DE LECTURA (otra vez): eq.py imprime goles propio-rival, pero al resumirle los datos al investigador escribí "2-1 en Sydney" como victoria de Adelaide cuando era derrota (1-2). Pegar la salida cruda de eq.py a los agentes, sin reescribirla.
+- Tivoli Gardens: BetPlay dice vs Tru Juice; el Jamaica Observer dice vs Treasure Beach. Marcado "verificar".
+- Scripts (scratchpad, se pierden): parse.py (log "todo:@24" → ev.json), scan.py (BetPlay sin margen potencia), eq.py, props.py (encoger_racha/prob_final con espn_partidos.json), build.py.

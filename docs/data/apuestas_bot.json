@@ -1393,9 +1393,9 @@
    "prob": 0.509,
    "ev": 0.059,
    "stake": 1.5,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "1-2",
+   "ganancia": -1.5,
    "creada": "2026-12-28T16:23-05:00"
   },
   {
@@ -1420,9 +1420,9 @@
    "betplay_nombre": "Kilmarnock - Falkirk",
    "veredicto_detector": "respaldado",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "perdida",
+   "resultado": "2-1",
+   "ganancia": -1.0,
    "creada": "2026-12-28T16:23-05:00"
   },
   {
@@ -1525,29 +1525,28 @@
   }
  ],
  "resumen": {
-  "bankroll": 91.24,
-  "ganancia": -8.76,
-  "roi": -0.1116,
-  "cerradas": 63,
+  "bankroll": 88.74,
+  "ganancia": -11.26,
+  "roi": -0.139,
+  "cerradas": 65,
   "ganadas": 23,
-  "pendientes": 4,
+  "pendientes": 2,
   "por_origen": {
    "modelo": {
-    "ganancia": -3.62,
-    "roi": -0.0796,
-    "cerradas": 30,
+    "ganancia": -5.12,
+    "roi": -0.1089,
+    "cerradas": 31,
     "ganadas": 12,
-    "pendientes": 1
+    "pendientes": 0
    },
    "error_precio": {
-    "ganancia": -5.14,
-    "roi": -0.1558,
-    "cerradas": 33,
+    "ganancia": -6.14,
+    "roi": -0.1806,
+    "cerradas": 34,
     "ganadas": 11,
-    "pendientes": 3
+    "pendientes": 2
    }
-  },
-  "alerta_sin_liquidar": []
+  }
  },
  "actualizado": "2026-12-31T00:56-05:00"
 }
