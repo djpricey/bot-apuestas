@@ -47,7 +47,7 @@ def recomendar(local, visita, fl, fv, pr):
 
     def add(sel, p_mod, p_dat, por):
         c.append({"seleccion": sel, "prob_modelo": round(p_mod, 3), "prob_datos": round(p_dat, 3),
-                  "prob": round(min(p_mod, p_dat), 3), "cuota_minima": round(1.04 / min(p_mod, p_dat), 2), "por": por})
+                  "prob": round(min(p_mod, p_dat), 3), "cuota_minima": round(1.04 / max(min(p_mod, p_dat), 0.001), 2), "por": por})
 
     p1, px, p2 = pr["p1"], pr["px"], pr["p2"]
     add(f"Gana {local}", p1, (fl["g"] / nl + fv["p"] / nv) / 2,
