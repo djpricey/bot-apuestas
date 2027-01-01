@@ -1,32 +1,32 @@
 {
- "actualizado": "2027-01-01T04:29-05:00",
+ "actualizado": "2027-01-01T13:44-05:00",
  "umbral": 0.02,
  "picks": [
   {
-   "inicio": "2027-01-02T12:00-05:00",
-   "liga": "Serie A",
-   "partido": "Roma vs Frosinone",
+   "inicio": "2027-01-03T12:30-05:00",
+   "liga": "LaLiga",
+   "partido": "Santander vs Ath Bilbao",
    "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 6.0,
-   "prob_pinnacle": 0.17,
-   "cuota_justa": 5.88,
-   "ventaja": 0.02,
-   "kelly": 0.004,
-   "idea": "visita",
+   "seleccion": "1",
+   "cuota_betplay": 4.6,
+   "prob_pinnacle": 0.225,
+   "cuota_justa": 4.44,
+   "ventaja": 0.035,
+   "kelly": 0.01,
+   "idea": "local",
    "clave": [
     "1x2",
-    "OT_TWO",
+    "OT_ONE",
     null
    ],
-   "local": "Roma",
-   "visita": "Frosinone",
-   "fecha": "2027-01-02",
-   "betplay_id": 1027911546,
-   "betplay_nombre": "Roma - Frosinone",
+   "local": "Santander",
+   "visita": "Ath Bilbao",
+   "fecha": "2027-01-03",
+   "betplay_id": 1028209380,
+   "betplay_nombre": "Racing Santander - Athletic Bilbao",
    "senales": {
-    "modelo": 0.156,
-    "rachas": 0.225
+    "modelo": 0.292,
+    "rachas": 0.3
    },
    "veredicto": "respaldado",
    "en_contra": [],
@@ -35,35 +35,34 @@
  ],
  "errores": [
   {
-   "inicio": "2027-01-01T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Norwich vs Lincoln",
+   "inicio": "2027-01-03T12:30-05:00",
+   "liga": "LaLiga",
+   "partido": "Santander vs Ath Bilbao",
    "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 5.3,
-   "prob_pinnacle": 0.2,
-   "cuota_justa": 5.0,
-   "ventaja": 0.06,
-   "kelly": 0.014,
-   "idea": "visita",
+   "seleccion": "1",
+   "cuota_betplay": 4.6,
+   "prob_pinnacle": 0.225,
+   "cuota_justa": 4.44,
+   "ventaja": 0.035,
+   "kelly": 0.01,
+   "idea": "local",
    "clave": [
     "1x2",
-    "OT_TWO",
+    "OT_ONE",
     null
    ],
-   "local": "Norwich",
-   "visita": "Lincoln",
-   "fecha": "2027-01-01",
-   "betplay_id": 1028142787,
-   "betplay_nombre": "Norwich City - Lincoln City",
+   "local": "Santander",
+   "visita": "Ath Bilbao",
+   "fecha": "2027-01-03",
+   "betplay_id": 1028209380,
+   "betplay_nombre": "Racing Santander - Athletic Bilbao",
    "senales": {
-    "modelo": 0.142,
-    "rachas": 0.0
+    "modelo": 0.292,
+    "rachas": 0.3
    },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": []
   },
   {
    "inicio": "2027-01-02T10:00-05:00",
@@ -71,11 +70,11 @@
    "partido": "Falkirk vs Hibernian",
    "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 2.43,
+   "cuota_betplay": 2.4,
    "prob_pinnacle": 0.427,
    "cuota_justa": 2.34,
-   "ventaja": 0.038,
-   "kelly": 0.026,
+   "ventaja": 0.025,
+   "kelly": 0.018,
    "idea": "visita",
    "clave": [
     "1x2",
@@ -98,129 +97,63 @@
    ]
   },
   {
-   "inicio": "2027-01-01T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Wrexham vs Bolton",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 1.91,
-   "prob_pinnacle": 0.536,
-   "cuota_justa": 1.87,
-   "ventaja": 0.024,
-   "kelly": 0.026,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    2.5
-   ],
-   "local": "Wrexham",
-   "visita": "Bolton",
-   "fecha": "2027-01-01",
-   "betplay_id": 1028142760,
-   "betplay_nombre": "Wrexham - Bolton",
-   "senales": {
-    "modelo": 0.39,
-    "rachas": 0.4
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "modelo",
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2027-01-01T10:00-05:00",
-   "liga": "Championship",
-   "partido": "Wrexham vs Bolton",
-   "mercado": "Total de goles de Wrexham",
-   "seleccion": "Menos de 1.5",
-   "cuota_betplay": 1.86,
-   "prob_pinnacle": 0.549,
-   "cuota_justa": 1.82,
-   "ventaja": 0.022,
-   "kelly": 0.026,
-   "idea": "goles_l-OT_UNDER",
-   "clave": [
-    "goles_l",
-    "OT_UNDER",
-    1.5
-   ],
-   "local": "Wrexham",
-   "visita": "Bolton",
-   "fecha": "2027-01-01",
-   "betplay_id": 1028142760,
-   "betplay_nombre": "Wrexham - Bolton",
-   "senales": {
-    "modelo": 0.451,
-    "rachas": 0.4
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "modelo",
-    "rachas"
-   ]
-  },
-  {
-   "inicio": "2027-01-01T12:30-05:00",
-   "liga": "Championship",
-   "partido": "Burnley vs Sheffield United",
-   "mercado": "Total de goles",
-   "seleccion": "Menos de 2.5",
-   "cuota_betplay": 1.98,
-   "prob_pinnacle": 0.516,
-   "cuota_justa": 1.94,
-   "ventaja": 0.022,
-   "kelly": 0.022,
-   "idea": "goles-OT_UNDER",
-   "clave": [
-    "goles",
-    "OT_UNDER",
-    2.5
-   ],
-   "local": "Burnley",
-   "visita": "Sheffield United",
-   "fecha": "2027-01-01",
-   "betplay_id": 1028142874,
-   "betplay_nombre": "Burnley - Sheffield United",
-   "senales": {
-    "modelo": 0.419,
-    "rachas": 0.5
-   },
-   "veredicto": "en contra",
-   "en_contra": [
-    "modelo"
-   ]
-  },
-  {
-   "inicio": "2027-01-02T12:00-05:00",
+   "inicio": "2027-01-02T09:00-05:00",
    "liga": "Serie A",
-   "partido": "Roma vs Frosinone",
+   "partido": "Fiorentina vs Lazio",
    "mercado": "Resultado Final",
-   "seleccion": "2",
-   "cuota_betplay": 6.0,
-   "prob_pinnacle": 0.17,
-   "cuota_justa": 5.88,
-   "ventaja": 0.02,
-   "kelly": 0.004,
-   "idea": "visita",
+   "seleccion": "1",
+   "cuota_betplay": 3.55,
+   "prob_pinnacle": 0.288,
+   "cuota_justa": 3.47,
+   "ventaja": 0.022,
+   "kelly": 0.009,
+   "idea": "local",
    "clave": [
     "1x2",
-    "OT_TWO",
+    "OT_ONE",
     null
    ],
-   "local": "Roma",
-   "visita": "Frosinone",
+   "local": "Fiorentina",
+   "visita": "Lazio",
    "fecha": "2027-01-02",
-   "betplay_id": 1027911546,
-   "betplay_nombre": "Roma - Frosinone",
+   "betplay_id": 1027911519,
+   "betplay_nombre": "Fiorentina - Lazio",
    "senales": {
-    "modelo": 0.156,
-    "rachas": 0.225
+    "modelo": 0.199,
+    "rachas": 0.1,
+    "cruces": 0.667
    },
-   "veredicto": "respaldado",
-   "en_contra": [],
-   "misma_idea": []
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2027-01-01T15:00-05:00",
+   "liga": "Premier League",
+   "partido": "Leeds United vs Everton FC",
+   "mercado": "Resultado Final",
+   "seleccion": "1",
+   "cuota_betplay": 1.88,
+   "prob_pinnacle": 0.543,
+   "cuota_justa": 1.84,
+   "ventaja": 0.021,
+   "kelly": 0.024,
+   "idea": "local",
+   "clave": [
+    "1x2",
+    "OT_ONE",
+    null
+   ],
+   "local": "Leeds United",
+   "visita": "Everton FC",
+   "fecha": "2027-01-01",
+   "betplay_id": 1028072699,
+   "betplay_nombre": "Leeds United - Everton",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
   }
  ]
 }
