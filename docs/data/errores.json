@@ -1,7 +1,38 @@
 {
- "actualizado": "2026-12-31T04:04-05:00",
+ "actualizado": "2027-01-01T01:01-05:00",
  "umbral": 0.02,
- "picks": [],
+ "picks": [
+  {
+   "inicio": "2027-01-02T12:00-05:00",
+   "liga": "Serie A",
+   "partido": "Roma vs Frosinone",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 6.0,
+   "prob_pinnacle": 0.17,
+   "cuota_justa": 5.88,
+   "ventaja": 0.02,
+   "kelly": 0.004,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "Roma",
+   "visita": "Frosinone",
+   "fecha": "2027-01-02",
+   "betplay_id": 1027911546,
+   "betplay_nombre": "Roma - Frosinone",
+   "senales": {
+    "modelo": 0.156,
+    "rachas": 0.225
+   },
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": []
+  }
+ ],
  "errores": [
   {
    "inicio": "2027-01-01T10:00-05:00",
@@ -9,11 +40,11 @@
    "partido": "Norwich vs Lincoln",
    "mercado": "Resultado Final",
    "seleccion": "2",
-   "cuota_betplay": 5.2,
-   "prob_pinnacle": 0.201,
-   "cuota_justa": 4.98,
-   "ventaja": 0.045,
-   "kelly": 0.011,
+   "cuota_betplay": 5.3,
+   "prob_pinnacle": 0.199,
+   "cuota_justa": 5.03,
+   "ventaja": 0.055,
+   "kelly": 0.013,
    "idea": "visita",
    "clave": [
     "1x2",
@@ -35,35 +66,92 @@
    ]
   },
   {
-   "inicio": "2027-01-01T07:30-05:00",
+   "inicio": "2027-01-02T10:00-05:00",
+   "liga": "Escocia",
+   "partido": "Falkirk vs Hibernian",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 2.43,
+   "prob_pinnacle": 0.427,
+   "cuota_justa": 2.34,
+   "ventaja": 0.038,
+   "kelly": 0.026,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "Falkirk",
+   "visita": "Hibernian",
+   "fecha": "2027-01-02",
+   "betplay_id": 1028061323,
+   "betplay_nombre": "Falkirk - Hibernian",
+   "senales": {
+    "modelo": 0.362,
+    "rachas": 0.3,
+    "cruces": 0.4
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2027-01-01T10:00-05:00",
    "liga": "Championship",
-   "partido": "Millwall vs Wolves",
+   "partido": "Watford FC vs Queens Park Rangers",
    "mercado": "Resultado Final",
    "seleccion": "1",
-   "cuota_betplay": 3.75,
-   "prob_pinnacle": 0.275,
-   "cuota_justa": 3.64,
-   "ventaja": 0.031,
-   "kelly": 0.011,
+   "cuota_betplay": 3.0,
+   "prob_pinnacle": 0.342,
+   "cuota_justa": 2.92,
+   "ventaja": 0.026,
+   "kelly": 0.013,
    "idea": "local",
    "clave": [
     "1x2",
     "OT_ONE",
     null
    ],
-   "local": "Millwall",
-   "visita": "Wolves",
+   "local": "Watford FC",
+   "visita": "Queens Park Rangers",
    "fecha": "2027-01-01",
-   "betplay_id": 1028142806,
-   "betplay_nombre": "Millwall - Wolves",
+   "betplay_id": 1028142789,
+   "betplay_nombre": "Watford - Queens Park Rangers",
+   "senales": {},
+   "veredicto": "sin datos suficientes",
+   "en_contra": []
+  },
+  {
+   "inicio": "2027-01-02T12:00-05:00",
+   "liga": "Serie A",
+   "partido": "Roma vs Frosinone",
+   "mercado": "Resultado Final",
+   "seleccion": "2",
+   "cuota_betplay": 6.0,
+   "prob_pinnacle": 0.17,
+   "cuota_justa": 5.88,
+   "ventaja": 0.02,
+   "kelly": 0.004,
+   "idea": "visita",
+   "clave": [
+    "1x2",
+    "OT_TWO",
+    null
+   ],
+   "local": "Roma",
+   "visita": "Frosinone",
+   "fecha": "2027-01-02",
+   "betplay_id": 1027911546,
+   "betplay_nombre": "Roma - Frosinone",
    "senales": {
-    "modelo": 0.328,
-    "rachas": 0.1
+    "modelo": 0.156,
+    "rachas": 0.225
    },
-   "veredicto": "en contra",
-   "en_contra": [
-    "rachas"
-   ]
+   "veredicto": "respaldado",
+   "en_contra": [],
+   "misma_idea": []
   }
  ]
 }
