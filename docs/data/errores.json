@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T01:06-05:00",
+ "actualizado": "2027-01-01T04:29-05:00",
  "umbral": 0.02,
  "picks": [
   {
@@ -41,10 +41,10 @@
    "mercado": "Resultado Final",
    "seleccion": "2",
    "cuota_betplay": 5.3,
-   "prob_pinnacle": 0.199,
-   "cuota_justa": 5.03,
-   "ventaja": 0.055,
-   "kelly": 0.013,
+   "prob_pinnacle": 0.2,
+   "cuota_justa": 5.0,
+   "ventaja": 0.06,
+   "kelly": 0.014,
    "idea": "visita",
    "clave": [
     "1x2",
@@ -100,28 +100,97 @@
   {
    "inicio": "2027-01-01T10:00-05:00",
    "liga": "Championship",
-   "partido": "Watford FC vs Queens Park Rangers",
-   "mercado": "Resultado Final",
-   "seleccion": "1",
-   "cuota_betplay": 3.0,
-   "prob_pinnacle": 0.342,
-   "cuota_justa": 2.92,
-   "ventaja": 0.026,
-   "kelly": 0.013,
-   "idea": "local",
+   "partido": "Wrexham vs Bolton",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 2.5",
+   "cuota_betplay": 1.91,
+   "prob_pinnacle": 0.536,
+   "cuota_justa": 1.87,
+   "ventaja": 0.024,
+   "kelly": 0.026,
+   "idea": "goles-OT_UNDER",
    "clave": [
-    "1x2",
-    "OT_ONE",
-    null
+    "goles",
+    "OT_UNDER",
+    2.5
    ],
-   "local": "Watford FC",
-   "visita": "Queens Park Rangers",
+   "local": "Wrexham",
+   "visita": "Bolton",
    "fecha": "2027-01-01",
-   "betplay_id": 1028142789,
-   "betplay_nombre": "Watford - Queens Park Rangers",
-   "senales": {},
-   "veredicto": "sin datos suficientes",
-   "en_contra": []
+   "betplay_id": 1028142760,
+   "betplay_nombre": "Wrexham - Bolton",
+   "senales": {
+    "modelo": 0.39,
+    "rachas": 0.4
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2027-01-01T10:00-05:00",
+   "liga": "Championship",
+   "partido": "Wrexham vs Bolton",
+   "mercado": "Total de goles de Wrexham",
+   "seleccion": "Menos de 1.5",
+   "cuota_betplay": 1.86,
+   "prob_pinnacle": 0.549,
+   "cuota_justa": 1.82,
+   "ventaja": 0.022,
+   "kelly": 0.026,
+   "idea": "goles_l-OT_UNDER",
+   "clave": [
+    "goles_l",
+    "OT_UNDER",
+    1.5
+   ],
+   "local": "Wrexham",
+   "visita": "Bolton",
+   "fecha": "2027-01-01",
+   "betplay_id": 1028142760,
+   "betplay_nombre": "Wrexham - Bolton",
+   "senales": {
+    "modelo": 0.451,
+    "rachas": 0.4
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo",
+    "rachas"
+   ]
+  },
+  {
+   "inicio": "2027-01-01T12:30-05:00",
+   "liga": "Championship",
+   "partido": "Burnley vs Sheffield United",
+   "mercado": "Total de goles",
+   "seleccion": "Menos de 2.5",
+   "cuota_betplay": 1.98,
+   "prob_pinnacle": 0.516,
+   "cuota_justa": 1.94,
+   "ventaja": 0.022,
+   "kelly": 0.022,
+   "idea": "goles-OT_UNDER",
+   "clave": [
+    "goles",
+    "OT_UNDER",
+    2.5
+   ],
+   "local": "Burnley",
+   "visita": "Sheffield United",
+   "fecha": "2027-01-01",
+   "betplay_id": 1028142874,
+   "betplay_nombre": "Burnley - Sheffield United",
+   "senales": {
+    "modelo": 0.419,
+    "rachas": 0.5
+   },
+   "veredicto": "en contra",
+   "en_contra": [
+    "modelo"
+   ]
   },
   {
    "inicio": "2027-01-02T12:00-05:00",
