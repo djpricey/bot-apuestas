@@ -453,3 +453,12 @@ Cuota total ≈ 1005. Herramienta: workflow sonadora_larga.yml (input hasta=ISO 
 - ERROR DE LECTURA (otra vez): eq.py imprime goles propio-rival, pero al resumirle los datos al investigador escribí "2-1 en Sydney" como victoria de Adelaide cuando era derrota (1-2). Pegar la salida cruda de eq.py a los agentes, sin reescribirla.
 - Tivoli Gardens: BetPlay dice vs Tru Juice; el Jamaica Observer dice vs Treasure Beach. Marcado "verificar".
 - Scripts (scratchpad, se pierden): parse.py (log "todo:@24" → ev.json), scan.py (BetPlay sin margen potencia), eq.py, props.py (encoger_racha/prob_final con espn_partidos.json), build.py.
+
+## 1-ene-2027 (corrida de la 1 a. m.)
+- diario.yml falló (ZeroDivisionError en analisis.recomendar: cuota_minima con prob 0). Arreglado con max(p, 0.001), commit y nueva corrida OK.
+- Liquidado 31-dic: del día 3/3 (Al Hazem marca ✅ 1-3, Portmore–Arnett u3.5 ✅ 1-0 según scores24, Adelaide marca ✅ 1-2). Escalones A ✅ y B ✅ (20 → 28.4 → 37.5 → 51.0 mil, sin reto en la base). Seguimiento 1/2 (Auckland–Adelaide u12.5 córners ✅ 6; CCM–City u10.5 a puerta ❌ 12). Sombra: Al Kholood–Al Hazem u3.5 ❌ (descarte P4 acertado); Pyramids, Doqarah, Felgueiras y Kashima–Gamba sin confirmar.
+- 54 partidos en BetPlay (Championship, Liga 1/2, Leeds–Everton, Arabia, Egipto, Gales, Etiopía...), Pinnacle para 13. Con ventaja: ninguno. Picks 1-ene (del día): Burnley–Sheffield X2 @1.38 (70.6 %) = escalón (51.0 mil), Wrexham–Bolton u3.5 @1.33 (72.5 % tras revisor), Boro–Preston u4.5 @1.27 (78.5 %). Seguimiento: Leeds–Everton u9.5 a puerta @1.34, Birmingham–Portsmouth u12.5 córners @1.26. Soñadora vie–dom (8 patas del viernes, @19.4, 3.6 %): el revisor tumbó Swansea gana (dato falso) y Wrexham u2.5. Se puede sumar una soñadora B el sábado con partidos de sáb–dom.
+- Errores de precio: Preston @11 (+14 %, cola) y Lincoln @5.30 (+5.7 %): solo aviso.
+- Pendiente liquidar el 2-ene: lo anterior + sombra 1-ene (Millwall u3.5, Birmingham u3.5, Leeds u3.5, WBA u3.5) + sombra 31-dic sin confirmar + libro del bot (Southampton @2.12, Millwall @3.70).
+- espn_partidos.json sigue en el 22-dic: sumé logs de resultados_hoy del 26 al 31-dic (eng.1–4, sco.1, ksa.1, aus.1). El slug de la Copa del Emperador no es jpn.emperors_cup (no devolvió nada).
+- Scripts (scratchpad, se pierden): parse.py (log "todo:@24" → ev.json, potencia; ojo: doble oportunidad sale mal ahí, calcularla desde el 1X2), scan.py (Pinnacle potencia vs BetPlay), eq.py (ESPN + logs, filtro @slug para no mezclar Everton de Chile), props.py, build.py.
