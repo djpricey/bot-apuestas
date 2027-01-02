@@ -1491,9 +1491,9 @@
    "betplay_nombre": "Southampton - Cardiff City",
    "veredicto_detector": "respaldado",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "2-1",
+   "ganancia": 1.12,
    "creada": "2026-12-30T16:40-05:00"
   },
   {
@@ -1518,19 +1518,19 @@
    "betplay_nombre": "Millwall - Wolves",
    "veredicto_detector": "en contra",
    "stake": 1.0,
-   "estado": "pendiente",
-   "resultado": "",
-   "ganancia": 0.0,
+   "estado": "ganada",
+   "resultado": "2-0",
+   "ganancia": 2.75,
    "creada": "2026-12-30T16:40-05:00"
   }
  ],
  "resumen": {
-  "bankroll": 88.74,
-  "ganancia": -11.26,
-  "roi": -0.139,
-  "cerradas": 65,
-  "ganadas": 23,
-  "pendientes": 2,
+  "bankroll": 92.61,
+  "ganancia": -7.39,
+  "roi": -0.089,
+  "cerradas": 67,
+  "ganadas": 25,
+  "pendientes": 0,
   "por_origen": {
    "modelo": {
     "ganancia": -5.12,
@@ -1540,14 +1540,13 @@
     "pendientes": 0
    },
    "error_precio": {
-    "ganancia": -6.14,
-    "roi": -0.1806,
-    "cerradas": 34,
-    "ganadas": 11,
-    "pendientes": 2
+    "ganancia": -2.27,
+    "roi": -0.0631,
+    "cerradas": 36,
+    "ganadas": 13,
+    "pendientes": 0
    }
-  },
-  "alerta_sin_liquidar": []
+  }
  },
  "actualizado": "2027-01-02T00:56-05:00"
 }
